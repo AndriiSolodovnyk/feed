@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-28 22:41">
+<yml_catalog date="2026-11-29 03:34">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -601,7 +601,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-38969493694733_+aa39636bec.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-47422005984420_+b641539286.jpg</picture>
     <dimensions>
@@ -1590,7 +1590,7 @@
     <price>319</price>
     <currencyId>UAH</currencyId>
     <categoryId>1140</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-46861657243390_+d1c2ae8995.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-82231664622799_+61bc64ffe5.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-67176702943325_+7b3f0ff99f.jpg</picture>
@@ -1638,7 +1638,7 @@
     <price>1239</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441-74352534279192_+fa1939e922.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441-47170351487140_+47ac22ae7b.jpg</picture>
     <dimensions>
@@ -1780,7 +1780,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>75</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -2186,7 +2186,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>528</quantity_in_stock>
+    <quantity_in_stock>525</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -2561,7 +2561,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>26</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-32125989159834_+30647d96da.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-67637309688726_+5f686b7f1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-37978057592319_+5ced897da8.jpeg</picture>
@@ -2956,7 +2956,7 @@
     <price>3599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-93226855119976_+5d5a3d88f3.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-74440498905364_+2f07e7cd24.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-47222597205478_+b9418b08be.jpeg</picture>
@@ -3069,7 +3069,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>43</quantity_in_stock>
+    <quantity_in_stock>39</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -3084,9 +3084,38 @@
     <vendorCode>1070715105108</vendorCode>
     <vendor>Fiskars</vendor>
     <name><![CDATA[Набір Fiskars: Вила садові White 1070715 + Сокира теслярська Solid A10 1051085]]></name>
-    <description><![CDATA[<p><strong>Набір Fiskars: Вила садові White + Сокира теслярська Solid A10 - (штрихкод 5907222066300)</strong> - <span>Набір Fiskars </span><span> для роботи з ґрунтом та деревиною. Практичне рішення для саду, дому та господарських задач.</span></p> <p><strong>Опис набору</strong></p> <p><span>Набір поєднує садові вила Fiskars White та сокиру Fiskars Solid A10 &mdash; універсальне рішення для догляду за ділянкою та роботи з деревиною. Вила допомагають ефективно працювати з ґрунтом і органічними матеріалами, а сокира закриває задачі заготівлі дров і обробки деревини. Разом інструменти дозволяють виконувати більшість базових робіт у дворі або саду.</span></p> <p><strong>Що входить у комплект</strong></p> <p><span>Набір включає два інструменти для роботи з ґрунтом і деревиною. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White (1070715)</strong></a></strong></p> <p><span>Міцні вила для розпушування ґрунту, перекопування та переміщення трави, сіна чи компосту. Сталева конструкція забезпечує надійність, а ергономічна рукоятка з покриттям SoftGrip &mdash; комфорт і контроль під час роботи. Підходять для регулярного використання навіть на щільному ґрунті.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/sokyra-tesliarskafiskars-solid-a10-1051085/"><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></a></strong></p> <p><span>Компактна сокира для роботи з деревиною, заготівлі дров і виконання господарських задач. Лезо з вуглецевої сталі довго тримає заточку, а збалансована конструкція забезпечує точність і контроль. Зручна для використання вдома, у саду або на природі.</span></p> <p><strong>Застосування</strong></p> <p><span>Набір використовується для виконання садових і господарських робіт.</span></p> <ol> <li> <p><span>Розпушування ґрунту та перекопування ділянки</span></p> </li> <li> <p><span>Переміщення трави, сіна, листя або компосту</span></p> </li> <li> <p><span>Заготівля дров і обробка деревини</span></p> </li> <li> <p><span>Підготовка ділянки до посадки</span></p> </li> <li> <p><span>Використання вдома, на дачі або в господарстві</span></p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p><span>Універсальний комплект для роботи з ґрунтом і деревиною</span></p> </li> <li> <p><span>Поєднання двох ключових інструментів для ділянки</span></p> </li> <li> <p><span>Надійні матеріали та довговічність Fiskars</span></p> </li> <li> <p><span>Зручність і комфорт під час тривалого використання</span></p> </li> <li> <p><span>Економія при покупці комплекту</span></p> </li> </ol> <p>Набір Fiskars поєднує інструменти для роботи з ґрунтом і деревиною в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>]]></description>
+    <description><![CDATA[<p><strong>Набір Fiskars: Вила садові White + Сокира теслярська Solid A10 - (штрихкод 5907222066300)</strong> - <span>Набір Fiskars </span><span> для роботи з ґрунтом та деревиною. Практичне рішення для саду, дому та господарських задач.</span></p>    <p><strong>Опис набору</strong></p>    <p><span>Набір поєднує садові вила Fiskars White та сокиру Fiskars Solid A10 &mdash; універсальне рішення для догляду за ділянкою та роботи з деревиною. Вила допомагають ефективно працювати з ґрунтом і органічними матеріалами, а сокира закриває задачі заготівлі дров і обробки деревини. Разом інструменти дозволяють виконувати більшість базових робіт у дворі або саду.</span></p>    <p><strong>Що входить у комплект</strong></p>    <p><span>Набір включає два інструменти для роботи з ґрунтом і деревиною. Кожен елемент виконує свою функцію та доповнює інший.</span></p>    <p><strong><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White (1070715)</strong></a></strong></p>    <p><span>Міцні вила для розпушування ґрунту, перекопування та переміщення трави, сіна чи компосту. Сталева конструкція забезпечує надійність, а ергономічна рукоятка з покриттям SoftGrip &mdash; комфорт і контроль під час роботи. Підходять для регулярного використання навіть на щільному ґрунті.</span></p>    <p><strong><a href="https://fiskars-gratis.com.ua/sokyra-tesliarskafiskars-solid-a10-1051085/"><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></a></strong></p>    <p><span>Компактна сокира для роботи з деревиною, заготівлі дров і виконання господарських задач. Лезо з вуглецевої сталі довго тримає заточку, а збалансована конструкція забезпечує точність і контроль. Зручна для використання вдома, у саду або на природі.</span></p>    <p><strong>Застосування</strong></p>    <p><span>Набір використовується для виконання садових і господарських робіт.</span></p>    <ol>   <li>   <p><span>Розпушування ґрунту та перекопування ділянки</span></p>   </li>   <li>   <p><span>Переміщення трави, сіна, листя або компосту</span></p>   </li>   <li>   <p><span>Заготівля дров і обробка деревини</span></p>   </li>   <li>   <p><span>Підготовка ділянки до посадки</span></p>   </li>   <li>   <p><span>Використання вдома, на дачі або в господарстві</span></p>   </li>  </ol>    <p><strong>Основні переваги набору</strong></p>    <ol>   <li>   <p><span>Універсальний комплект для роботи з ґрунтом і деревиною</span></p>   </li>   <li>   <p><span>Поєднання двох ключових інструментів для ділянки</span></p>   </li>   <li>   <p><span>Надійні матеріали та довговічність Fiskars</span></p>   </li>   <li>   <p><span>Зручність і комфорт під час тривалого використання</span></p>   </li>   <li>   <p><span>Економія при покупці комплекту</span></p>   </li>  </ol>    <p>Набір Fiskars поєднує інструменти для роботи з ґрунтом і деревиною в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>  ]]></description>
     <name_ua><![CDATA[Набір Fiskars: Вила садові White 1070715 + Сокира теслярська Solid A10 1051085]]></name_ua>
-    <description_ua><![CDATA[<p><strong>Набір Fiskars: Вила садові White + Сокира теслярська Solid A10 - (штрихкод 5907222066300)</strong> - <span>Набір Fiskars </span><span> для роботи з ґрунтом та деревиною. Практичне рішення для саду, дому та господарських задач.</span></p> <p><strong>Опис набору</strong></p> <p><span>Набір поєднує садові вила Fiskars White та сокиру Fiskars Solid A10 &mdash; універсальне рішення для догляду за ділянкою та роботи з деревиною. Вила допомагають ефективно працювати з ґрунтом і органічними матеріалами, а сокира закриває задачі заготівлі дров і обробки деревини. Разом інструменти дозволяють виконувати більшість базових робіт у дворі або саду.</span></p> <p><strong>Що входить у комплект</strong></p> <p><span>Набір включає два інструменти для роботи з ґрунтом і деревиною. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White (1070715)</strong></a></strong></p> <p><span>Міцні вила для розпушування ґрунту, перекопування та переміщення трави, сіна чи компосту. Сталева конструкція забезпечує надійність, а ергономічна рукоятка з покриттям SoftGrip &mdash; комфорт і контроль під час роботи. Підходять для регулярного використання навіть на щільному ґрунті.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/sokyra-tesliarskafiskars-solid-a10-1051085/"><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></a></strong></p> <p><span>Компактна сокира для роботи з деревиною, заготівлі дров і виконання господарських задач. Лезо з вуглецевої сталі довго тримає заточку, а збалансована конструкція забезпечує точність і контроль. Зручна для використання вдома, у саду або на природі.</span></p> <p><strong>Застосування</strong></p> <p><span>Набір використовується для виконання садових і господарських робіт.</span></p> <ol> <li> <p><span>Розпушування ґрунту та перекопування ділянки</span></p> </li> <li> <p><span>Переміщення трави, сіна, листя або компосту</span></p> </li> <li> <p><span>Заготівля дров і обробка деревини</span></p> </li> <li> <p><span>Підготовка ділянки до посадки</span></p> </li> <li> <p><span>Використання вдома, на дачі або в господарстві</span></p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p><span>Універсальний комплект для роботи з ґрунтом і деревиною</span></p> </li> <li> <p><span>Поєднання двох ключових інструментів для ділянки</span></p> </li> <li> <p><span>Надійні матеріали та довговічність Fiskars</span></p> </li> <li> <p><span>Зручність і комфорт під час тривалого використання</span></p> </li> <li> <p><span>Економія при покупці комплекту</span></p> </li> </ol> <p>Набір Fiskars поєднує інструменти для роботи з ґрунтом і деревиною в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>]]></description_ua>
+    <description_ua><![CDATA[<p><strong>Набір Fiskars: Вила садові White + Сокира теслярська Solid A10 - (штрихкод 5907222066300)</strong> - <span>Набір Fiskars </span><span> для роботи з ґрунтом та деревиною. Практичне рішення для саду, дому та господарських задач.</span></p>    <p><strong>Опис набору</strong></p>    <p><span>Набір поєднує садові вила Fiskars White та сокиру Fiskars Solid A10 &mdash; універсальне рішення для догляду за ділянкою та роботи з деревиною. Вила допомагають ефективно працювати з ґрунтом і органічними матеріалами, а сокира закриває задачі заготівлі дров і обробки деревини. Разом інструменти дозволяють виконувати більшість базових робіт у дворі або саду.</span></p>    <p><strong>Що входить у комплект</strong></p>    <p><span>Набір включає два інструменти для роботи з ґрунтом і деревиною. Кожен елемент виконує свою функцію та доповнює інший.</span></p>    <p><strong><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White (1070715)</strong></a></strong></p>    <p><span>Міцні вила для розпушування ґрунту, перекопування та переміщення трави, сіна чи компосту. Сталева конструкція забезпечує надійність, а ергономічна рукоятка з покриттям SoftGrip &mdash; комфорт і контроль під час роботи. Підходять для регулярного використання навіть на щільному ґрунті.</span></p>    <p><strong><a href="https://fiskars-gratis.com.ua/sokyra-tesliarskafiskars-solid-a10-1051085/"><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></a></strong></p>    <p><span>Компактна сокира для роботи з деревиною, заготівлі дров і виконання господарських задач. Лезо з вуглецевої сталі довго тримає заточку, а збалансована конструкція забезпечує точність і контроль. Зручна для використання вдома, у саду або на природі.</span></p>    <p><strong>Застосування</strong></p>    <p><span>Набір використовується для виконання садових і господарських робіт.</span></p>    <ol>   <li>   <p><span>Розпушування ґрунту та перекопування ділянки</span></p>   </li>   <li>   <p><span>Переміщення трави, сіна, листя або компосту</span></p>   </li>   <li>   <p><span>Заготівля дров і обробка деревини</span></p>   </li>   <li>   <p><span>Підготовка ділянки до посадки</span></p>   </li>   <li>   <p><span>Використання вдома, на дачі або в господарстві</span></p>   </li>  </ol>    <p><strong>Основні переваги набору</strong></p>    <ol>   <li>   <p><span>Універсальний комплект для роботи з ґрунтом і деревиною</span></p>   </li>   <li>   <p><span>Поєднання двох ключових інструментів для ділянки</span></p>   </li>   <li>   <p><span>Надійні матеріали та довговічність Fiskars</span></p>   </li>   <li>   <p><span>Зручність і комфорт під час тривалого використання</span></p>   </li>   <li>   <p><span>Економія при покупці комплекту</span></p>   </li>  </ol>    <p>Набір Fiskars поєднує інструменти для роботи з ґрунтом і деревиною в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>  ]]></description_ua>
+    <param name="Гарантия">60 мес.</param>
+   </offer>
+<offer id="1028376101477" group_id="27489" available="true">
+    <url>https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc/</url>
+    <oldprice>3599</oldprice>
+    <price>1599</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>14</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-25731425607563_+7a68f618ed.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-68648707614605_+6d1c21cc8e.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-98871355902383_+16b4830286.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-30047742086040_+05d8b96960.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-48464336582623_+efd59da79b.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-79681910479204_+04c2ee7d02.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-61486226665929_+d4931ded8e.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/29/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-lopata-sadova-shtykova-fiskars-classic-fsc-85571593654269_+f9ee240a4f.jpeg</picture>
+    <dimensions>
+     <weight unit="kg">2.76</weight>
+     <width unit="cm">22</width>
+     <height unit="cm">10</height>
+     <length unit="cm">125</length>
+    </dimensions>
+    <vendorCode>1028376101477</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Пилка садова ручна Solid SW 16 1028376 + Лопата садова штикова Classic FSC 1014773]]></name>
+    <description><![CDATA[<p><strong>Набір Fiskars: Пилка садова ручна Solid SW 16 + Лопата садова штикова Classic FSC - (штрихкод 5907222066317)</strong> - <span>Набір Fiskars </span><span><strong></strong></span><span> для роботи з деревиною та ґрунтом. Практичне рішення для саду, дому та ділянки.</span></p> <p><strong>Опис набору</strong></p> <p><span>Набір поєднує садову пилку Fiskars Solid SW16 та штикову лопату Fiskars Classic FSC &mdash; універсальне рішення для базових робіт у саду. Пилка дозволяє швидко обрізати гілки та працювати з деревиною, а лопата &mdash; ефективно копати, перекопувати та готувати ґрунт. Разом інструменти закривають ключові задачі на ділянці.</span></p> <p><strong>Що входить у комплект</strong></p> <p><span>Набір включає два інструменти для роботи з деревиною та ґрунтом. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376/">Пилка садова Fiskars Solid SW16 (1028376)</a></strong></p> <p><span>Компактна пилка для розпилювання гілок і деревини середнього діаметру. Лезо з нержавіючої сталі забезпечує швидкий і чистий різ без зайвих зусиль. Зручна форма рукоятки дозволяє працювати впевнено навіть при тривалому використанні.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/lopata-sadova-shtykova-fiskars-classic-fsc-1014773/">Лопата садова штикова Fiskars Classic FSC (1014773)</a></strong></p> <p><span>Міцна лопата для перекопування ґрунту, посадки рослин і підготовки грядок. Загартована сталь забезпечує довговічність, а дерев&rsquo;яний держак &mdash; комфорт під час роботи. Оптимальна довжина дозволяє ефективно працювати навіть на щільному ґрунті.</span></p> <p><strong>Застосування</strong></p> <p><span>Набір використовується для виконання садових і господарських задач.</span></p> <ol> <li> <p><span>Обрізання гілок і робота з деревиною</span></p> </li> <li> <p><span>Підготовка деревини та розпилювання матеріалу</span></p> </li> <li> <p><span>Перекопування ґрунту та підготовка грядок</span></p> </li> <li> <p><span>Посадка рослин і саджанців</span></p> </li> <li> <p><span>Робота на дачі або присадибній ділянці</span></p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p><span>Універсальний комплект для саду та ділянки</span></p> </li> <li> <p><span>Поєднання пилки та лопати для різних задач</span></p> </li> <li> <p><span>Надійні матеріали та довговічність Fiskars</span></p> </li> <li> <p><span>Зручність і комфорт у використанні</span></p> </li> <li> <p><span>Економія при покупці комплекту</span></p> </li> </ol> <p>Набір Fiskars поєднує інструменти для роботи з деревиною та ґрунтом в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Пилка садова ручна Solid SW 16 1028376 + Лопата садова штикова Classic FSC 1014773]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Набір Fiskars: Пилка садова ручна Solid SW 16 + Лопата садова штикова Classic FSC - (штрихкод 5907222066317)</strong> - <span>Набір Fiskars </span><span><strong></strong></span><span> для роботи з деревиною та ґрунтом. Практичне рішення для саду, дому та ділянки.</span></p> <p><strong>Опис набору</strong></p> <p><span>Набір поєднує садову пилку Fiskars Solid SW16 та штикову лопату Fiskars Classic FSC &mdash; універсальне рішення для базових робіт у саду. Пилка дозволяє швидко обрізати гілки та працювати з деревиною, а лопата &mdash; ефективно копати, перекопувати та готувати ґрунт. Разом інструменти закривають ключові задачі на ділянці.</span></p> <p><strong>Що входить у комплект</strong></p> <p><span>Набір включає два інструменти для роботи з деревиною та ґрунтом. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376/">Пилка садова Fiskars Solid SW16 (1028376)</a></strong></p> <p><span>Компактна пилка для розпилювання гілок і деревини середнього діаметру. Лезо з нержавіючої сталі забезпечує швидкий і чистий різ без зайвих зусиль. Зручна форма рукоятки дозволяє працювати впевнено навіть при тривалому використанні.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/lopata-sadova-shtykova-fiskars-classic-fsc-1014773/">Лопата садова штикова Fiskars Classic FSC (1014773)</a></strong></p> <p><span>Міцна лопата для перекопування ґрунту, посадки рослин і підготовки грядок. Загартована сталь забезпечує довговічність, а дерев&rsquo;яний держак &mdash; комфорт під час роботи. Оптимальна довжина дозволяє ефективно працювати навіть на щільному ґрунті.</span></p> <p><strong>Застосування</strong></p> <p><span>Набір використовується для виконання садових і господарських задач.</span></p> <ol> <li> <p><span>Обрізання гілок і робота з деревиною</span></p> </li> <li> <p><span>Підготовка деревини та розпилювання матеріалу</span></p> </li> <li> <p><span>Перекопування ґрунту та підготовка грядок</span></p> </li> <li> <p><span>Посадка рослин і саджанців</span></p> </li> <li> <p><span>Робота на дачі або присадибній ділянці</span></p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p><span>Універсальний комплект для саду та ділянки</span></p> </li> <li> <p><span>Поєднання пилки та лопати для різних задач</span></p> </li> <li> <p><span>Надійні матеріали та довговічність Fiskars</span></p> </li> <li> <p><span>Зручність і комфорт у використанні</span></p> </li> <li> <p><span>Економія при покупці комплекту</span></p> </li> </ol> <p>Набір Fiskars поєднує інструменти для роботи з деревиною та ґрунтом в одному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</p>]]></description_ua>
     <param name="Гарантия">60 мес.</param>
    </offer>
 <offer id="1026917102837" group_id="28489" available="true">
@@ -3342,7 +3371,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>52</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-53859063065044_+b45e38e5f1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-93548410822903_+accd02aa20.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-65393682270740_+57e1726ea8.png</picture>
@@ -4117,7 +4146,7 @@
     <price>250</price>
     <currencyId>UAH</currencyId>
     <categoryId>1139</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/6/32823570786994_+594c900400.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/nozhytsi-dytiachi-rozhevi-15-sm-fiskars-43818409706938_+9779f10ea9.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/nozhytsi-dytiachi-rozhevi-15-sm-fiskars-75475734245181_+45ee4c0417.png</picture>
@@ -5010,7 +5039,7 @@
     <price>2950</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/27/skovoroda-hard-face-20-sm-92621588406336_+fb81ae48ad.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/27/skovoroda-hard-face-20-sm-65210655700026_+b3ced5747f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/27/skovoroda-hard-face-20-sm-57622580006760_+6e61bd06cb.png</picture>
@@ -5307,7 +5336,7 @@
     <price>399</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/41/piler-50306433237508_+27d82abc27.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/41/piler-79911305863373_+13c78b1aae.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/41/piler-40470275572509_+1acf7a042f.png</picture>
@@ -5684,7 +5713,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>509</quantity_in_stock>
+    <quantity_in_stock>507</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -6215,7 +6244,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>63</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -6258,7 +6287,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-sovkova-fiskars-prima-chorna-fscsokyra-tesliarska-solid-a10-37698904701762_+a2497125f9.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-sovkova-fiskars-prima-chorna-fscsokyra-tesliarska-solid-a10-58168144542852_+4614cbb679.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-sovkova-fiskars-prima-chorna-fscsokyra-tesliarska-solid-a10-35556107645267_+9678b0ff8e.png</picture>
@@ -6279,7 +6308,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-66822550593995_+6a92c49465.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-67903323560117_+97b42a89cf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-94299321922368_+72f76e14e0.png</picture>
@@ -6462,7 +6491,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -6610,7 +6639,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
