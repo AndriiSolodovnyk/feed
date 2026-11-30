@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-11-29 21:36</date>
+    <date>2026-11-30 03:12</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -1157,7 +1157,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-16381498126247_+5c89253a93.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-92692592880718_+8a05c1bfa9.jpg</image>
             <priceRUAH>3099</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1057179</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -8543,7 +8543,7 @@
             <url>https://fiskars-gratis.com.ua/skreper-dlia-snihu-vyhnutyi-x-series/</url>
             <image>https://fiskars-gratis.com.ua/content/images/31/skreper-dlja-sngu-vignutiy-x-series-63250408745241_+153b2b3014.png</image>
             <priceRUAH>3999</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1057186</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
