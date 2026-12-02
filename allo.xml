@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-01 06:32</date>
+    <date>2026-12-02 04:07</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -994,6 +994,27 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1019333</id>
+            <categoryId>4</categoryId>
+            <code>1019333</code>
+            <barcode>6411501290472</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: сокира X21 та точило (1019333)</name>
+            <description><![CDATA[<p><strong>Набір Fiskars: сокира X21 та точило</strong> — колун X21 разом із точилом, щоб лезо завжди було гострим.</p><h3>Для чого</h3><p>Розколювання дров середнього та великого діаметра, заточування сокир і ножів.</p><h3>Конструкція</h3><ul><li>X21 має довгу рукоятку та клиноподібну головку для ефективного розколювання.</li><li>Точило з абразивними елементами відновлює гостроту леза.</li></ul><h3>Матеріали</h3><p>Лезо — із загартованої сталі з антифрикційним покриттям, рукоятка — з легкого композиту FiberComp.</p><h3>Переваги</h3><p>Інструмент легендарної серії X з ідеальним балансом. Купувати набором вигідніше.</p><p><strong>Комплектація:</strong> сокира Fiskars X21 — 1 шт., точило — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-sokyra-x21-ta-tochylo-1019333/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/2/40679235276234_+a2695783fe.jpg</image>
+            <priceRUAH>4476</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1019333</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501290472</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1052277</id>
             <categoryId>4</categoryId>
             <code>1052277</code>
@@ -1012,6 +1033,33 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501200440</param>
             <param name="Код УКТ ЗЕД">8201400000</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>2022085</id>
+            <categoryId>4</categoryId>
+            <code>2022085</code>
+            <barcode>0046561820220</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сокира-колун Fiskars Ultra U28 (2022085)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Сокира-колун Fiskars Ultra U28</span></strong></p> <p>Сокира для заготівлі дров і господарських робіт від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться на дачі, біля каміна чи мангала і в поході: для колки поліньєв, рубання сучків, підготовки дрібних тріски та обтісування жердин. Короткі моделі розраховані на роботу однією рукою, довгі колуни дають сильний замах для товстих чурок.</p> <p><strong>Конструкція:</strong>&nbsp;форма головки залежить від призначення: тонке лезо сокири врізається у волокна поперек, а широкий клин колуна розсуває їх уздовж. Маса зосереджена в головці, тому інструмент сам набирає інерцію під час удару. Клиновидна головка розсуває волокна, і чурка розколюється, а не застрягає на лезі.</p> <p><strong>Матеріали:</strong>&nbsp;головка з загартованої сталі, ручка з міцного композиту, що витримує удари, вологу й мороз.</p> <p><strong>Особливості:</strong>&nbsp;fiskars Ultra продовжує ідею сокир без клинів: головка з'єднана з ручкою наглухо, а форма леза підібрана під свій тип роботи.</p> <p><strong>Комплектація:</strong>&nbsp;Сокира-колун Fiskars Ultra U28 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sokyra-kolun-fiskars-ultra-u28-2022085/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-91322310977075_+cc403ea3e5.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-60985476228289_+7594004659.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-36776522403818_+3d7377b76d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-79421079041381_+87124100ea.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-48018292493170_+77b18e6a6c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-18023979076817_+f874b337e9.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/16/sokira-kolun-fiskars-ultra-u28-2022085-20888419827546_+c8413d858f.jpg</image>
+            <priceRUAH>3499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">2022085</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">0046561820220</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
             <condition>0</condition>
         </item>
@@ -1066,6 +1114,33 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>2022087</id>
+            <categoryId>4</categoryId>
+            <code>2022087</code>
+            <barcode>0046561820237</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сокира універсальна Fiskars Ultra U18 (2022087)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Сокира універсальна Fiskars Ultra U18</span></strong></p> <p>Сокира для заготівлі дров і господарських робіт від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться на дачі, біля каміна чи мангала і в поході: для колки поліньєв, рубання сучків, підготовки дрібних тріски та обтісування жердин. Короткі моделі розраховані на роботу однією рукою, довгі колуни дають сильний замах для товстих чурок.</p> <p><strong>Конструкція:</strong>&nbsp;форма головки залежить від призначення: тонке лезо сокири врізається у волокна поперек, а широкий клин колуна розсуває їх уздовж. Маса зосереджена в головці, тому інструмент сам набирає інерцію під час удару.</p> <p><strong>Матеріали:</strong>&nbsp;головка з загартованої сталі, ручка з міцного композиту, що витримує удари, вологу й мороз.</p> <p><strong>Особливості:</strong>&nbsp;fiskars Ultra продовжує ідею сокир без клинів: головка з'єднана з ручкою наглухо, а форма леза підібрана під свій тип роботи.</p> <p><strong>Комплектація:</strong>&nbsp;Сокира універсальна Fiskars Ultra U18 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sokyra-universalna-fiskars-ultra-u18-2022087/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-35199875497933_+553811595c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-94453216277525_+b63080f2b7.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-51027769300120_+9ae808450c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-51536283851214_+3f57c7d8c1.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-70285232063752_+c70708f7f6.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-18983618749455_+96834704e9.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sokira-unversalna-fiskars-ultra-u18-2022087-84461935509459_+aa7200afb6.jpg</image>
+            <priceRUAH>2499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">2022087</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">0046561820237</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1082130</id>
             <categoryId>4</categoryId>
             <code>1082130</code>
@@ -1082,6 +1157,31 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501601001</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>2021894</id>
+            <categoryId>4</categoryId>
+            <code>2021894</code>
+            <barcode>0046561817589</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сокира-колун Fiskars Ultra U36 (2021894)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Сокира-колун Fiskars Ultra U36</span></strong></p> <p>Сокира для заготівлі дров і господарських робіт від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться на дачі, біля каміна чи мангала і в поході: для колки поліньєв, рубання сучків, підготовки дрібних тріски та обтісування жердин. Короткі моделі розраховані на роботу однією рукою, довгі колуни дають сильний замах для товстих чурок.</p> <p><strong>Конструкція:</strong>&nbsp;форма головки залежить від призначення: тонке лезо сокири врізається у волокна поперек, а широкий клин колуна розсуває їх уздовж. Маса зосереджена в головці, тому інструмент сам набирає інерцію під час удару. Клиновидна головка розсуває волокна, і чурка розколюється, а не застрягає на лезі.</p> <p><strong>Матеріали:</strong>&nbsp;головка з загартованої сталі, ручка з міцного композиту, що витримує удари, вологу й мороз.</p> <p><strong>Особливості:</strong>&nbsp;fiskars Ultra продовжує ідею сокир без клинів: головка з'єднана з ручкою наглухо, а форма леза підібрана під свій тип роботи.</p> <p><strong>Комплектація:</strong>&nbsp;Сокира-колун Fiskars Ultra U36 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sokyra-kolun-fiskars-ultra-u36-2021894/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/21/sokira-kolun-fiskars-ultra-u36-2021894-76748558547585_+5731deeef1.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/sokira-kolun-fiskars-ultra-u36-2021894-92542714345081_+9221a97d47.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/sokira-kolun-fiskars-ultra-u36-2021894-67396793708675_+08c6f7ac27.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/sokira-kolun-fiskars-ultra-u36-2021894-54338821741250_+2e36acbac5.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/sokira-kolun-fiskars-ultra-u36-2021894-74927086725590_+445bd74cf7.jpg</image>
+            <priceRUAH>4299</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">2021894</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">0046561817589</param>
             <param name="Код УКТ ЗЕД">8201 40 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
             <condition>0</condition>
@@ -1321,6 +1421,58 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501310682</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1079157</id>
+            <categoryId>4</categoryId>
+            <code>1079157</code>
+            <barcode>6411501600967</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Колун для розпалювання Fiskars X-series S (1079157)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Колун для розпалювання Fiskars X-series S</span></strong></p> <p>Сокира для заготівлі дров і господарських робіт від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться на дачі, біля каміна чи мангала і в поході: для колки поліньєв, рубання сучків, підготовки дрібних тріски та обтісування жердин. Короткі моделі розраховані на роботу однією рукою, довгі колуни дають сильний замах для товстих чурок.</p> <p><strong>Конструкція:</strong>&nbsp;форма головки залежить від призначення: тонке лезо сокири врізається у волокна поперек, а широкий клин колуна розсуває їх уздовж. Маса зосереджена в головці, тому інструмент сам набирає інерцію під час удару. Клиновидна головка розсуває волокна, і чурка розколюється, а не застрягає на лезі. Поліно ставлять на нерухоме лезо і б'ють по ньому дерев'яною киянкою чи іншим поліном, тому руки не наближаються до леза.</p> <p><strong>Матеріали:</strong>&nbsp;головка з загартованої сталі з антифрикційним покриттям, ручка з композиту FiberComp: вона легша за дерево і не боїться ударів, вологи й морозу.</p> <p><strong>Особливості:</strong>&nbsp;У сокирах Fiskars X-series головка вплавлена в ручку, тому з часом не розхитується і не злітає, а розподіл маси працює на силу удару.</p> <p><strong>Комплектація:</strong>&nbsp;Колун для розпалювання Fiskars X-series S — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kolun-dlia-rozpaliuvannia-fiskars-x-series-s-1079157/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/48/kolun-dlja-rozpaluvannja-fiskars-x-series-s-1079157-60440828233160_+6214613f17.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/48/kolun-dlja-rozpaluvannja-fiskars-x-series-s-1079157-43552083754168_+0b9885af82.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/48/kolun-dlja-rozpaluvannja-fiskars-x-series-s-1079157-34280676077400_+37c0aa1aa9.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/48/kolun-dlja-rozpaluvannja-fiskars-x-series-s-1079157-20962789671917_+014dae95fa.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/48/kolun-dlja-rozpaluvannja-fiskars-x-series-s-1079157-92430996127376_+ba0eea70b6.jpg</image>
+            <priceRUAH>2999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1079157</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501600967</param>
+            <param name="Код УКТ ЗЕД">8201 40 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1079156</id>
+            <categoryId>4</categoryId>
+            <code>1079156</code>
+            <barcode>6411501600950</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Колун для розпалювання Fiskars X-series L (1079156)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Колун для розпалювання Fiskars X-series L</span></strong></p> <p>Сокира для заготівлі дров і господарських робіт від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться на дачі, біля каміна чи мангала і в поході: для колки поліньєв, рубання сучків, підготовки дрібних тріски та обтісування жердин. Короткі моделі розраховані на роботу однією рукою, довгі колуни дають сильний замах для товстих чурок.</p> <p><strong>Конструкція:</strong>&nbsp;форма головки залежить від призначення: тонке лезо сокири врізається у волокна поперек, а широкий клин колуна розсуває їх уздовж. Маса зосереджена в головці, тому інструмент сам набирає інерцію під час удару. Клиновидна головка розсуває волокна, і чурка розколюється, а не застрягає на лезі. Поліно ставлять на нерухоме лезо і б'ють по ньому дерев'яною киянкою чи іншим поліном, тому руки не наближаються до леза.</p> <p><strong>Матеріали:</strong>&nbsp;головка з загартованої сталі з антифрикційним покриттям, ручка з композиту FiberComp: вона легша за дерево і не боїться ударів, вологи й морозу.</p> <p><strong>Особливості:</strong>&nbsp;У сокирах Fiskars X-series головка вплавлена в ручку, тому з часом не розхитується і не злітає, а розподіл маси працює на силу удару.</p> <p><strong>Комплектація:</strong>&nbsp;Колун для розпалювання Fiskars X-series L — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kolun-dlia-rozpaliuvannia-fiskars-x-series-l-1079156/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-29150729544415_+16cf08465c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-70416291832123_+ec9938814d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-86513161359074_+a8c653d05b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-16497657472426_+76be10c6a3.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-63912237874968_+5a7b11b9d0.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-34191370154282_+f6da957834.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/kolun-dlja-rozpaluvannja-fiskars-x-series-l-1079156-14653705205536_+466cb38fcb.jpg</image>
+            <priceRUAH>3999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1079156</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501600950</param>
             <param name="Код УКТ ЗЕД">8201 40 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Сокири та колуни</param>
             <condition>0</condition>
@@ -4366,6 +4518,29 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1051476</id>
+            <categoryId>11</categoryId>
+            <code>1051476</code>
+            <barcode>6411501702197</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars Solid: лопатка, лопатка для пересадки, вила для бур&apos;янів (1051476)</name>
+            <description><![CDATA[<p><strong>Набір Fiskars Solid: лопатка, лопатка для пересадки, вила для бур'янів</strong> — три ручні інструменти для посадки й догляду за рослинами.</p><h3>Для чого</h3><p>Посадка розсади та квітів, пересаджування рослин, видалення бур'янів і розпушування ґрунту.</p><h3>Що в наборі</h3><ul><li>Широка лопатка — для копання лунок.</li><li>Вузька лопатка — для пересаджування.</li><li>Вилка — для бур'янів і розпушування.</li></ul><p>Усі рукоятки ергономічні, з отвором для підвішування.</p><h3>Матеріали</h3><p>Робочі частини — з міцного матеріалу, рукоятки — пластикові.</p><h3>Серія</h3><p>Fiskars Solid: три основні інструменти в одному наборі.</p><p><strong>Комплектація:</strong> лопатка — 1 шт., лопатка для пересадки — 1 шт., вила для бур'янів — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-solid-lopatka-lopatka-dlia-peresadky-vyla-dlia-buryaniv-1051476/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/17/53307843831396_+da7e6bb2d1.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/17/95064624548633_+05c6cc197d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/17/84288333609462_+c2b8c48dab.jpg</image>
+            <priceRUAH>899</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1051476</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501702197</param>
+            <param name="Код УКТ ЗЕД">3926909790</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Посадковий інвентар</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1080778</id>
             <categoryId>11</categoryId>
             <code>1080778</code>
@@ -4635,6 +4810,28 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1000730</id>
+            <categoryId>11</categoryId>
+            <code>1000730</code>
+            <barcode>5905568375124</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Совок садовий Fiskars (1000730)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Совок садовий Fiskars</span></strong></p> <p>Ручний інструмент для посадки й пересадки від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;використовується для висаджування розсади, цибулин, квітів, роботи в горщиках, ящиках, теплиці та на клумбах, тобто там, де працюють близько до коренів.</p> <p><strong>Конструкція:</strong>&nbsp;робоча частина легко входить у землю і втримує грудку при пересадці. Ручка зручно лягає в долоню. Глибокий вок з високими бортами підходить для швидкого смаження з постійним помішуванням.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Совок садовий Fiskars — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sovok-sadovyi-fiskars-1000730/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/6/sovok-sadoviy-fiskars-1000730-52240872953226_+debe0a259a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/6/sovok-sadoviy-fiskars-1000730-51387851976611_+f65c731077.jpg</image>
+            <priceRUAH>599</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1000730</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">5905568375124</param>
+            <param name="Код УКТ ЗЕД">8201 90 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Посадковий інвентар</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1001530</id>
             <categoryId>12</categoryId>
             <code>1001530</code>
@@ -4805,6 +5002,28 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1001535</id>
+            <categoryId>12</categoryId>
+            <code>1001535</code>
+            <barcode>6411501964304</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Секатор контактний Fiskars FingerLoop P43 (1001535)</name>
+            <description><![CDATA[<p><strong>Секатор контактний Fiskars FingerLoop P43</strong> — секатор з петлею для пальців, з яким працювати зручно й безпечно.</p><h3>Для чого</h3><p>Обрізання сухих і твердих гілок, видалення відмерлої деревини, обрізка кущів і дерев.</p><h3>Конструкція</h3><ul><li>Контактний механізм «лезо на ковадло» добре ріже тверду й суху деревину.</li><li>Петля для пальців утримує секатор у руці й не дає руці ковзати.</li></ul><h3>Матеріали</h3><p>Лезо — із загартованої сталі з антифрикційним покриттям, ручки — з армованого пластику.</p><h3>Переваги</h3><p>Ергономіка FingerLoop для зручного хвата. Добре підходить для сухих гілок.</p><p><strong>Комплектація:</strong> секатор Fiskars FingerLoop P43 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sekator-kontaktnyi-fiskars-fingerloop-p43-1001535/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/20/27931596532270_+8d4796886b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/51343991420236_+ce7339e43a.jpg</image>
+            <priceRUAH>799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1001535</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501964304</param>
+            <param name="Код УКТ ЗЕД">8201 50 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1057167</id>
             <categoryId>12</categoryId>
             <code>1057167</code>
@@ -4963,6 +5182,27 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1001533</id>
+            <categoryId>12</categoryId>
+            <code>1001533</code>
+            <barcode>6411501964502</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Секатор Fiskars Fingerloop SP45 (1001533)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Секатор Fiskars Fingerloop SP45</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Секатор Fiskars Fingerloop SP45 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/sekator-fiskars-fingerloop-sp45-1001533/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/19/sekator-fiskars-fingerloop-sp45-1001533-22824729613712_+c49085e362.jpg</image>
+            <priceRUAH>1599</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1001533</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501964502</param>
+            <param name="Код УКТ ЗЕД">8201 50 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1057168</id>
             <categoryId>12</categoryId>
             <code>1057168</code>
@@ -5073,6 +5313,27 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1000571</id>
+            <categoryId>12</categoryId>
+            <code>1000571</code>
+            <barcode>6411501112804</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці універсальні Fiskars SingleStep SP28 (1000571)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці універсальні Fiskars SingleStep SP28</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці універсальні Fiskars SingleStep SP28 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-universalni-fiskars-singlestep-sp28-1000571/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/31/nozhic-unversaln-fiskars-singlestep-sp28-1000571-16003898868630_+268361a2fa.jpg</image>
+            <priceRUAH>999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1000571</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501112804</param>
+            <param name="Код УКТ ЗЕД">8201 50 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1057160</id>
             <categoryId>12</categoryId>
             <code>1057160</code>
@@ -5110,6 +5371,50 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002014683</param>
+            <param name="Код УКТ ЗЕД">8201 50 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1051601</id>
+            <categoryId>12</categoryId>
+            <code>1051601</code>
+            <barcode>6411501110824</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці для обрізки квітів Fiskars Solid SP14 (1051601)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці для обрізки квітів Fiskars Solid SP14</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці для обрізки квітів Fiskars Solid SP14 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-obrizky-kvitiv-fiskars-solid-sp14-1051601/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/35/nozhic-dlja-obrzki-kvtv-fiskars-solid-sp14-1051601-59953982307118_+5d2414921a.jpg</image>
+            <priceRUAH>849</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1051601</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501110824</param>
+            <param name="Код УКТ ЗЕД">8201 50 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1051600</id>
+            <categoryId>12</categoryId>
+            <code>1051600</code>
+            <barcode>6411501110817</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці для мікро-обрізки Fiskars Solid SP13 (1051600)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці для мікро-обрізки Fiskars Solid SP13</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці для мікро-обрізки Fiskars Solid SP13 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-mikro-obrizky-fiskars-solid-sp13-1051600/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-66041187960190_+de13a3c245.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-55865141908052_+26eb689b80.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-89057713793719_+d1fa050b40.jpg</image>
+            <priceRUAH>799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1051600</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501110817</param>
             <param name="Код УКТ ЗЕД">8201 50 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
             <condition>0</condition>
@@ -5223,6 +5528,27 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1051602</id>
+            <categoryId>12</categoryId>
+            <code>1051602</code>
+            <barcode>6411501110831</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці для мікро-обрізки Fiskars Solid SP15 (1051602)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці для мікро-обрізки Fiskars Solid SP15</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці для мікро-обрізки Fiskars Solid SP15 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-mikro-obrizky-fiskars-solid-sp15-1051602/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/31/nozhic-dlja-mkro-obrzki-fiskars-solid-sp15-1051602-17831448700453_+5d45727b15.jpg</image>
+            <priceRUAH>849</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1051602</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501110831</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Секатори</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1026680</id>
             <categoryId>14</categoryId>
             <code>1026680</code>
@@ -5271,6 +5597,48 @@
             <param name="Гарантійний строк, міс.">60</param>
             <param name="Штрихкод">6411501511300</param>
             <param name="Код УКТ ЗЕД">6912002310</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий полив / Шлангі для поливу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027678</id>
+            <categoryId>14</categoryId>
+            <code>1027678</code>
+            <barcode>6411501511393</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Набір для поливу: шланг 15 м з тримачем Fiskars (1027678)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір для поливу: шланг 15 м з тримачем Fiskars</span></strong></p> <p>Аксесуар для поливу та зберігання шланга від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;використовується для поливу ділянки й охайного зберігання шланга після роботи.</p> <p><strong>Конструкція:</strong>&nbsp;розрахований на роботу просто неба протягом сезону. Змотаний шланг не перекручується, довше служить і не заважає під ногами. На зиму воду зливають, а шланг заносять у приміщення.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Набір для поливу: шланг 15 м з тримачем Fiskars — 1 набір.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-dlia-polyvu-shlanh-15-m-z-trymachem-fiskars-1027678/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/44/nabr-dlja-polivu-shlang-15-m-z-trimachem-fiskars-1027678-76899482890019_+4bec8159a4.jpg</image>
+            <priceRUAH>4199</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1027678</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501511393</param>
+            <param name="Код УКТ ЗЕД">3917 39 00 90</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий полив / Шлангі для поливу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1059235</id>
+            <categoryId>14</categoryId>
+            <code>1059235</code>
+            <barcode>6411501511980</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Кріплення настінне для котушки Fiskars Solid M/L (1059235)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Кріплення настінне для котушки Fiskars Solid M/L</span></strong></p> <p>Аксесуар для поливу та зберігання шланга від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;використовується для поливу ділянки й охайного зберігання шланга після роботи.</p> <p><strong>Конструкція:</strong>&nbsp;розрахований на роботу просто неба протягом сезону. Змотаний шланг не перекручується, довше служить і не заважає під ногами. На зиму воду зливають, а шланг заносять у приміщення.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Кріплення настінне для котушки Fiskars Solid M/L — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kriplennia-nastinne-dlia-kotushky-fiskars-solid-m-l-1059235/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/45/krplennja-nastnne-dlja-kotushki-fiskars-solid-ml-1059235-55254511304431_+3976f73508.jpg</image>
+            <priceRUAH>1099</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1059235</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501511980</param>
+            <param name="Код УКТ ЗЕД">8302 41 90 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий полив / Шлангі для поливу</param>
             <condition>0</condition>
         </item>
@@ -5883,6 +6251,27 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501351012</param>
+            <param name="Код УКТ ЗЕД">8201 30 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Граблі для саду</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1000644</id>
+            <categoryId>15</categoryId>
+            <code>1000644</code>
+            <barcode>6411501352019</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Граблі для листя Fiskars 22 зубців QuikFit (1000644)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars 22 зубців QuikFit</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;сталева й пластикова робоча частина з кріпленням, сумісним з усіма ручками QuikFit.</p> <p><strong>Особливості:</strong>&nbsp;quikFit — модульна система Fiskars: насадки ставляться на спільні ручки різної довжини. Ручка QuikFit продається окремо.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars 22 зубців QuikFit — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-22-zubtsiv-quikfit-1000644/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/5/grabl-dlja-listja-fiskars-22-zubcv-quikfit-1000644-44057064862689_+9d559a7ac5.jpg</image>
+            <priceRUAH>1499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1000644</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501352019</param>
             <param name="Код УКТ ЗЕД">8201 30 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Граблі для саду</param>
             <condition>0</condition>
@@ -7110,6 +7499,98 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1023763</id>
+            <categoryId>19</categoryId>
+            <code>1023763</code>
+            <barcode>6424002006060</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сковорода вок Fiskars All Steel 28 см 4,5 л (1023763)</name>
+            <description><![CDATA[<p><strong>Сковорода вок Fiskars All Steel 28 см 4,5 л</strong> — для швидкого обсмажування в азійському стилі.</p><h3>Для чого</h3><p>Обсмажування овочів, м'яса й морепродуктів на сильному вогні, приготування локшини та рису.</p><h3>Конструкція</h3><ul><li>Глибока форма з високими стінками на 4,5 л — продукти зручно активно перемішувати.</li><li>Багатошарове дно рівномірно розподіляє тепло.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь.</p><h3>Сумісність</h3><p>Підходить для всіх типів плит, зокрема індукційних. Можна ставити в духовку.</p><p><strong>Комплектація:</strong> сковорода вок Fiskars All Steel 28 см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/skovoroda-vok-fiskars-all-steel-28-sm-45-l-1023763/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/9/61565595538194_+8deb14cc69.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/9/74457957896048_+f2d257cee8.jpg</image>
+            <priceRUAH>5419</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1023763</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002006060</param>
+            <param name="Код УКТ ЗЕД">7323930000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1057595</id>
+            <categoryId>19</categoryId>
+            <code>1057595</code>
+            <barcode>6424002013136</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сковорода Fiskars All Steel Pure 24 см (1057595)</name>
+            <description><![CDATA[<p><strong>Сковорода Fiskars All Steel Pure 24 см</strong> — компактна сковорода з нержавіючої сталі.</p><h3>Для чого</h3><p>Смаження м'яса, риби, яєць, обсмажування овочів невеликими порціями.</p><h3>Конструкція</h3><ul><li>Багатошарова конструкція дає рівномірний нагрів.</li><li>Ручка міцно закріплена.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь без антипригарного покриття.</p><h3>Сумісність</h3><p>Підходить для всіх типів плит, зокрема індукційних. Можна мити в посудомийній машині.</p><p><strong>Комплектація:</strong> сковорода Fiskars All Steel Pure 24 см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-all-steel-pure-24-sm-1057595/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/28/20442181667141_+012a160a76.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/49262794167460_+e5753e62ab.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/36270193390958_+d06e3bbbd4.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/70401776414415_+e00a93d686.jpg</image>
+            <priceRUAH>1799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1057595</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002013136</param>
+            <param name="Код УКТ ЗЕД">7323930000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1057594</id>
+            <categoryId>19</categoryId>
+            <code>1057594</code>
+            <barcode>6424002013129</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сковорода Fiskars All Steel Pure 28 см (1057594)</name>
+            <description><![CDATA[<p><strong>Сковорода Fiskars All Steel Pure 28 см</strong> — сковорода з нержавіючої сталі без покриття, на якій продукти обсмажуються до золотистої скоринки.</p><h3>Для чого</h3><p>Смаження стейків, м'яса, птиці й риби, обсмажування овочів.</p><h3>Конструкція</h3><ul><li>Багатошарова конструкція рівномірно прогріває всю поверхню.</li><li>Ручка міцно закріплена.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь без антипригарного покриття.</p><h3>Сумісність</h3><p>Довговічна. Підходить для всіх типів плит, зокрема індукційних, можна ставити в духовку і мити в посудомийній машині.</p><p><strong>Комплектація:</strong> сковорода Fiskars All Steel Pure 28 см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-all-steel-pure-28-sm-1057594/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/29/skovoroda-fiskars-all-steel-pure-28-sm-1057594-84156059542575_+d744001d95.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/27859877119295_+8e20c36075.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/39757776214133_+7912641a66.png</image>
+            <priceRUAH>1999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1057594</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002013129</param>
+            <param name="Код УКТ ЗЕД">7323930000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052223</id>
+            <categoryId>18</categoryId>
+            <code>1052223</code>
+            <barcode>6411501702401</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сковорода Fiskars Hard Face 26 см (1052223)</name>
+            <description><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong> — сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-26-sm-1052223/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/30/57404391578230_+ef57006c91.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/24361755381051_+56d8e63ee8.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/23066081823289_+41a99abcbd.jpg</image>
+            <priceRUAH>3099</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1052223</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501702401</param>
+            <param name="Код УКТ ЗЕД">7615 10 80 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1072313</id>
             <categoryId>18</categoryId>
             <code>1072313</code>
@@ -7699,6 +8180,73 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1023755</id>
+            <categoryId>20</categoryId>
+            <code>1023755</code>
+            <barcode>6424002005988</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Каструля Fiskars Rotisser 3,5 л (1023755)</name>
+            <description><![CDATA[<p><strong>Каструля Fiskars Rotisser 3,5 л</strong> — для супів, соусів, гарнірів і повсякденних страв.</p><h3>Для чого</h3><p>Варіння супів, бульйонів, круп і макаронів, тушкування на плиті.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Кришка зберігає тепло й аромати.</li><li>Ручки зручні для утримання.</li></ul><h3>Матеріали</h3><p>Алюміній з антипригарним покриттям.</p><h3>Переваги</h3><p>Нагрівається швидко й рівномірно, легко миється.</p><p><strong>Комплектація:</strong> каструля Fiskars Rotisser 3,5 л з кришкою — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kastrulia-fiskars-rotisser-35-l-1023755/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/5/55290565537605_+161c36fdb0.jpg</image>
+            <priceRUAH>5499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1023755</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002005988</param>
+            <param name="Код УКТ ЗЕД">7615108000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052226</id>
+            <categoryId>20</categoryId>
+            <code>1052226</code>
+            <barcode>6411501702432</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ківш Fiskars Hard Face 1,8 л (1052226)</name>
+            <description><![CDATA[<p><strong>Ківш Fiskars Hard Face 1,8 л</strong> — для щоденного приготування невеликих порцій.</p><h3>Для чого</h3><p>Підігрівання молока й напоїв, приготування соусів, каш і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Довга ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюміній з міцним антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Швидко нагрівається, легко очищується, покриття стійке до зносу.</p><p><strong>Комплектація:</strong> ківш Fiskars Hard Face 1,8 л — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kivsh-fiskars-hard-face-18-l-1052226/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/6/48891462755457_+25463d9d24.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/6/35365891463780_+b85fb251d3.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/6/40800789937253_+dabd380bff.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/6/88540566954263_+f78cb1d293.jpg</image>
+            <priceRUAH>2999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1052226</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501702432</param>
+            <param name="Код УКТ ЗЕД">7615108000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052239</id>
+            <categoryId>20</categoryId>
+            <code>1052239</code>
+            <barcode>6411501702562</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ківш Fiskars Hard Face Steel 1,8 л з кришкою (1052239)</name>
+            <description><![CDATA[<p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong> — для швидкого приготування невеликих порцій.</p><h3>Для чого</h3><p>Підігрівання молока, соуси, каші, яйця, варіння невеликої кількості їжі.</p><h3>Конструкція</h3><ul><li>Товсте дно для рівномірного нагріву.</li><li>Кришка в комплекті.</li><li>Довга ручка не нагрівається.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Міцне покриття, стійке до подряпин. Підходить для всіх типів плит.</p><p><strong>Комплектація:</strong> ківш Fiskars Hard Face Steel 1,8 л з кришкою — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/kivsh-fiskars-hard-face-steel-18-l-z-kryshkoiu-1052239/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/22/78905929771929_+5535a4cc73.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/66083103165232_+229d6cc2a9.jpg</image>
+            <priceRUAH>3299</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1052239</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501702562</param>
+            <param name="Код УКТ ЗЕД">7323 93 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1072317</id>
             <categoryId>20</categoryId>
             <code>1072317</code>
@@ -7958,6 +8506,30 @@
             <param name="Гарантійний строк, міс.">24</param>
             <param name="Штрихкод">6424002014768</param>
             <param name="Код УКТ ЗЕД">8213000000</param>
+            <param name="Категорія Хорошоп">FISKARS / Товари для творчості / Ножиці для паперу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1023916</id>
+            <categoryId>23</categoryId>
+            <code>1023916</code>
+            <barcode>6424002006749</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці дитячі блискучо-фіолетові Fiskars (1023916)</name>
+            <description><![CDATA[<p><span style="font-size:18px;"><b></b></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Ножиці дитячі блискучо-фіолетові Fiskars 1023916</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002006749)</span> &mdash; ручний різальний інструмент для дітей, призначений для безпечного та контрольованого розрізання паперу, картону, тканини та інших легких матеріалів. Використовуються в навчальних і творчих проектах, школі, на заняттях із рукоділля та в домашніх творчих іграх.</span></p> <p><span style="font-size:18px;"><b>Призначення:</b> </span><span style="font-size:14px;">підходять для дитячої творчості, шкільних завдань, вирізання паперових елементів, аплікацій та інших видів роботи з легкими матеріалами, де важливі контроль і безпека при використанні ножиць.</span></p> <p><span style="font-size:18px;"><b>Конструкція:</b></span><span style="font-size:14px;"> ножиці мають гострі, але безпечні леза з обмеженим ризиком травмування, адаптовані до дитячих рук. Ергономічні ручки зі спеціальними отворами забезпечують зручний захват для малої долоні та сприяють правильному положенню пальців під час роботи.</span></p> <p><span style="font-size:18px;"><b>Матеріали:</b> </span><span style="font-size:14px;">леза виготовлені зі сталі, що забезпечує достатню гостроту для розрізання паперу та аналогічних матеріалів. Руків&rsquo;я виконано з міцного пластику з блискучо‑фіолетовим покриттям, що додає візуальної привабливості.</span></p> <p><span style="font-size:18px;"><b>Особливості:</b> </span><span style="font-size:14px;">ножиці належать до дитячої серії бренду Fiskars та призначені для безпечної роботи з матеріалами у творчих і навчальних завданнях.</span></p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dytiachi-blyskucho-fioletovi-fiskars-1023916/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nozhytsi-dytiachi-blyskucho-fioletovi-fiskars-1023916-66428126184989_+19b76a209f.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nozhytsi-dytiachi-blyskucho-fioletovi-fiskars-1023916-41568969626995_+140f5d5925.jpg</image>
+            <priceRUAH>249</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <guarantee type="manufacturer">24</guarantee>
+            <param name="Артикул">1023916</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Гарантійний строк, міс.">24</param>
+            <param name="Штрихкод">6424002006749</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Товари для творчості / Ножиці для паперу</param>
             <condition>0</condition>
         </item>
@@ -8963,6 +9535,51 @@
             <param name="Штрихкод">6424002017455</param>
             <param name="Код УКТ ЗЕД">8213 00 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Товари для творчості / Ножиці для паперу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1000816</id>
+            <categoryId>23</categoryId>
+            <code>1000816</code>
+            <barcode>6411501985972</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці для паперу Fiskars Classic 17 см (1000816)</name>
+            <description><![CDATA[<p><strong>Ножиці для паперу Fiskars Classic 17 см</strong> — класичні ножиці Fiskars із впізнаваними помаранчевими ручками.</p><h3>Для чого</h3><p>Різання паперу, картону, фото та стрічки, офісні й домашні справи.</p><h3>Конструкція</h3><ul><li>Гострі леза довжиною 17 см.</li><li>Ергономічні ручки.</li></ul><h3>Матеріали</h3><p>Леза — з нержавіючої сталі, ручки — пластикові.</p><h3>Переваги</h3><p>Класика Fiskars: надійні та довговічні.</p><p><strong>Комплектація:</strong> ножиці Fiskars Classic — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-paperu-fiskars-classic-17-sm-1000816/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/36/29840084959474_+f2915d22f3.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/36/56993432813546_+0a155ec9a3.jpg</image>
+            <priceRUAH>549</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1000816</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501985972</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Товари для творчості / Ножиці для паперу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1066461</id>
+            <categoryId>25</categoryId>
+            <code>1066461</code>
+            <barcode>6424002016410</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці універсальні Fiskars з принтом «Ліс» (1066461)</name>
+            <description><![CDATA[<p><strong>Ножиці універсальні Fiskars з принтом «Ліс»</strong> — практичні ножиці з декоративним принтом на ручках.</p><h3>Для чого</h3><p>Різання паперу, картону, стрічки, творчі заняття, домашні та офісні справи.</p><h3>Конструкція</h3><ul><li>Гострі леза.</li><li>Зручні ручки з принтом.</li></ul><h3>Матеріали</h3><p>Леза — з нержавіючої сталі, ручки — пластикові.</p><h3>Переваги</h3><p>Гарний дизайн у поєднанні з практичністю.</p><p><strong>Комплектація:</strong> ножиці Fiskars — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-universalni-fiskars-z-pryntom-lis-1066461/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/38/97931849282579_+9e76f00c48.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/38/89624998042153_+5571459b6c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/38/40353581062251_+7d4cd862de.jpg</image>
+            <priceRUAH>499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1066461</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002016410</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Ножиці / Універсальні ножиці Fiskars</param>
             <condition>0</condition>
         </item>
         <item>
@@ -11322,8 +11939,61 @@
             <barcode>6411501310835</barcode>
             <vendor>Fiskars</vendor>
             <name>Набір Fiskars: Сокира-колун Solid A18 1052045 + Вила садові White 1070715</name>
-            <description><![CDATA[<p><strong>Сокира-колун Solid A18+Вила садові White - (штрихкод 6411501310835)</strong> - <strong>Набір Fiskars</strong>&nbsp;для роботи з деревиною та догляду за садом. Практичне рішення для заготівлі дров, роботи з ґрунтом і виконання основних господарських завдань на ділянці.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір Fiskars включає сокиру-колун Solid A18 та садові вила White. Сокира призначена для розколювання деревини та заготівлі дров, а вила &mdash; для роботи з ґрунтом, переміщення рослинних матеріалів та виконання садових робіт. Інструменти доповнюють один одного та підходять для використання вдома, на дачі й у саду.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для різних видів господарських і садових робіт.</p> <p><a href="https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/"><strong>Сокира-колун Fiskars Solid A18</strong></a></p> <p>Сокира-колун для розколювання колод і полін та заготівлі дров. Спеціальна форма леза допомагає ефективно розділяти деревину, а міцна конструкція підходить для регулярного використання.</p> <p><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White</strong></a></p> <p>Садові вила для роботи з ґрунтом, переміщення трави, листя та інших рослинних матеріалів. Практичний інструмент для підготовки ґрунту, догляду за грядками та виконання різноманітних робіт на ділянці.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання основних садових і господарських завдань.</p> <ol> <li> <p>Розколювання деревини та заготівля дров.</p> </li> <li> <p>Робота з колодами та полінами.</p> </li> <li> <p>Робота з ґрунтом і підготовка грядок.</p> </li> <li> <p>Переміщення трави, листя та рослинних матеріалів.</p> </li>
-</ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання сокири-колуна та садових вил.</p> </li> <li> <p>Підходить для дому, дачі та приватної ділянки.</p> </li> <li> <p>Сокира ефективна для роботи з деревиною.</p> </li> <li> <p>Вила зручні для різноманітних садових робіт.</p> </li> <li> <p>Універсальний набір для господарських завдань.</p> </li>
+            <description><![CDATA[<p><strong>Сокира-колун Solid A18+Вила садові White - (штрихкод 6411501310835)</strong> - <strong>Набір Fiskars</strong>&nbsp;для роботи з деревиною та догляду за садом. Практичне рішення для заготівлі дров, роботи з ґрунтом і виконання основних господарських завдань на ділянці.</p>
+
+<p><strong>Опис набору Fiskars</strong></p>
+
+<p>Набір Fiskars включає сокиру-колун Solid A18 та садові вила White. Сокира призначена для розколювання деревини та заготівлі дров, а вила &mdash; для роботи з ґрунтом, переміщення рослинних матеріалів та виконання садових робіт. Інструменти доповнюють один одного та підходять для використання вдома, на дачі й у саду.</p>
+
+<p><strong>Що входить у комплект</strong></p>
+
+<p>Набір включає два практичні інструменти для різних видів господарських і садових робіт.</p>
+
+<p><a href="https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/"><strong>Сокира-колун Fiskars Solid A18</strong></a></p>
+
+<p>Сокира-колун для розколювання колод і полін та заготівлі дров. Спеціальна форма леза допомагає ефективно розділяти деревину, а міцна конструкція підходить для регулярного використання.</p>
+
+<p><a href="https://fiskars-gratis.com.ua/vyla-sadovi-white/"><strong>Вила садові Fiskars White</strong></a></p>
+
+<p>Садові вила для роботи з ґрунтом, переміщення трави, листя та інших рослинних матеріалів. Практичний інструмент для підготовки ґрунту, догляду за грядками та виконання різноманітних робіт на ділянці.</p>
+
+<p><strong>Застосування</strong></p>
+
+<p>Набір використовується для виконання основних садових і господарських завдань.</p>
+
+<ol>
+	<li>
+	<p>Розколювання деревини та заготівля дров.</p>
+	</li>
+	<li>
+	<p>Робота з колодами та полінами.</p>
+	</li>
+	<li>
+	<p>Робота з ґрунтом і підготовка грядок.</p>
+	</li>
+	<li>
+	<p>Переміщення трави, листя та рослинних матеріалів.</p>
+	</li>
+</ol>
+
+<p><strong>Основні переваги набору</strong></p>
+
+<ol>
+	<li>
+	<p>Практичне поєднання сокири-колуна та садових вил.</p>
+	</li>
+	<li>
+	<p>Підходить для дому, дачі та приватної ділянки.</p>
+	</li>
+	<li>
+	<p>Сокира ефективна для роботи з деревиною.</p>
+	</li>
+	<li>
+	<p>Вила зручні для різноманітних садових робіт.</p>
+	</li>
+	<li>
+	<p>Універсальний набір для господарських завдань.</p>
+	</li>
 </ol>]]></description>
             <url>https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18vyla-sadovi-white/</url>
             <image>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-34700090871095_+ab46608c96.jpg</image>
@@ -11627,7 +12297,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-15148862946016_+786de3c14e.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-53329441078319_+2f2d5b82c5.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-74312667820762_+f161271163.png</image>
-            <priceRUAH>1999</priceRUAH>
+            <priceRUAH>2499</priceRUAH>
             <stock>В наявності</stock>
             <param name="Артикул">1075839107583</param>
             <param name="Бренд">Fiskars</param>
@@ -12942,6 +13612,27 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1027204</id>
+            <categoryId>27</categoryId>
+            <code>1027204</code>
+            <barcode>6411501701220</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці будівельні універсальні Fiskars PowerArc 21см (1027204)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці будівельні універсальні Fiskars PowerArc 21см</span></strong></p> <p>Ножиці для щільних матеріалів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходять для різання бляхи, сітки, кабелю, дроту, пластику, картону та інших твердих матеріалів у ремонті, будівництві й монтажі.</p> <p><strong>Конструкція:</strong>&nbsp;важіль у конструкції підсилює зусилля руки, а ручки дають надійний хват. Фіксатор тримає ножиці закритими при зберіганні. Краї металу після різу гострі, тому краще працювати в рукавицях і окулярах.</p> <p><strong>Матеріали:</strong>&nbsp;леза з нержавіючої сталі, ручки з армованого пластику з м'якими накладками.</p> <p><strong>Особливості:</strong>&nbsp;ці ножиці Fiskars розраховані на щільні матеріали, які звичайні ножиці не беруть: форма лез концентрує зусилля в точці різу.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці будівельні універсальні Fiskars PowerArc 21см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-budivelni-universalni-fiskars-powerarc-21sm-1027204/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nozhic-budveln-unversaln-fiskars-powerarc-21sm-1027204-38960490865641_+2dee4419db.jpg</image>
+            <priceRUAH>1299</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1027204</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501701220</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Інструменти для дому</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1020223</id>
             <categoryId>27</categoryId>
             <code>1020223</code>
@@ -12981,6 +13672,48 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501610188</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Інструменти для дому</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027206</id>
+            <categoryId>27</categoryId>
+            <code>1027206</code>
+            <barcode>6411501701244</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці для складних завдань Fiskars PowerArc (1027206)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці для складних завдань Fiskars PowerArc</span></strong></p> <p>Ножиці для щільних матеріалів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходять для різання бляхи, сітки, кабелю, дроту, пластику, картону та інших твердих матеріалів у ремонті, будівництві й монтажі.</p> <p><strong>Конструкція:</strong>&nbsp;важіль у конструкції підсилює зусилля руки, а ручки дають надійний хват. Фіксатор тримає ножиці закритими при зберіганні. Краї металу після різу гострі, тому краще працювати в рукавицях і окулярах.</p> <p><strong>Матеріали:</strong>&nbsp;леза з нержавіючої сталі, ручки з армованого пластику з м'якими накладками.</p> <p><strong>Особливості:</strong>&nbsp;ці ножиці Fiskars розраховані на щільні матеріали, які звичайні ножиці не беруть: форма лез концентрує зусилля в точці різу.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці для складних завдань Fiskars PowerArc — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-skladnykh-zavdan-fiskars-powerarc-1027206/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nozhic-dlja-skladnix-zavdan-fiskars-powerarc-1027206-18681998895257_+a74ffc9e19.jpg</image>
+            <priceRUAH>1599</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1027206</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501701244</param>
+            <param name="Код УКТ ЗЕД">8213 00 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Інструменти для дому</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027205</id>
+            <categoryId>27</categoryId>
+            <code>1027205</code>
+            <barcode>6411501701237</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ножиці універсальні Fiskars PowerArc 26см (1027205)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Ножиці універсальні Fiskars PowerArc 26см</span></strong></p> <p>Ножиці для щільних матеріалів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходять для різання бляхи, сітки, кабелю, дроту, пластику, картону та інших твердих матеріалів у ремонті, будівництві й монтажі.</p> <p><strong>Конструкція:</strong>&nbsp;важіль у конструкції підсилює зусилля руки, а ручки дають надійний хват. Фіксатор тримає ножиці закритими при зберіганні. Краї металу після різу гострі, тому краще працювати в рукавицях і окулярах.</p> <p><strong>Матеріали:</strong>&nbsp;леза з нержавіючої сталі, ручки з армованого пластику з м'якими накладками.</p> <p><strong>Особливості:</strong>&nbsp;ці ножиці Fiskars розраховані на щільні матеріали, які звичайні ножиці не беруть: форма лез концентрує зусилля в точці різу.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці універсальні Fiskars PowerArc 26см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nozhytsi-universalni-fiskars-powerarc-26sm-1027205/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nozhic-unversaln-fiskars-powerarc-26sm-1027205-47197810153024_+2d142223ec.jpg</image>
+            <priceRUAH>1799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1027205</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501701237</param>
             <param name="Код УКТ ЗЕД">8213 00 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Інструменти для дому</param>
             <condition>0</condition>
@@ -13185,6 +13918,29 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1001425</id>
+            <categoryId>27</categoryId>
+            <code>1001425</code>
+            <barcode>6411501360380</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Набір QuikFit Fiskars насадка для очищення водостоку (1001414) + Тримач телескопічний (1000665) (1001425)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір QuikFit Fiskars насадка для очищення водостоку (1001414) + Тримач телескопічний (1000665)</span></strong></p> <p>Господарський аксесуар для саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;стане в пригоді для щоденних справ на ділянці: прибирання, збору врожаю, впорядкування інструменту чи захисту рук.</p> <p><strong>Конструкція:</strong>&nbsp;виріб розрахований на роботу просто неба, з вологою і брудом. Після роботи виріб достатньо очистити від землі та просушити. Довжина ручки регулюється під зріст і задачу.</p> <p><strong>Матеріали:</strong>&nbsp;сталева й пластикова робоча частина з кріпленням, сумісним з усіма ручками QuikFit.</p> <p><strong>Особливості:</strong>&nbsp;quikFit — модульна система Fiskars: насадки ставляться на спільні ручки різної довжини. Ручка QuikFit продається окремо.</p> <p><strong>Комплектація:</strong>&nbsp;Набір QuikFit Fiskars насадка для очищення водостоку (1001414) + Тримач телескопічний (1000665) — 1 набір.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-quikfit-fiskars-nasadka-dlia-ochyshchennia-vodostoku-1001414-trymach-teleskopichnyi-1000665-1001425/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/10/nabr-quikfit-fiskars-nasadka-dlja-ochishennja-vodostoku-1001414-trimach-teleskopchniy-1000665-1001425-19617351656906_+40f887cf47.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/nabr-quikfit-fiskars-nasadka-dlja-ochishennja-vodostoku-1001414-trimach-teleskopchniy-1000665-1001425-97027633543315_+252694ad56.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/nabr-quikfit-fiskars-nasadka-dlja-ochishennja-vodostoku-1001414-trimach-teleskopchniy-1000665-1001425-83485162953151_+ad85ba2a48.jpg</image>
+            <priceRUAH>2999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1001425</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501360380</param>
+            <param name="Код УКТ ЗЕД">9603 90 91 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Інструменти для дому</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1000601</id>
             <categoryId>29</categoryId>
             <code>1000601</code>
@@ -13373,6 +14129,30 @@
             <param name="Штрихкод">20335025820</param>
             <param name="Код УКТ ЗЕД">8441 10 30 00</param>
             <param name="Категорія Хорошоп">FISKARS / Товари для творчості / Різаки для паперу</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1019352</id>
+            <categoryId>32</categoryId>
+            <code>1019352</code>
+            <barcode>6411501430625</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Щітка зі скребком Fiskars SnowXpert (1019352)</name>
+            <description><![CDATA[<p data-end="285" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Щітка зі скребком Fiskars SnowXpert 1019352</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501430625)</span> &mdash; ручний зимовий інструмент для прибирання снігу та льоду з поверхонь автомобілів, сходинок, терас і доріжок. Використовується для зчищення свіжого та підмерзлого снігу, а також видалення льодових нашарувань без пошкодження поверхні.</span></p> <p data-end="486" data-start="287"><span style="font-size:18px;"><strong data-end="303" data-start="287">Призначення:</strong> </span><span style="font-size:14px;">підходить для очищення скляних, металевих та пластикових поверхонь автомобіля (люк, капот, дах, вікна), сходів, ґанку та інших відкритих ділянок від снігу й криги в зимовий період.</span></p> <p data-end="761" data-start="488"><span style="font-size:18px;"><strong data-end="504" data-start="488">Конструкція:</strong> </span><span style="font-size:14px;">інструмент поєднує щітку з жорсткими щетинками для зчищення пухкого снігу та плоский скребок для видалення льоду й підмерзлих нашарувань. Довга рукоятка забезпечує досяжність до віддалених ділянок, а конструкція дозволяє ефективно працювати однією рукою.</span></p> <p data-end="1007" data-start="763"><span style="font-size:18px;"><strong data-end="777" data-start="763">Матеріали:</strong> </span><span style="font-size:14px;">щетина виготовлена з міцного синтетичного матеріалу, стійкого до стирання та низьких температур. Скребок виконаний із твердого пластику, що не дряпає поверхні. Рукоятка &mdash; з матеріалу, адаптованого до холодних умов експлуатації.</span></p> <p data-end="1196" data-start="1009"><span style="font-size:18px;"><strong data-end="1025" data-start="1009">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії SnowXpert бренду Fiskars та призначений для регулярного зимового очищення від снігу й льоду з різних поверхонь.</span></p>]]></description>
+            <url>https://fiskars-gratis.com.ua/shchitka-zi-skrebkom-fiskars-snowxpert-1019352/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/29/shchitka-zi-skrebkom-fiskars-snowxpert-1019352-53220005094607_+8f0db171f7.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/shchitka-zi-skrebkom-fiskars-snowxpert-1019352-78263505540932_+e6dbc48dec.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/shchitka-zi-skrebkom-fiskars-snowxpert-1019352-73635662168729_+42334ac27b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/shchitka-zi-skrebkom-fiskars-snowxpert-1019352-75342532008577_+1eab4c1ebb.jpg</image>
+            <priceRUAH>799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1019352</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501430625</param>
+            <param name="Код УКТ ЗЕД">9603909100</param>
+            <param name="Категорія Хорошоп">FISKARS / Автоаксесуари Fiskars / Щітки та скрібки для авто</param>
             <condition>0</condition>
         </item>
         <item>
@@ -14574,6 +15354,55 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1016475</id>
+            <categoryId>33</categoryId>
+            <code>1016475</code>
+            <barcode>6424002002468</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ніж Norr для овочів (1016475)</name>
+            <description><![CDATA[Ніж Norr для овочів (1016475)]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-norr-dlia-ovochiv/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nizh-norr-dlia-ovochiv-23134238836337_+87d24bbc8b.png</image>
+            <priceRUAH>1899</priceRUAH>
+            <stock>В наявності</stock>
+            <guarantee type="manufacturer">12</guarantee>
+            <param name="Артикул">1016475</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Гарантійний строк, міс.">12</param>
+            <param name="Штрихкод">6424002002468</param>
+            <param name="Код УКТ ЗЕД">8204200000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1024386</id>
+            <categoryId>33</categoryId>
+            <code>1024386</code>
+            <barcode>3359900243862</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ніж канцелярський Premium Precision №11 (1024386)</name>
+            <description><![CDATA[Ніж канцелярський Premium Precision №11 (1024386)]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-kantseliarskyi-premium-precision-11/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nizh-kantseliarskyi-premium-precision-11-61755624956270_+930ee77e60.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nizh-kantseliarskyi-premium-precision-11-51529246658659_+3e9c85b25f.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nizh-kantseliarskyi-premium-precision-11-93662975829669_+77d8ae8be0.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nizh-kantseliarskyi-premium-precision-11-39632588729864_+6c7a6a8db9.png</image>
+            <priceRUAH>499</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <guarantee type="manufacturer">12</guarantee>
+            <param name="Артикул">1024386</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Гарантійний строк, міс.">12</param>
+            <param name="Штрихкод">3359900243862</param>
+            <param name="Код УКТ ЗЕД">8206200000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1016474</id>
             <categoryId>33</categoryId>
             <code>1016474</code>
@@ -15097,6 +15926,125 @@
             <param name="Штрихкод">6424002015581</param>
             <param name="Код УКТ ЗЕД">8211920000</param>
             <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052471</id>
+            <categoryId>36</categoryId>
+            <code>1052471</code>
+            <barcode>13658161177</barcode>
+            <vendor>Gerber</vendor>
+            <name>Ніж для риби Gerber (1052471)</name>
+            <description><![CDATA[<p><strong>Ніж для риби Gerber</strong> — ніж американського бренду Gerber для оброблення улову.</p><h3>Для чого</h3><p>Філетування та оброблення риби на риболовлі, у польових умовах і на кухні.</p><h3>Конструкція</h3><ul><li>Тонке гнучке лезо точно відділяє філе від кісток.</li><li>Рукоятка з неслизьким покриттям.</li></ul><h3>Матеріали</h3><p>Лезо — з нержавіючої сталі, стійкої до вологи.</p><h3>Переваги</h3><p>Ніж зручно тримати навіть мокрими руками, він не боїться корозії.</p><p><strong>Комплектація:</strong> ніж для риби Gerber — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-dlia-ryby-gerber-1052471/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/11/67779600563112_+728d3f4e1e.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/11/70358469717090_+a1fb5f2749.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/11/57723632044862_+4a0ef662ab.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/11/69639648221579_+26d5cb34c1.jpg</image>
+            <priceRUAH>2449</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1052471</param>
+            <param name="Бренд">Gerber</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">13658161177</param>
+            <param name="Код УКТ ЗЕД">8211920000</param>
+            <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Ножі рибальські</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1016478</id>
+            <categoryId>33</categoryId>
+            <code>1016478</code>
+            <barcode>6424002002482</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Ніж для шеф-кухаря Fiskars Norr великий (1016478)</name>
+            <description><![CDATA[<p><strong>Ніж для шеф-кухаря Fiskars Norr великий</strong> — головний ніж на кухні з колекції Norr у скандинавському стилі.</p><h3>Для чого</h3><p>Нарізання, шаткування та подрібнення м'яса, риби, овочів і зелені.</p><h3>Конструкція</h3><ul><li>Широке лезо з плавним вигином для різання «перекатом».</li><li>Збалансована рукоятка.</li></ul><h3>Матеріали</h3><p>Лезо — з високоякісної нержавіючої сталі, рукоятка — дерев'яна.</p><h3>Колекція</h3><p>Norr поєднує скандинавський дизайн і природні матеріали. Ніж відмінно гострий і добре збалансований.</p><p><strong>Комплектація:</strong> ніж шеф-кухаря Fiskars Norr — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-fiskars-norr-velykyi-1016478/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/26/73576724295788_+7f9cd3c089.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/41552801585695_+4d0d819317.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/36057805923710_+b6f4a0e35a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/66646893896817_+aac96f9ded.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/94409562355926_+7b32a01a13.jpg</image>
+            <priceRUAH>3299</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1016478</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002002482</param>
+            <param name="Код УКТ ЗЕД">8211 92 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027848</id>
+            <categoryId>35</categoryId>
+            <code>1027848</code>
+            <barcode>13658157644</barcode>
+            <vendor>Gerber</vendor>
+            <name>Ніж складний Gerber 06 Tanto (1027848)</name>
+            <description><![CDATA[<p><strong>Ніж складний Gerber 06 Tanto</strong> — тактичний складний ніж із клинком танто для інтенсивного використання.</p><h3>Для чого</h3><p>Тактичне застосування, виживання, туризм, риболовля й полювання, складні щоденні завдання, де потрібен міцний клинок.</p><h3>Конструкція</h3><ul><li>Клинок танто з посиленим вістрям.</li><li>Потужний замок фіксує лезо, відкривається однією рукою.</li><li>Ергономічна рукоятка з кліпсою для носіння.</li></ul><h3>Матеріали</h3><p>Клинок — з високоякісної сталі, рукоятка — з міцного композиту з текстурою для впевненого хвата.</p><h3>Переваги</h3><p>Міцне вістря для проколювання й важкої роботи, надійна фіксація леза, витривалість у польових умовах.</p><p><strong>Комплектація:</strong> ніж Gerber 06 Tanto — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-06-tanto-1027848/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/40/22224021727974_+9fa5d1526a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/40/43711187874870_+cbe72a92f7.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/40/24835036049763_+08eff6602e.png</image>
+            <priceRUAH>5099</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1027848</param>
+            <param name="Бренд">Gerber</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">13658157644</param>
+            <param name="Код УКТ ЗЕД">8211930000</param>
+            <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1013849</id>
+            <categoryId>35</categoryId>
+            <code>1013849</code>
+            <barcode>13658135390</barcode>
+            <vendor>Gerber</vendor>
+            <name>Ніж складний Gerber Moment Folding Sheath з чохлом (1013849)</name>
+            <description><![CDATA[<p><strong>Ніж складний Gerber Moment Folding Sheath з чохлом</strong> — складний ніж для полювання та активного відпочинку з чохлом на пояс.</p><h3>Для чого</h3><p>Полювання, риболовля, походи, роботи в таборі та на природі.</p><h3>Конструкція</h3><ul><li>Клинок із краплеподібним вістрям фіксується замком.</li><li>Ергономічна рукоятка з прогумованими вставками для надійного хвата.</li></ul><h3>Матеріали</h3><p>Клинок — з нержавіючої сталі, рукоятка — пластикова з гумовими накладками.</p><h3>Переваги</h3><p>Чохол для носіння на поясі, універсальна форма клинка та зручна рукоятка.</p><p><strong>Комплектація:</strong> ніж Gerber Moment — 1 шт., чохол — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-moment-folding-sheath-z-chokhlom-1013849/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/41/26682292379595_+859ca550c4.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/41/27370501861611_+95f3ddf950.jpg</image>
+            <priceRUAH>1999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1013849</param>
+            <param name="Бренд">Gerber</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">13658135390</param>
+            <param name="Код УКТ ЗЕД">8211930000</param>
+            <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052460</id>
+            <categoryId>35</categoryId>
+            <code>1052460</code>
+            <barcode>13658161245</barcode>
+            <vendor>Gerber</vendor>
+            <name>Ніж складний Gerber Randy Newberg (1052460)</name>
+            <description><![CDATA[<p><strong>Ніж складний Gerber Randy Newberg</strong> — мисливський ніж, розроблений разом з відомим американським мисливцем Ренді Ньюбергом для оброблення дичини в полі.</p><h3>Для чого</h3><p>Полювання, оброблення та білування дичини, роботи в таборі, походи й риболовля.</p><h3>Конструкція</h3><ul><li>Надійний замок клинка.</li><li>Форма леза підібрана для точних різів під час оброблення туші.</li><li>Ергономічна рукоятка дає контроль навіть у вологих руках.</li></ul><h3>Матеріали</h3><p>Клинок — з якісної сталі, яка добре тримає заточку. Рукоятка — з міцного матеріалу з неслизькою поверхнею.</p><h3>Переваги</h3><p>Спеціалізований мисливський ніж Gerber: безпечна фіксація клинка, зручний для тривалої роботи.</p><p><strong>Комплектація:</strong> ніж Gerber Randy Newberg — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-randy-newberg-1052460/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/42/46316423894380_+212b5a6fe1.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/42/93644138895162_+4058615265.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/42/96952151426134_+c919148482.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/42/20016930522515_+e5767b8c4c.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/42/55602614116539_+10d2ee4227.png</image>
+            <priceRUAH>2999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1052460</param>
+            <param name="Бренд">Gerber</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">13658161245</param>
+            <param name="Код УКТ ЗЕД">8211930000</param>
+            <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16334,6 +17282,32 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1023751</id>
+            <categoryId>39</categoryId>
+            <code>1023751</code>
+            <barcode>6424002005940</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Сотейник Fiskars Rotisser 24 см (1023751)</name>
+            <description><![CDATA[<p><strong>Сотейник Fiskars Rotisser 24 см</strong> — для тушкування, гасіння та соусів.</p><h3>Для чого</h3><p>Тушкування м'яса й овочів, рагу, соуси й підливки, смаження з подальшим гасінням.</p><h3>Конструкція</h3><ul><li>Високі стінки й товсте дно рівномірно розподіляють тепло.</li><li>Ручки зручні для перенесення.</li></ul><h3>Матеріали</h3><p>Алюміній з антипригарним покриттям.</p><h3>Переваги</h3><p>Універсальний посуд для багатьох страв, легко миється.</p><p><strong>Комплектація:</strong> сотейник Fiskars Rotisser 24 см — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-rotisser-24-sm-1023751/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/10/83025221176363_+c37b7dc7ea.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/53592987283663_+3c0b2c952d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/60148070507932_+bf9fbc988f.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/11632283677023_+6a883cb84a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/13930163871989_+70e21516be.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/10/71198176607616_+d80607cff1.jpg</image>
+            <priceRUAH>5565</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1023751</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6424002005940</param>
+            <param name="Код УКТ ЗЕД">7615108000</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1072315</id>
             <categoryId>39</categoryId>
             <code>1072315</code>
@@ -16945,6 +17919,49 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1023658</id>
+            <categoryId>40</categoryId>
+            <code>1023658</code>
+            <barcode>6411501510303</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Розприскувач імпульсний з клапаном Fiskars (1023658)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Розприскувач імпульсний з клапаном Fiskars</span></strong></p> <p>Аксесуар для поливу ділянки від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;допомагає рівномірно поливати газон, грядки і клумби.</p> <p><strong>Конструкція:</strong>&nbsp;сумісний зі стандартними садовими шлангами та з'єднувачами. Підходить для сезонного поливу на дачі. Перед зимою воду зливають, а елементи поливу чистять і зберігають у сухому місці.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Розприскувач імпульсний з клапаном Fiskars — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/rozpryskuvach-impulsnyi-z-klapanom-fiskars-1023658/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/43/rozpriskuvach-mpulsniy-z-klapanom-fiskars-1023658-82460928271865_+f512b25c94.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/43/rozpriskuvach-mpulsniy-z-klapanom-fiskars-1023658-46126541963429_+e32cb59612.jpg</image>
+            <priceRUAH>2199</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1023658</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501510303</param>
+            <param name="Код УКТ ЗЕД">8424 20 00 90</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий полив / Розприскувачі</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1024092</id>
+            <categoryId>40</categoryId>
+            <code>1024092</code>
+            <barcode>6411501510488</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Фільтр для розпилювача Fiskars 2 шт. (1024092)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Фільтр для розпилювача Fiskars 2 шт.</span></strong></p> <p>Аксесуар для поливу ділянки від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;допомагає рівномірно поливати газон, грядки і клумби.</p> <p><strong>Конструкція:</strong>&nbsp;сумісний зі стандартними садовими шлангами та з'єднувачами. Підходить для сезонного поливу на дачі. Перед зимою воду зливають, а елементи поливу чистять і зберігають у сухому місці.</p> <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p> <p><strong>Особливості:</strong>&nbsp;fiskars — фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p> <p><strong>Комплектація:</strong>&nbsp;Фільтр для розпилювача Fiskars 2 шт. — 2 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/filtr-dlia-rozpyliuvacha-fiskars-2-sht.-1024092/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/46/fltr-dlja-rozpiluvacha-fiskars-2-sht.-1024092-34975914826458_+036be9afc8.jpg</image>
+            <priceRUAH>199</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1024092</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501510488</param>
+            <param name="Код УКТ ЗЕД">8421 21 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий полив / Розприскувачі</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1027528</id>
             <categoryId>42</categoryId>
             <code>1027528</code>
@@ -17361,6 +18378,28 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1073082</id>
+            <categoryId>42</categoryId>
+            <code>1073082</code>
+            <barcode>6411501600875</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Гілкоріз садовий універсальний Fiskars Solid UP 69 (1073082)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Гілкоріз садовий універсальний Fiskars Solid UP 69</span></strong></p> <p>Гілкоріз для обрізки дерев і кущів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним видаляють сухі та зайві гілки, проріджують крону, обрізають плодові дерева, смородину, аґрус і декоративні чагарники. Довгі важелі дозволяють дотягнутися вглиб куща і перерізати гілку без великого зусилля.</p> <p><strong>Конструкція:</strong>&nbsp;леза з'єднані міцним шарніром, а упори на ручках гасять удар у момент змикання. Інструмент тримають двома руками, що дає контроль при різі товстих гілок.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Гілкоріз садовий універсальний Fiskars Solid UP 69 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/hilkoriz-sadovyi-universalnyi-fiskars-solid-up-69-1073082/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/49/glkorz-sadoviy-unversalniy-fiskars-solid-up-69-1073082-36641543039481_+625d2329dd.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/49/glkorz-sadoviy-unversalniy-fiskars-solid-up-69-1073082-95658034658018_+8fff4dca1f.jpg</image>
+            <priceRUAH>3799</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1073082</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501600875</param>
+            <param name="Код УКТ ЗЕД">8201 60 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Гілкорізи</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1023625</id>
             <categoryId>42</categoryId>
             <code>1023625</code>
@@ -17496,6 +18535,29 @@
             <condition>0</condition>
         </item>
         <item>
+            <id>1023634</id>
+            <categoryId>42</categoryId>
+            <code>1023634</code>
+            <barcode>6411501150172</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Гілкоріз висотний телескопічний з пилкою Fiskars PowerGear UPX86 (1023634)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Гілкоріз висотний телескопічний з пилкою Fiskars PowerGear UPX86</span></strong></p> <p>Гілкоріз для обрізки дерев і кущів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним видаляють сухі та зайві гілки, проріджують крону, обрізають плодові дерева, смородину, аґрус і декоративні чагарники. Довгі важелі дозволяють дотягнутися вглиб куща і перерізати гілку без великого зусилля.</p> <p><strong>Конструкція:</strong>&nbsp;леза з'єднані міцним шарніром, а упори на ручках гасять удар у момент змикання. Інструмент тримають двома руками, що дає контроль при різі товстих гілок. Довга чи телескопічна штанга дозволяє обрізати гілки на висоті без драбини. До комплекту входить пилка для гілок, товщих за можливості головки.</p> <p><strong>Матеріали:</strong>&nbsp;загартовані сталеві леза з антифрикційним шаром, корпус і ручки з композиту, що витримує навантаження і вологу.</p> <p><strong>Особливості:</strong>&nbsp;powerGearX поєднує зубчасту передачу PowerGear з новою формою ручок: механізм підсилює зусилля, тож гілки ріжуться легше.</p> <p><strong>Комплектація:</strong>&nbsp;Гілкоріз висотний телескопічний з пилкою Fiskars PowerGear UPX86 — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/hilkoriz-vysotnyi-teleskopichnyi-z-pylkoiu-fiskars-powergear-upx86-1023634/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/8/glkorz-visotniy-teleskopchniy-z-pilkou-fiskars-powergear-upx86-1023634-29910169885864_+5cc019433d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/8/glkorz-visotniy-teleskopchniy-z-pilkou-fiskars-powergear-upx86-1023634-86418403242217_+8649656f5a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/8/glkorz-visotniy-teleskopchniy-z-pilkou-fiskars-powergear-upx86-1023634-57757614284691_+50110e0db2.jpg</image>
+            <priceRUAH>6999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1023634</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501150172</param>
+            <param name="Код УКТ ЗЕД">8201 60 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Гілкорізи</param>
+            <condition>0</condition>
+        </item>
+        <item>
             <id>1080131</id>
             <categoryId>42</categoryId>
             <code>1080131</code>
@@ -17582,6 +18644,49 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501155764</param>
             <param name="Код УКТ ЗЕД">8201 60 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Гілкорізи</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1001410</id>
+            <categoryId>42</categoryId>
+            <code>1001410</code>
+            <barcode>6411501365255</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Гілкоріз Fiskars QuikFit (1001410)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Гілкоріз Fiskars QuikFit</span></strong></p> <p>Гілкоріз для обрізки дерев і кущів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним видаляють сухі та зайві гілки, проріджують крону, обрізають плодові дерева, смородину, аґрус і декоративні чагарники. Довгі важелі дозволяють дотягнутися вглиб куща і перерізати гілку без великого зусилля.</p> <p><strong>Конструкція:</strong>&nbsp;леза з'єднані міцним шарніром, а упори на ручках гасять удар у момент змикання. Інструмент тримають двома руками, що дає контроль при різі товстих гілок.</p> <p><strong>Матеріали:</strong>&nbsp;сталева й пластикова робоча частина з кріпленням, сумісним з усіма ручками QuikFit.</p> <p><strong>Особливості:</strong>&nbsp;quikFit — модульна система Fiskars: насадки ставляться на спільні ручки різної довжини. Ручка QuikFit продається окремо.</p> <p><strong>Комплектація:</strong>&nbsp;Гілкоріз Fiskars QuikFit — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/hilkoriz-fiskars-quikfit-1001410/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/8/glkorz-fiskars-quikfit-1001410-21163466942840_+cd0129f710.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/8/glkorz-fiskars-quikfit-1001410-70503022684909_+c2004a4993.jpg</image>
+            <priceRUAH>2949</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1001410</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">6411501365255</param>
+            <param name="Код УКТ ЗЕД">8201 60 00 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Гілкорізи</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1000692</id>
+            <categoryId>42</categoryId>
+            <code>1000692</code>
+            <barcode>5905568365286</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Висоторіз Fiskars QuikFit, 620 мм, без штанги (1000692)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Висоторіз Fiskars QuikFit, 620 мм, без штанги</span></strong></p> <p>Гілкоріз для обрізки дерев і кущів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним видаляють сухі та зайві гілки, проріджують крону, обрізають плодові дерева, смородину, аґрус і декоративні чагарники. Довгі важелі дозволяють дотягнутися вглиб куща і перерізати гілку без великого зусилля.</p> <p><strong>Конструкція:</strong>&nbsp;леза з'єднані міцним шарніром, а упори на ручках гасять удар у момент змикання. Інструмент тримають двома руками, що дає контроль при різі товстих гілок.</p> <p><strong>Матеріали:</strong>&nbsp;сталева й пластикова робоча частина з кріпленням, сумісним з усіма ручками QuikFit.</p> <p><strong>Особливості:</strong>&nbsp;quikFit — модульна система Fiskars: насадки ставляться на спільні ручки різної довжини. Ручка QuikFit продається окремо.</p> <p><strong>Комплектація:</strong>&nbsp;Висоторіз Fiskars QuikFit, 620 мм, без штанги — 1 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/vysotoriz-fiskars-quikfit-620-mm-bez-shtanhy-1000692/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/11/visotorz-fiskars-quikfit-620-mm-bez-shtangi-1000692-54232252030932_+9ddf2b7367.jpg</image>
+            <priceRUAH>1899</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1000692</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">5905568365286</param>
+            <param name="Код УКТ ЗЕД">8202 10 00 00</param>
             <param name="Категорія Хорошоп">FISKARS / Садовий інвентар Fiskars / Гілкорізи</param>
             <condition>0</condition>
         </item>
@@ -19907,6 +21012,27 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424006787002</param>
             <param name="Код УКТ ЗЕД">6804 22 90 00</param>
+            <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1002948</id>
+            <categoryId>48</categoryId>
+            <code>1002948</code>
+            <barcode>5702268561228</barcode>
+            <vendor>Fiskars</vendor>
+            <name>Набір ложок для салату Fiskars Functional Form, 2 шт. (1002948)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір ложок для салату Fiskars Functional Form, 2 шт.</span></strong></p> <p>Приладдя для кухні від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;допомагає під час готування й подачі страв удома.</p> <p><strong>Конструкція:</strong>&nbsp;форма продумана для зручної роботи та легкого миття. Вироби однієї колекції Fiskars виглядають як комплект, тож їх легко підібрати для всієї кухні.</p> <p><strong>Матеріали:</strong>&nbsp;нержавіюча сталь або силікон у робочій частині, ручки з міцного пластику з м'якими вставками.</p> <p><strong>Особливості:</strong>&nbsp;functional Form — кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p> <p><strong>Комплектація:</strong>&nbsp;Набір ложок для салату Fiskars Functional Form, 2 шт. — 2 шт.</p>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-lozhok-dlia-salatu-fiskars-functional-form-2-sht.-1002948/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/1/nabr-lozhok-dlja-salatu-fiskars-functional-form-2-sht.-1002948-76656442683969_+b29f9f4775.jpg</image>
+            <priceRUAH>899</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1002948</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Штрихкод">5702268561228</param>
+            <param name="Код УКТ ЗЕД">8215 20 10 00</param>
             <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
             <condition>0</condition>
         </item>
