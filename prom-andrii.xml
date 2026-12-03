@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 04:07">
+<yml_catalog date="2026-12-03 04:42">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -1186,7 +1186,7 @@
     <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>94</quantity_in_stock>
+    <quantity_in_stock>93</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/skovoroda-fiskars-handy-28-sm-1024458-35260909044832_+5273e73a6e.jpg</picture>
     <dimensions>
      <weight unit="kg">1.65</weight>
@@ -1384,7 +1384,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -1412,7 +1412,7 @@
     <price>3599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-93226855119976_+5d5a3d88f3.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-74440498905364_+2f07e7cd24.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-47222597205478_+b9418b08be.jpeg</picture>
@@ -1440,7 +1440,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>34</quantity_in_stock>
+    <quantity_in_stock>33</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-16028398386274_+568d7120db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-12895555606171_+5bcd1c3abd.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-66553987141464_+d2c4756d63.jpeg</picture>
@@ -1525,7 +1525,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -1730,7 +1730,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>186</quantity_in_stock>
+    <quantity_in_stock>185</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -3665,7 +3665,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>63</quantity_in_stock>
+    <quantity_in_stock>62</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -3789,7 +3789,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/nozhytsi-dlia-zhyvoplotu-powergear-hs72sekator-fiskars-softgrip-m-72309225941196_+1c34e34721.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/nozhytsi-dlia-zhyvoplotu-powergear-hs72sekator-fiskars-softgrip-m-33945455706850_+863be53c98.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/nozhytsi-dlia-zhyvoplotu-powergear-hs72sekator-fiskars-softgrip-m-41474072757658_+eca05994e2.png</picture>
@@ -3891,7 +3891,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -4039,7 +4039,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -5219,7 +5219,7 @@
     <price>319</price>
     <currencyId>UAH</currencyId>
     <categoryId>1140</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-46861657243390_+d1c2ae8995.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-82231664622799_+61bc64ffe5.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-67176702943325_+7b3f0ff99f.jpg</picture>
@@ -5409,7 +5409,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>68</quantity_in_stock>
+    <quantity_in_stock>65</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -5725,7 +5725,7 @@
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>321</quantity_in_stock>
+    <quantity_in_stock>320</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-56203335779112_+b9f714d8a3.jpg</picture>
     <dimensions>
@@ -5747,7 +5747,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>518</quantity_in_stock>
+    <quantity_in_stock>519</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -6433,7 +6433,7 @@
     <price>3596</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>618</quantity_in_stock>
+    <quantity_in_stock>617</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839-45127284275523_+cbe8c8c20e.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839-66045806837106_+3a369f856b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839-31485166635165_+a37c59242e.jpg</picture>
@@ -7263,32 +7263,6 @@
     <name_ua><![CDATA[Пілер (1079907)]]></name_ua>
     <description_ua><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер 1079907</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021278)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1079908" group_id="55493" available="true">
-    <url>https://fiskars-gratis.com.ua/piler-y-obraznyi/</url>
-    <oldprice>483</oldprice>
-    <price>399</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-23398994564838_+cd29e570ed.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-92330606287954_+b8534dcc67.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-75152807155931_+f44773385f.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-77755085714844_+4954e85547.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-56648144957730_+424d49fe4b.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-21424955474542_+b708204ada.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1079908</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Пілер Y-образний (1079908)]]></name>
-    <description><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер Y-образний 1079908</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021285)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Пілер Y-образний (1079908)]]></name_ua>
-    <description_ua><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер Y-образний 1079908</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021285)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1079909" group_id="56493" available="true">
     <url>https://fiskars-gratis.com.ua/piler-y-obraznyi-dlia-zhulienu/</url>
     <oldprice>483</oldprice>
@@ -7652,7 +7626,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>501</quantity_in_stock>
+    <quantity_in_stock>500</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -7832,6 +7806,27 @@
     <description><![CDATA[<p data-end="297" data-start="20"><strong data-end="67" data-start="20">Ніж складаний Gerber Asada Folder (1055365)</strong>&nbsp;&mdash; компактний складаний ніж для повсякденного використання, туристичних, побутових та польових завдань. Модель поєднує міцне лезо, надійний механізм фіксації та ергономічну рукоятку, забезпечуючи комфортне й контрольоване різання.</p> <p data-end="461" data-start="299"><strong data-end="315" data-start="299">Призначення:</strong>&nbsp;підходить для виконання повсякденних ріжучих робіт, використання під час туризму, кемпінгу, риболовлі та інших активностей на відкритому повітрі.</p> <p data-end="657" data-start="463"><strong data-end="479" data-start="463">Конструкція:</strong>&nbsp;складаний механізм дозволяє компактно зберігати та транспортувати ніж. Лезо надійно фіксується у відкритому положенні, а кліпса дозволяє закріпити ніж на кишені або спорядженні.</p> <p data-end="800" data-start="659"><strong data-end="673" data-start="659">Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі. Рукоятка виконана з міцного матеріалу з текстурованою поверхнею для надійного утримання.</p> <p data-end="934" data-start="802"><strong data-end="818" data-start="802">Особливості:</strong>&nbsp;компактна складана конструкція, фіксація леза, кишенькова кліпса, ергономічна рукоятка та універсальне призначення.</p> <p data-end="995" data-start="936"><strong data-end="953" data-start="936">Комплектація:</strong>&nbsp;складаний ніж Gerber Asada Folder &mdash; 1 шт.</p>]]></description>
     <name_ua><![CDATA[Ніж складаний Gerber Asada Folder (1055365)]]></name_ua>
     <description_ua><![CDATA[<p data-end="297" data-start="20"><strong data-end="67" data-start="20">Ніж складаний Gerber Asada Folder (1055365)</strong>&nbsp;&mdash; компактний складаний ніж для повсякденного використання, туристичних, побутових та польових завдань. Модель поєднує міцне лезо, надійний механізм фіксації та ергономічну рукоятку, забезпечуючи комфортне й контрольоване різання.</p> <p data-end="461" data-start="299"><strong data-end="315" data-start="299">Призначення:</strong>&nbsp;підходить для виконання повсякденних ріжучих робіт, використання під час туризму, кемпінгу, риболовлі та інших активностей на відкритому повітрі.</p> <p data-end="657" data-start="463"><strong data-end="479" data-start="463">Конструкція:</strong>&nbsp;складаний механізм дозволяє компактно зберігати та транспортувати ніж. Лезо надійно фіксується у відкритому положенні, а кліпса дозволяє закріпити ніж на кишені або спорядженні.</p> <p data-end="800" data-start="659"><strong data-end="673" data-start="659">Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі. Рукоятка виконана з міцного матеріалу з текстурованою поверхнею для надійного утримання.</p> <p data-end="934" data-start="802"><strong data-end="818" data-start="802">Особливості:</strong>&nbsp;компактна складана конструкція, фіксація леза, кишенькова кліпса, ергономічна рукоятка та універсальне призначення.</p> <p data-end="995" data-start="936"><strong data-end="953" data-start="936">Комплектація:</strong>&nbsp;складаний ніж Gerber Asada Folder &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
+<offer id="1062000" group_id="71493" available="true">
+    <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht/</url>
+    <oldprice>1226</oldprice>
+    <price>699</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>1</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/36/nabir-nozhiv-dlia-steiku-6sht-38883339442184_+b8691bf326.png</picture>
+    <dimensions>
+     <weight unit="kg">0.5</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">5</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1062000</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір ножів для стейку 6шт (1062000)]]></name>
+    <description><![CDATA[<p data-end="280" data-start="20"><strong data-end="70" data-start="20">Набір ножів для стейку Fiskars 6 шт. (1062000)</strong>&nbsp;&mdash; практичний комплект із шести однакових столових ножів для нарізання та сервірування стейків, м&#39;ясних і інших страв. Ножі мають гострі зубчасті леза, які легко розрізають м&#39;ясо, не пошкоджуючи його структуру.</p> <p data-end="389" data-start="282"><strong data-end="298" data-start="282">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="555" data-start="391"><strong data-end="407" data-start="391">Конструкція:</strong>&nbsp;ножі оснащені зубчастими лезами, які забезпечують ефективне нарізання м&#39;ясних страв. Ергономічні ручки забезпечують комфортне та надійне утримання.</p> <p data-end="637" data-start="557"><strong data-end="571" data-start="557">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="764" data-start="639"><strong data-end="655" data-start="639">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо, ергономічна форма ручки та зручність у щоденному використанні.</p> <p data-end="810" data-start="766"><strong data-end="783" data-start="766">Комплектація:</strong>&nbsp;ніж для стейку &mdash;&nbsp;<strong data-end="810" data-start="801">6 шт.</strong></p>]]></description>
+    <name_ua><![CDATA[Набір ножів для стейку 6шт (1062000)]]></name_ua>
+    <description_ua><![CDATA[<p data-end="280" data-start="20"><strong data-end="70" data-start="20">Набір ножів для стейку Fiskars 6 шт. (1062000)</strong>&nbsp;&mdash; практичний комплект із шести однакових столових ножів для нарізання та сервірування стейків, м&#39;ясних і інших страв. Ножі мають гострі зубчасті леза, які легко розрізають м&#39;ясо, не пошкоджуючи його структуру.</p> <p data-end="389" data-start="282"><strong data-end="298" data-start="282">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="555" data-start="391"><strong data-end="407" data-start="391">Конструкція:</strong>&nbsp;ножі оснащені зубчастими лезами, які забезпечують ефективне нарізання м&#39;ясних страв. Ергономічні ручки забезпечують комфортне та надійне утримання.</p> <p data-end="637" data-start="557"><strong data-end="571" data-start="557">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="764" data-start="639"><strong data-end="655" data-start="639">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо, ергономічна форма ручки та зручність у щоденному використанні.</p> <p data-end="810" data-start="766"><strong data-end="783" data-start="766">Комплектація:</strong>&nbsp;ніж для стейку &mdash;&nbsp;<strong data-end="810" data-start="801">6 шт.</strong></p>]]></description_ua>
    </offer>
 <offer id="1062002" group_id="72493" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht-chervoni/</url>
@@ -8281,6 +8276,32 @@
     <name_ua><![CDATA[Ківш Norden 1,8 л без покриття (1067637)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Ківш Norden 1,8 л без покриття 1067637</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002017127)</span> &mdash; компактний кухонний посуд із високоякісної нержавіючої сталі для приготування соусів, гарнірів, каш, супів та інших страв. Багатошарова конструкція з алюмінієвим осердям забезпечує рівномірне та ефективне нагрівання по всій поверхні. Модель виготовлена у Фінляндії та має гарантію 25 років.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для варіння, тушкування, приготування соусів, супів, гарнірів та інших страв, особливо тих, що містять багато рідини. Внутрішня мірна шкала дозволяє контролювати об&#39;єм інгредієнтів без використання додаткового посуду.</p>    <p><strong>Конструкція:</strong>&nbsp;ківш має багатошарову конструкцію, що проходить від краю до краю, та товсте 3-мм дно з алюмінієвим осердям між шарами нержавіючої сталі. Ергономічна ручка з нержавіючої сталі розроблена для мінімізації передачі тепла. У комплекті передбачена кришка з нержавіючої сталі.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус, ручка та кришка виготовлені з високоякісної нержавіючої сталі. В основі дна використано алюмінієве осердя для рівномірного розподілу тепла. Внутрішнє антипригарне покриття відсутнє.</p>    <p><strong>Особливості:</strong>&nbsp;об&#39;єм &mdash; 1,8 л, діаметр дна &mdash; 15 см, товщина дна &mdash; 3 мм. Ківш сумісний з усіма типами плит, включаючи індукційні, та витримує температуру до 270 &deg;C на плиті й у духовці. Для тривалого збереження зовнішнього вигляду рекомендоване ручне миття. Виготовлений у Фінляндії.</p>    <p><strong>Комплектація:</strong>&nbsp;ківш Fiskars Norden 1,8 л, кришка з нержавіючої сталі &mdash; 1 комплект.</p>  ]]></description_ua>
    </offer>
+<offer id="1079908" group_id="55493" available="">
+    <url>https://fiskars-gratis.com.ua/piler-y-obraznyi/</url>
+    <oldprice>483</oldprice>
+    <price>399</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-23398994564838_+cd29e570ed.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-92330606287954_+b8534dcc67.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-75152807155931_+f44773385f.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-77755085714844_+4954e85547.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-56648144957730_+424d49fe4b.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/42/piler-y-obraznyi-21424955474542_+b708204ada.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1079908</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Пілер Y-образний (1079908)]]></name>
+    <description><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер Y-образний 1079908</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021285)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Пілер Y-образний (1079908)]]></name_ua>
+    <description_ua><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер Y-образний 1079908</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021285)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1065568" group_id="64493" available="">
     <url>https://fiskars-gratis.com.ua/nizh-dlia-koreneplodiv-essential-11-sm/</url>
     <price>585</price>
@@ -8323,27 +8344,6 @@
     <description><![CDATA[<p data-end="266" data-start="20"><strong><span style="font-size:18px;">Набір Kaimano Tris verdura 1023374</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 8008220042482)</span> &mdash; практичний набір кухонних ножів для обробки овочів, фруктів та інших продуктів. Компактні ножі зручні для щоденного використання на кухні та виконання точних робіт під час нарізання й очищення продуктів.</p> <p data-end="475" data-start="268"><strong data-end="284" data-start="268">Призначення:</strong>&nbsp;підходить для очищення, нарізання та підготовки овочів, фруктів та інших продуктів. Набір стане у пригоді для виконання різноманітних кухонних задач, де потрібні компактні та маневрені ножі.</p> <p data-end="640" data-start="477"><strong data-end="493" data-start="477">Конструкція:</strong>&nbsp;ножі мають компактні леза, зручні для точного контролю під час роботи. Ергономічні ручки забезпечують надійне утримання та комфортне використання.</p> <p data-end="823" data-start="642"><strong data-end="656" data-start="642">Матеріали:</strong>&nbsp;ріжучі елементи виготовлені з нержавіючої сталі, стійкої до корозії та придатної для щоденного використання. Ручки забезпечують комфортне та безпечне утримання ножів.</p> <p data-end="1013" data-start="825"><strong data-end="841" data-start="825">Особливості:</strong>&nbsp;набір складається з трьох кухонних ножів для роботи з овочами та фруктами. Компактний формат дозволяє зручно використовувати ножі для очищення та точної нарізки продуктів.</p> <p data-end="1069" data-start="1015"><strong data-end="1032" data-start="1015">Комплектація:</strong>&nbsp;набір Kaimano Tris Verdura &mdash; 3 ножі.</p>]]></description>
     <name_ua><![CDATA[Набір Kaimano Tris verdura (1023374)]]></name_ua>
     <description_ua><![CDATA[<p data-end="266" data-start="20"><strong><span style="font-size:18px;">Набір Kaimano Tris verdura 1023374</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 8008220042482)</span> &mdash; практичний набір кухонних ножів для обробки овочів, фруктів та інших продуктів. Компактні ножі зручні для щоденного використання на кухні та виконання точних робіт під час нарізання й очищення продуктів.</p> <p data-end="475" data-start="268"><strong data-end="284" data-start="268">Призначення:</strong>&nbsp;підходить для очищення, нарізання та підготовки овочів, фруктів та інших продуктів. Набір стане у пригоді для виконання різноманітних кухонних задач, де потрібні компактні та маневрені ножі.</p> <p data-end="640" data-start="477"><strong data-end="493" data-start="477">Конструкція:</strong>&nbsp;ножі мають компактні леза, зручні для точного контролю під час роботи. Ергономічні ручки забезпечують надійне утримання та комфортне використання.</p> <p data-end="823" data-start="642"><strong data-end="656" data-start="642">Матеріали:</strong>&nbsp;ріжучі елементи виготовлені з нержавіючої сталі, стійкої до корозії та придатної для щоденного використання. Ручки забезпечують комфортне та безпечне утримання ножів.</p> <p data-end="1013" data-start="825"><strong data-end="841" data-start="825">Особливості:</strong>&nbsp;набір складається з трьох кухонних ножів для роботи з овочами та фруктами. Компактний формат дозволяє зручно використовувати ножі для очищення та точної нарізки продуктів.</p> <p data-end="1069" data-start="1015"><strong data-end="1032" data-start="1015">Комплектація:</strong>&nbsp;набір Kaimano Tris Verdura &mdash; 3 ножі.</p>]]></description_ua>
-   </offer>
-<offer id="1062000" group_id="71493" available="">
-    <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht/</url>
-    <oldprice>1226</oldprice>
-    <price>699</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/36/nabir-nozhiv-dlia-steiku-6sht-38883339442184_+b8691bf326.png</picture>
-    <dimensions>
-     <weight unit="kg">0.5</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">5</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1062000</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Набір ножів для стейку 6шт (1062000)]]></name>
-    <description><![CDATA[<p data-end="280" data-start="20"><strong data-end="70" data-start="20">Набір ножів для стейку Fiskars 6 шт. (1062000)</strong>&nbsp;&mdash; практичний комплект із шести однакових столових ножів для нарізання та сервірування стейків, м&#39;ясних і інших страв. Ножі мають гострі зубчасті леза, які легко розрізають м&#39;ясо, не пошкоджуючи його структуру.</p> <p data-end="389" data-start="282"><strong data-end="298" data-start="282">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="555" data-start="391"><strong data-end="407" data-start="391">Конструкція:</strong>&nbsp;ножі оснащені зубчастими лезами, які забезпечують ефективне нарізання м&#39;ясних страв. Ергономічні ручки забезпечують комфортне та надійне утримання.</p> <p data-end="637" data-start="557"><strong data-end="571" data-start="557">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="764" data-start="639"><strong data-end="655" data-start="639">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо, ергономічна форма ручки та зручність у щоденному використанні.</p> <p data-end="810" data-start="766"><strong data-end="783" data-start="766">Комплектація:</strong>&nbsp;ніж для стейку &mdash;&nbsp;<strong data-end="810" data-start="801">6 шт.</strong></p>]]></description>
-    <name_ua><![CDATA[Набір ножів для стейку 6шт (1062000)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="280" data-start="20"><strong data-end="70" data-start="20">Набір ножів для стейку Fiskars 6 шт. (1062000)</strong>&nbsp;&mdash; практичний комплект із шести однакових столових ножів для нарізання та сервірування стейків, м&#39;ясних і інших страв. Ножі мають гострі зубчасті леза, які легко розрізають м&#39;ясо, не пошкоджуючи його структуру.</p> <p data-end="389" data-start="282"><strong data-end="298" data-start="282">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="555" data-start="391"><strong data-end="407" data-start="391">Конструкція:</strong>&nbsp;ножі оснащені зубчастими лезами, які забезпечують ефективне нарізання м&#39;ясних страв. Ергономічні ручки забезпечують комфортне та надійне утримання.</p> <p data-end="637" data-start="557"><strong data-end="571" data-start="557">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="764" data-start="639"><strong data-end="655" data-start="639">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо, ергономічна форма ручки та зручність у щоденному використанні.</p> <p data-end="810" data-start="766"><strong data-end="783" data-start="766">Комплектація:</strong>&nbsp;ніж для стейку &mdash;&nbsp;<strong data-end="810" data-start="801">6 шт.</strong></p>]]></description_ua>
    </offer>
   </offers>
  </shop>
