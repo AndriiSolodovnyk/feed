@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 22:11">
+<yml_catalog date="2026-12-06 03:44">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -226,7 +226,7 @@
     <price>1069</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-dlia-sina-ergocomfort-90489817686205_+145949ee90.png</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -770,7 +770,7 @@
     <price>169</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/perekhidnyk-dlia-rozpyliuvacha-fiskars-1024090-68059703460039_+4b3e351a5e.jpg</picture>
     <dimensions>
      <weight unit="kg">0.6</weight>
@@ -896,7 +896,7 @@
     <price>299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/konektor-dlia-shlanha-fiskars-sol-5-8-1025753-93111066525406_+05ab1276a0.jpg</picture>
     <dimensions>
      <weight unit="kg">0.6</weight>
@@ -1211,7 +1211,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/41/nozhytsi-dlia-kushchiv-fiskars-white-hs53-podarunok-hilkoriz-bilyi-white-l32-53694152285206_+37c40f9a10.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/41/nozhytsi-dlia-kushchiv-fiskars-white-hs53-podarunok-hilkoriz-bilyi-white-l32-85757459351668_+5e352d45ba.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/41/nozhytsi-dlia-kushchiv-fiskars-white-hs53-podarunok-hilkoriz-bilyi-white-l32-26004454274135_+7b1a04a4da.jpeg</picture>
@@ -1504,7 +1504,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -1632,7 +1632,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1090</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/43/instrument-dlia-vydalennia-burianiv-teleskopychnyi-smartfit-1020125-65431477501912_+80659f6ea2.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/43/instrument-dlia-vydalennia-burianiv-teleskopychnyi-smartfit-1020125-32539857287513_+7423617b27.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/43/instrument-dlia-vydalennia-burianiv-teleskopychnyi-smartfit-1020125-46070998568731_+38dddcdf63.png</picture>
@@ -2453,7 +2453,7 @@
     <price>1156</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>116</quantity_in_stock>
+    <quantity_in_stock>115</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/48/hrabli-dlia-lystia-fiskars-ergo-94868965266400_+21ce684b0d.png</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -2906,7 +2906,7 @@
     <price>2925</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-25476939268314_+7c17d0d7d1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-97393820668296_+90733e0307.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-57397928315304_+ede0dcea9c.png</picture>
@@ -3331,7 +3331,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/38/instrument-dlia-vydalennia-burianiv-96288475859217_+f10de849f1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/instrument-dlia-vydalennia-burianiv-57304555138764_+1b26092665.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/instrument-dlia-vydalennia-burianiv-50055512092828_+021da0fc8a.png</picture>
@@ -3542,7 +3542,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>60</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -3916,7 +3916,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -3977,7 +3977,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-46781554818401_+3fce89da6e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-89944480502013_+fd933258a5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-62320372408770_+ad3012c005.png</picture>
@@ -5385,7 +5385,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>62</quantity_in_stock>
+    <quantity_in_stock>59</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -5679,7 +5679,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>518</quantity_in_stock>
+    <quantity_in_stock>516</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -7168,33 +7168,6 @@
     <name_ua><![CDATA[Ківш Hard Face 2 л (1075524)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Ківш Hard Face 2 л 1075524</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002019947)</span> &mdash; практичний кухонний посуд для приготування соусів, підлив, молочних та інших страв. Ківш виготовлений із 100% переробленого алюмінію та оснащений керамічним антипригарним покриттям Ceratec&trade; Superior. Товсте дно забезпечує швидке та рівномірне нагрівання на різних типах плит, включаючи індукційні.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для приготування соусів, підлив, молочних страв, невеликих порцій супів, гарнірів та інших страв. Об&#39;єм 2 л зручний для приготування невеликих порцій без використання великої каструлі.</p>    <p><strong>Конструкція:</strong>&nbsp;ківш має товсте дно, яке забезпечує ефективний і рівномірний розподіл тепла. Прозора термостійка скляна кришка дозволяє контролювати процес приготування та має дві функції для зливання рідини. Ергономічна ручка забезпечує комфортне утримання під час роботи.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус виготовлений зі 100% переробленого алюмінію. Внутрішня поверхня має керамічне антипригарне покриття Ceratec&trade; Superior без пластику. Кришка виготовлена з термостійкого скла із силіконовим обідком, ручка &mdash; з термостійкого пластику.</p>    <p><strong>Особливості:</strong>&nbsp;ківш сумісний з усіма типами плит, включаючи індукційні. Максимальна температура нагрівання на плиті &mdash; 270 &deg;C, використання в духовці &mdash; до 150 &deg;C. Антипригарне покриття полегшує приготування та очищення. Модель виготовлена у Фінляндії.</p>    <p><strong>Комплектація:</strong>&nbsp;ківш Fiskars Hard Face 2 л, скляна кришка &mdash; 1 комплект.</p>  ]]></description_ua>
    </offer>
-<offer id="1079907" group_id="54493" available="true">
-    <url>https://fiskars-gratis.com.ua/piler/</url>
-    <oldprice>483</oldprice>
-    <price>399</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-50306433237508_+27d82abc27.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-79911305863373_+13c78b1aae.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-40470275572509_+1acf7a042f.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-31255945368898_+1554f4aed0.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-12784564925207_+cc68d1c3e7.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-36501778086618_+43ca4ffefe.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-20122562822828_+0acd36bdd2.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1079907</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Пілер (1079907)]]></name>
-    <description><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер 1079907</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021278)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Пілер (1079907)]]></name_ua>
-    <description_ua><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер 1079907</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021278)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1079909" group_id="56493" available="true">
     <url>https://fiskars-gratis.com.ua/piler-y-obraznyi-dlia-zhulienu/</url>
     <oldprice>483</oldprice>
@@ -7558,7 +7531,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>499</quantity_in_stock>
+    <quantity_in_stock>497</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -8329,6 +8302,33 @@
     <description><![CDATA[<p><strong><span style="font-size:18px;">Ківш Norden 1,8 л без покриття 1067637</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002017127)</span> &mdash; компактний кухонний посуд із високоякісної нержавіючої сталі для приготування соусів, гарнірів, каш, супів та інших страв. Багатошарова конструкція з алюмінієвим осердям забезпечує рівномірне та ефективне нагрівання по всій поверхні. Модель виготовлена у Фінляндії та має гарантію 25 років.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для варіння, тушкування, приготування соусів, супів, гарнірів та інших страв, особливо тих, що містять багато рідини. Внутрішня мірна шкала дозволяє контролювати об&#39;єм інгредієнтів без використання додаткового посуду.</p>    <p><strong>Конструкція:</strong>&nbsp;ківш має багатошарову конструкцію, що проходить від краю до краю, та товсте 3-мм дно з алюмінієвим осердям між шарами нержавіючої сталі. Ергономічна ручка з нержавіючої сталі розроблена для мінімізації передачі тепла. У комплекті передбачена кришка з нержавіючої сталі.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус, ручка та кришка виготовлені з високоякісної нержавіючої сталі. В основі дна використано алюмінієве осердя для рівномірного розподілу тепла. Внутрішнє антипригарне покриття відсутнє.</p>    <p><strong>Особливості:</strong>&nbsp;об&#39;єм &mdash; 1,8 л, діаметр дна &mdash; 15 см, товщина дна &mdash; 3 мм. Ківш сумісний з усіма типами плит, включаючи індукційні, та витримує температуру до 270 &deg;C на плиті й у духовці. Для тривалого збереження зовнішнього вигляду рекомендоване ручне миття. Виготовлений у Фінляндії.</p>    <p><strong>Комплектація:</strong>&nbsp;ківш Fiskars Norden 1,8 л, кришка з нержавіючої сталі &mdash; 1 комплект.</p>  ]]></description>
     <name_ua><![CDATA[Ківш Norden 1,8 л без покриття (1067637)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Ківш Norden 1,8 л без покриття 1067637</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002017127)</span> &mdash; компактний кухонний посуд із високоякісної нержавіючої сталі для приготування соусів, гарнірів, каш, супів та інших страв. Багатошарова конструкція з алюмінієвим осердям забезпечує рівномірне та ефективне нагрівання по всій поверхні. Модель виготовлена у Фінляндії та має гарантію 25 років.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для варіння, тушкування, приготування соусів, супів, гарнірів та інших страв, особливо тих, що містять багато рідини. Внутрішня мірна шкала дозволяє контролювати об&#39;єм інгредієнтів без використання додаткового посуду.</p>    <p><strong>Конструкція:</strong>&nbsp;ківш має багатошарову конструкцію, що проходить від краю до краю, та товсте 3-мм дно з алюмінієвим осердям між шарами нержавіючої сталі. Ергономічна ручка з нержавіючої сталі розроблена для мінімізації передачі тепла. У комплекті передбачена кришка з нержавіючої сталі.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус, ручка та кришка виготовлені з високоякісної нержавіючої сталі. В основі дна використано алюмінієве осердя для рівномірного розподілу тепла. Внутрішнє антипригарне покриття відсутнє.</p>    <p><strong>Особливості:</strong>&nbsp;об&#39;єм &mdash; 1,8 л, діаметр дна &mdash; 15 см, товщина дна &mdash; 3 мм. Ківш сумісний з усіма типами плит, включаючи індукційні, та витримує температуру до 270 &deg;C на плиті й у духовці. Для тривалого збереження зовнішнього вигляду рекомендоване ручне миття. Виготовлений у Фінляндії.</p>    <p><strong>Комплектація:</strong>&nbsp;ківш Fiskars Norden 1,8 л, кришка з нержавіючої сталі &mdash; 1 комплект.</p>  ]]></description_ua>
+   </offer>
+<offer id="1079907" group_id="54493" available="">
+    <url>https://fiskars-gratis.com.ua/piler/</url>
+    <oldprice>483</oldprice>
+    <price>399</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-50306433237508_+27d82abc27.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-79911305863373_+13c78b1aae.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-40470275572509_+1acf7a042f.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-31255945368898_+1554f4aed0.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-12784564925207_+cc68d1c3e7.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-36501778086618_+43ca4ffefe.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/41/piler-20122562822828_+0acd36bdd2.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1079907</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Пілер (1079907)]]></name>
+    <description><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер 1079907</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021278)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Пілер (1079907)]]></name_ua>
+    <description_ua><![CDATA[<p><strong></strong><strong><span style="font-size:18px;">Пілер 1079907</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021278)</span> &mdash; практичний кухонний інструмент для швидкого та акуратного очищення овочів і фруктів. Оснащений гострим рухомим лезом із нержавіючої сталі, яке повторює контури продукту та забезпечує рівномірне очищення.</p> <p><strong>Призначення:</strong>&nbsp;підходить для очищення огірків, моркви, картоплі, яблук та інших овочів і фруктів. Особливо зручний для продуктів із округлою або видовженою формою.</p> <p><strong>Конструкція:</strong>&nbsp;Y-подібна форма забезпечує зручне положення пілера під час роботи. Рухоме лезо підлаштовується під контури продукту, а гострі кінці дозволяють точно видаляти вічка, пошкоджені ділянки та залишки шкірки. Ергономічна тонка ручка забезпечує комфортне утримання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з нержавіючої сталі, ручка &mdash; з міцного пластику. Поєднання матеріалів забезпечує легкість та стійкість до щоденного використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії Functional Form та призначений для щоденного використання. Довжина &mdash; 15,2 см, ширина &mdash; 8 см, висота &mdash; 1,6 см, вага &mdash; близько 30 г. Пілер придатний для миття в посудомийній машині.</p> <p><strong>Комплектація:</strong>&nbsp;пілер Fiskars Functional Form Y-подібний &mdash; 1 шт.</p>]]></description_ua>
    </offer>
 <offer id="1079908" group_id="55493" available="">
     <url>https://fiskars-gratis.com.ua/piler-y-obraznyi/</url>
