@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 16:21">
+<yml_catalog date="2026-12-09 02:20">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -2088,7 +2088,7 @@
       <offer id="1050245" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-wingtip-modern-malyi-1050245/</url>
         <price>1399</price>
-        <stock_quantity>221</stock_quantity>
+        <stock_quantity>220</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/44/nizh-skladnyi-gerber-wingtip-modern-malyi-1050245-44552224455631_+516ebf0cb8.jpg</picture>
@@ -2536,7 +2536,7 @@
       <offer id="1000773" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773/</url>
         <price>3999</price>
-        <stock_quantity>513</stock_quantity>
+        <stock_quantity>511</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
@@ -5463,7 +5463,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>55</stock_quantity>
+        <stock_quantity>54</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
@@ -6692,7 +6692,7 @@
         <url>https://fiskars-gratis.com.ua/lopatka-kukhona/</url>
         <price>479</price>
         <price_old>525</price_old>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/47/lopatka-kukhona-53631507946541_+581fa85e23.png</picture>

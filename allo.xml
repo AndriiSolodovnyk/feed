@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-08 16:21</date>
+    <date>2026-12-09 02:20</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -1778,7 +1778,7 @@
             <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
             <image>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</image>
             <priceRUAH>899</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <guarantee type="manufacturer">60</guarantee>
             <param name="Артикул">1014775</param>
             <param name="Бренд">Fiskars</param>
@@ -10200,7 +10200,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-73427833450262_+563748bda4.jpeg</image>
             <image>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-81529489671523_+8d0e705047.jpeg</image>
             <priceRUAH>1999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <guarantee type="manufacturer">60</guarantee>
             <param name="Артикул">1001553105536</param>
             <param name="Бренд">Fiskars</param>
@@ -10295,7 +10295,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-51927500764996_+3019633fe4.jpeg</image>
             <image>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-11851983022386_+1e1dcbbc93.jpeg</image>
             <priceRUAH>3599</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <guarantee type="manufacturer">300</guarantee>
             <param name="Артикул">1015642105983</param>
             <param name="Бренд">Fiskars</param>
@@ -12202,7 +12202,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-62731498058190_+6bfbb94ccc.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-13340143095728_+4eef4715b2.png</image>
             <priceRUAH>1999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1027528105108</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -12232,7 +12232,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-38080067969510_+392d8bc469.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-88536362254411_+ed063c4ced.png</image>
             <priceRUAH>2999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1027528105204</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -14098,7 +14098,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/15/66523668869738_+49b68ecdea.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/15/90087736371350_+c7fd1fb542.jpg</image>
             <priceRUAH>1599</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1024720106672</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -14145,7 +14145,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/16/79374133420170_+af7dba192f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/16/89892149154480_+e978a926a1.jpg</image>
             <priceRUAH>1999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1070715100346</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -14193,6 +14193,365 @@
             <priceRUAH>2799</priceRUAH>
             <stock>В наявності</stock>
             <param name="Артикул">1002177105108</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1024458100131</id>
+            <categoryId>28</categoryId>
+            <code>1024458100131</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; сковорода з антипригарним покриттям і два ножі Control — щоб одразу почати готувати.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars Handy 28 см</strong></p> <p>Сковорода на 28 см з антипригарним покриттям для смаження, тушкування й розігріву; легко миється.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач — один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>смаження й тушкування;</p></li><li><p>нарізання овочів, м’яса, сиру;</p></li><li><p>чищення продуктів;</p></li><li><p>приготування на кожен день.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>посуд і ножі Fiskars;</p></li><li><p>ножі — у подарунок;</p></li><li><p>подарунок для першої кухні.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-handy-28-sm-u-podarunok-nabir-nozhiv-control-2-sht/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-29746377810170_+980792ae57.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-58840608683572_+bd8dc7bec0.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-46738663098638_+536992a7f2.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-36823682506263_+0ac8ed71c1.jpg</image>
+            <priceRUAH>1900</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1024458100131</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1000773102352</id>
+            <categoryId>28</categoryId>
+            <code>1000773102352</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&apos;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</span></strong></p> <p><strong>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</strong>&nbsp;&mdash; ножі з ножицями в дерев’яному блоці та шість столових ложок — набір для кухні й столу.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ножі Fiskars Kitchen Devils у дерев&#x27;яному блоці (5 ножів + ножиці)</strong></p> <p>Базовий кухонний комплект: п’ять ножів під різні продукти та ножиці. Блок із дерева тримає їх на столі в порядку й береже леза.</p> <p><strong>Столові ложки Dinamik, 6 шт</strong></p> <p>Шість ложок із чорними ручками для щоденного столу.</p> <p><strong>Для чого</strong></p><ul><li><p>нарізання продуктів;</p></li><li><p>різання зелені й упаковок;</p></li><li><p>сервірування на кожен день;</p></li><li><p>облаштування кухні з нуля.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>ножі, ножиці й підставка разом;</p></li><li><p>ложки — у подарунок;</p></li><li><p>подарунок на новосілля чи свята.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-5-nozhiv-i-nozhytsi-kitchen-devils-u-derevyanomu-blotsi-u-podarunok-nabir-stolovykh-lozhok-dinamik-6-sht/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-41346931380701_+8e26d9606c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-28801491062649_+f22654980c.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-67015793602699_+b2b71bd8ea.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-58465360611644_+f804aed148.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-12338092904339_+f8a7e2e1eb.png</image>
+            <priceRUAH>3999</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1000773102352</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1057760102102</id>
+            <categoryId>28</categoryId>
+            <code>1057760102102</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок вилка для посадки White і садовий совок SRP</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок вилка для посадки White і садовий совок SRP</span></strong></p> <p><strong>Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок вилка для посадки White і садовий совок SRP</strong>&nbsp;&mdash; усе для сезонних робіт у саду: гілкоріз і секатор для обрізки та вилка з совком для посадки.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Гілкоріз SL28 і секатор P26 Fiskars SingleStep</strong></p> <p>Пара інструментів для обрізки: гілкоріз SL28 справляється з товщими гілками, секатор P26 — з молодими пагонами та квітами. Леза із загартованої сталі мають антифрикційне покриття і ріжуть рівно, не роздавлюючи деревину.</p> <p><strong>Вилка для посадки Fiskars White</strong></p> <p>Невелика садова вилка, якою зручно розпушити землю, зробити лунку під розсаду чи вибрати бур’ян разом із корінням.</p> <p><strong>Садовий совок Fiskars SRP</strong></p> <p>Ручний совок для пересадки розсади й квітів, роботи в грядках, вазонах і клумбах.</p> <p><strong>Для чого</strong></p><ul><li><p>весняна та осіння обрізка дерев і кущів;</p></li><li><p>висаджування розсади й квітів;</p></li><li><p>розпушування ґрунту й прополювання;</p></li><li><p>догляд за клумбами та грядками.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>чотири інструменти в одній покупці;</p></li><li><p>вилка й совок ідуть у подарунок;</p></li><li><p>зручний старт для нового садівника.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-hilkoriz-i-sekator-singlestep-u-podarunok-vylka-dlia-posadky-white-i-sadovyi-sovok-srp/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-36251050686784_+28bc95322b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-62386409949125_+5add413494.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-77419197219096_+454aadd543.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-29417724345317_+cadf6d6896.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-70498291296552_+66b8d5e2ce.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-29838834509113_+48256e1017.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-97057598385033_+25f4be7de9.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-68684152995576_+5a163f9766.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-97046069920729_+ec48031fef.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-86905840272679_+3e7ca2ee56.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-17716836832503_+180c8d061f.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/20/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-vilka-dlja-posadki-white-sadoviy-sovok-srp-28929256026369_+9c39a8e743.png</image>
+            <priceRUAH>2299</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1057760102102</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1057760102837</id>
+            <categoryId>28</categoryId>
+            <code>1057760102837</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок пилка садова Solid SW16</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок пилка садова Solid SW16</span></strong></p> <p><strong>Набір Fiskars: Гілкоріз і секатор SingleStep + у подарунок пилка садова Solid SW16</strong>&nbsp;&mdash; три інструменти для обрізки: гілкоріз і секатор для живих гілок та пилка для сухих і товстих.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Гілкоріз SL28 і секатор P26 Fiskars SingleStep</strong></p> <p>Пара інструментів для обрізки: гілкоріз SL28 справляється з товщими гілками, секатор P26 — з молодими пагонами та квітами. Леза із загартованої сталі мають антифрикційне покриття і ріжуть рівно, не роздавлюючи деревину.</p> <p><strong>Пилка садова Fiskars Solid SW16</strong></p> <p>Компактна ручна пилка для сухих і товстих сучків, які не бере секатор. Знадобиться для санітарної обрізки та проріджування крони.</p> <p><strong>Для чого</strong></p><ul><li><p>формування крони плодових дерев;</p></li><li><p>санітарна обрізка;</p></li><li><p>видалення товстих сухих сучків;</p></li><li><p>догляд за кущами та живоплотом.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>пилка Solid — у подарунок;</p></li><li><p>інструменти однієї марки;</p></li><li><p>подарунок для дачника.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-hilkoriz-i-sekator-singlestep-u-podarunok-pylka-sadova-solid-sw16/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-23173821895462_+2f2b5f2693.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-51755019512048_+2ae1bfce7f.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-62784870919492_+c98f2675c8.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-13933052214491_+ef335e6156.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-55793537782057_+1d31e56220.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-28895681887239_+e01b463585.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-64233907005716_+9dee91e65e.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-14336484355579_+2626050538.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-95722316083200_+6475cac2fc.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-48285464801918_+2317c09c54.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-81956842496462_+2d7a3f360c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/21/nabr-fiskars-glkorz-sekator-singlestep-u-podarunok-pilka-sadova-solid-sw16-56801269487870_+812757a396.jpg</image>
+            <priceRUAH>2499</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1057760102837</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1000773106559</id>
+            <categoryId>28</categoryId>
+            <code>1000773106559</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&apos;яному блоці + у подарунок силіконовий кухонний пензлик Essential</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок силіконовий кухонний пензлик Essential</span></strong></p> <p><strong>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок силіконовий кухонний пензлик Essential</strong>&nbsp;&mdash; кухонні ножі в блоці та силіконовий пензлик — для нарізання, маринування й випічки.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ножі Fiskars Kitchen Devils у дерев&#x27;яному блоці (5 ножів + ножиці)</strong></p> <p>Базовий кухонний комплект: п’ять ножів під різні продукти та ножиці. Блок із дерева тримає їх на столі в порядку й береже леза.</p> <p><strong>Силіконовий пензлик Fiskars Essential</strong></p> <p>Кухонний пензлик із термостійким силіконом — змащує деко й сковороду, наносить маринад, соус чи яйце на випічку і не шкодить антипригарному покриттю.</p> <p><strong>Для чого</strong></p><ul><li><p>нарізання м’яса, овочів і сиру;</p></li><li><p>маринування та змащування продуктів;</p></li><li><p>випічка;</p></li><li><p>порядок на кухонному столі.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>ножі, ножиці й підставка в одному наборі;</p></li><li><p>пензлик — у подарунок;</p></li><li><p>практичний подарунок на новосілля.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-5-nozhiv-i-nozhytsi-kitchen-devils-u-derevyanomu-blotsi-u-podarunok-sylikonovyi-kukhonnyi-penzlyk-essential/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-44537453856268_+16caaeb1eb.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-14987718521767_+5200e3266f.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-46567041270160_+08bc46dbc9.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-74509065971041_+45bb710a0a.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-68788041626871_+29b16b37a7.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-92770636007040_+96e488b114.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-30703406133706_+23548f75e9.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/22/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-45208567807488_+3fbc7037db.png</image>
+            <priceRUAH>3999</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1000773106559</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052239100131</id>
+            <categoryId>28</categoryId>
+            <code>1052239100131</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; ківш для каш і соусів та два ножі Control — щоденна кухонна база.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong></p> <p>Сталевий ківш середнього об’єму з покриттям Hard Face: для каші, соусу, підігріву молока чи супу на всіх типах плит.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач — один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>каші, соуси, підігрів молока;</p></li><li><p>невеликі порції супу;</p></li><li><p>нарізання та чищення продуктів;</p></li><li><p>щоденне приготування.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>покриття Hard Face;</p></li><li><p>для всіх типів плит;</p></li><li><p>ножі Control — у подарунок.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-kivsh-hard-face-steel-18-l-z-kryshkoiu-u-podarunok-nabir-nozhiv-control-2-sht/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-79735115950556_+24b20dd5d3.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-18200054335174_+a50e1a9a90.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-58916714365512_+3131770772.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-90885345831108_+bdde5836d1.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-19135020891110_+3f9650355c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/23/nabr-fiskars-kvsh-hard-face-steel-18-l-z-krishkou-u-podarunok-nabr-nozhv-control-2-sht-69099755203295_+a70e379fed.jpg</image>
+            <priceRUAH>3299</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1052239100131</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1052247102427</id>
+            <categoryId>28</categoryId>
+            <code>1052247102427</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сковорода Hard Face Steel 28 см + у подарунок ніж для чищення Sensei 7 см</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода Hard Face Steel 28 см + у подарунок ніж для чищення Sensei 7 см</span></strong></p> <p><strong>Набір Fiskars: Сковорода Hard Face Steel 28 см + у подарунок ніж для чищення Sensei 7 см</strong>&nbsp;&mdash; сковорода для інтенсивного смаження та маленький ніж Sensei для чищення.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars Hard Face Steel 28 см</strong></p> <p>Сталева сковорода зі зносостійким покриттям Hard Face, розрахована на часте смаження й обсмажування на сильному вогні.</p> <p><strong>Ніж для чищення Fiskars Sensei 7 см</strong></p> <p>Маленький ніж з японської високовуглецевої сталі для чищення овочів і фруктів та точної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>смаження на сильному вогні;</p></li><li><p>стейки, овочі, обсмажування;</p></li><li><p>чищення овочів і фруктів;</p></li><li><p>точна робота з продуктами.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>зносостійке покриття Hard Face;</p></li><li><p>японська сталь ножа;</p></li><li><p>для тих, хто готує щодня.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nizh-dlia-chyshchennia-sensei-7-sm/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-38792068126985_+4d256b3bcf.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-59134803972447_+5946df87ed.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-62630002041840_+31e8fd85f5.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-61403363274826_+2c322fe348.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-45351039757656_+0937c05d05.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-92023446157160_+c86b90a02b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-73601752548666_+2f40b85851.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-12703557744443_+0157190c53.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/24/nabr-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nzh-dlja-chishennja-sensei-7-sm-92501534433396_+25c1574a0c.jpg</image>
+            <priceRUAH>3649</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1052247102427</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1075041102352</id>
+            <categoryId>28</categoryId>
+            <code>1075041102352</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сковорода 375 Anniversary 24 см + у подарунок набір столових ложок Dinamik, 6 шт</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода 375 Anniversary 24 см + у подарунок набір столових ложок Dinamik, 6 шт</span></strong></p> <p><strong>Набір Fiskars: Сковорода 375 Anniversary 24 см + у подарунок набір столових ложок Dinamik, 6 шт</strong>&nbsp;&mdash; сковорода ювілейної колекції та шість столових ложок — для приготування і подачі.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars 375 Anniversary 24 см</strong></p> <p>Сковорода з ювілейної колекції Fiskars, яка рівно прогріває дно — для смаження, обсмажування й тушкування.</p> <p><strong>Столові ложки Dinamik, 6 шт</strong></p> <p>Шість ложок із чорними ручками для щоденного столу.</p> <p><strong>Для чого</strong></p><ul><li><p>смаження й тушкування;</p></li><li><p>сніданки та гарніри;</p></li><li><p>сервірування столу;</p></li><li><p>облаштування кухні.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>ювілейна колекція 375 Anniversary;</p></li><li><p>ложки — у подарунок;</p></li><li><p>подарунок на новосілля.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabir-stolovykh-lozhok-dinamik-6-sht/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-49229599262522_+11d04c5b1a.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-47532879054221_+a7cd46f951.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-14197565840159_+66e13d882c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-63461557105571_+733c191155.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-36670026037399_+46ac92d283.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-24023767211072_+f9e25d04b0.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/25/nabr-fiskars-skovoroda-375-anniversary-24-sm-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-51848308212125_+f75dbce229.png</image>
+            <priceRUAH>2618</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1075041102352</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1024458106559</id>
+            <categoryId>28</categoryId>
+            <code>1024458106559</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сковорода Handy 28 см + у подарунок силіконовий кухонний пензлик Essential</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода Handy 28 см + у подарунок силіконовий кухонний пензлик Essential</span></strong></p> <p><strong>Набір Fiskars: Сковорода Handy 28 см + у подарунок силіконовий кухонний пензлик Essential</strong>&nbsp;&mdash; антипригарна сковорода Handy і силіконовий пензлик для олії та маринадів.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars Handy 28 см</strong></p> <p>Сковорода на 28 см з антипригарним покриттям для смаження, тушкування й розігріву; легко миється.</p> <p><strong>Силіконовий пензлик Fiskars Essential</strong></p> <p>Кухонний пензлик із термостійким силіконом — змащує деко й сковороду, наносить маринад, соус чи яйце на випічку і не шкодить антипригарному покриттю.</p> <p><strong>Для чого</strong></p><ul><li><p>млинці, сирники, омлети;</p></li><li><p>смаження м’яса й овочів;</p></li><li><p>змащування олією та маринадом;</p></li><li><p>щоденне готування.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>пензлик не дряпає покриття;</p></li><li><p>пензлик — у подарунок;</p></li><li><p>корисно для тих, хто часто готує.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-handy-28-sm-u-podarunok-sylikonovyi-kukhonnyi-penzlyk-essential/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-56558456697205_+7b4703ed85.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-53386151675121_+37c1221484.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-81437089412105_+9990cac3d9.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-47963009995802_+2088f5936c.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-27997250921646_+06280d8dd9.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-85169031276283_+b64765365c.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/26/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-silkonoviy-kuxonniy-penzlik-essential-44971580146072_+0f8509c8dd.png</image>
+            <priceRUAH>1900</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1024458106559</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027528106314</id>
+            <categoryId>28</categoryId>
+            <code>1027528106314</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок філейний ніж Gerber Ceviche 7&quot;</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок філейний ніж Gerber Ceviche 7"</span></strong></p> <p><strong>Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок філейний ніж Gerber Ceviche 7"</strong>&nbsp;&mdash; інструменти для саду й риболовлі: телескопічний гілкоріз і філейний ніж Gerber.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Гілкоріз телескопічний Fiskars Solid L13</strong></p> <p>Площинний гілкоріз із висувними ручками, який дістає до високих гілок без драбини й дає чистий зріз живої деревини.</p> <p><strong>Філейний ніж Gerber Ceviche 7"</strong></p> <p>Ніж із тонким гнучким лезом 7" для філетування риби та нарізання м’яса на природі й удома.</p> <p><strong>Для чого</strong></p><ul><li><p>обрізка високих гілок без драбини;</p></li><li><p>догляд за садом;</p></li><li><p>філетування риби на риболовлі;</p></li><li><p>нарізання продуктів на природі.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>оригінальні Fiskars і Gerber;</p></li><li><p>ніж — у подарунок;</p></li><li><p>подарунок для дачника й рибалки.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-suchkoriz-teleskopichnyi-fiskars-solid-l13-u-podarunok-fileinyi-nizh-gerber-ceviche-7/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-94374694916301_+1ae46019bd.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-16733766455422_+f076685f3c.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-44739039234154_+835d653f16.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-78512224928814_+d8d18fe732.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-53817333080883_+4da5a51835.png</image>
+            <image>https://fiskars-gratis.com.ua/content/images/27/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-fleyniy-nzh-gerber-ceviche-7-56394155254039_+55a02f92e4.png</image>
+            <priceRUAH>2299</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1027528106314</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1051085102485</id>
+            <categoryId>28</categoryId>
+            <code>1051085102485</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок мачете Gerber Compact Clearpath</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок мачете Gerber Compact Clearpath</span></strong></p> <p><strong>Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок мачете Gerber Compact Clearpath</strong>&nbsp;&mdash; сокира й мачете для роботи на ділянці та в поході.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сокира теслярська Fiskars Solid A10</strong></p> <p>Невелика сокира для теслярських робіт, рубання тонких колод і гілок та заготівлі тріски на розпал.</p> <p><strong>Мачете Gerber Compact Clearpath</strong></p> <p>Мачете з довгим лезом для розчищення поросли, кущів і тонких гілок на ділянці чи в поході.</p> <p><strong>Для чого</strong></p><ul><li><p>рубання тонких колод і гілок;</p></li><li><p>заготівля тріски на розпал;</p></li><li><p>розчищення поросли та кущів;</p></li><li><p>облаштування табору.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>оригінальні Fiskars і Gerber;</p></li><li><p>мачете — у подарунок;</p></li><li><p>подарунок для дачі й туризму.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-sokyra-tesliarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-49813362121315_+5e3afd1c88.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-53068037879304_+4fb9f905fe.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-40714339446950_+4ec4d813d4.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-36731399050819_+896d872866.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-13656990617562_+10c171e0dc.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-31924401738647_+7b394d5b30.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-85815513699490_+85189f2b76.jpg</image>
+            <priceRUAH>2499</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1051085102485</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1051085106314</id>
+            <categoryId>28</categoryId>
+            <code>1051085106314</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок філейний ніж Gerber Ceviche 9&quot;</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок філейний ніж Gerber Ceviche 9&quot;</span></strong></p>
+
+<p><strong>Набір Fiskars: Сокира теслярська Fiskars Solid A10 + у подарунок філейний ніж Gerber Ceviche 9&quot;</strong>&nbsp;&mdash; сокира для дров і філейний ніж Gerber для риби та м&rsquo;яса.</p>
+
+<p><strong>Що входить у набір</strong></p>
+
+<p><strong>Сокира теслярська Fiskars Solid A10</strong></p>
+
+<p>Невелика сокира для теслярських робіт, рубання тонких колод і гілок та заготівлі тріски на розпал.</p>
+
+<p><strong>Філейний ніж Gerber Ceviche 9&quot;</strong></p>
+
+<p>Ніж із довгим тонким лезом 9&quot; для рівних розрізів під час обробки великої риби та м&rsquo;яса.</p>
+
+<p><strong>Для чого</strong></p>
+
+<ul>
+	<li>
+	<p>рубання дров і гілок;</p>
+	</li>
+	<li>
+	<p>теслярські роботи;</p>
+	</li>
+	<li>
+	<p>філетування риби;</p>
+	</li>
+	<li>
+	<p>відпочинок на природі.</p>
+	</li>
+</ul>
+
+<p><strong>Переваги</strong></p>
+
+<ul>
+	<li>
+	<p>оригінальні Fiskars і Gerber;</p>
+	</li>
+	<li>
+	<p>ніж &mdash; у подарунок;</p>
+	</li>
+	<li>
+	<p>подарунок для рибалки.</p>
+	</li>
+</ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-sokyra-tesliarska-fiskars-solid-a10-u-podarunok-fileinyi-nizh-gerber-ceviche-9/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/29/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-fleyniy-nzh-gerber-ceviche-9-80760410395602_+e551890f36.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-fleyniy-nzh-gerber-ceviche-9-96653143770188_+e45bfb510f.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-fleyniy-nzh-gerber-ceviche-9-36709052057879_+a1b7dfab74.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-fleyniy-nzh-gerber-ceviche-9-63068202761716_+1116a7bf00.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/29/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-fleyniy-nzh-gerber-ceviche-9-26868180272787_+36bd1caed2.png</image>
+            <priceRUAH>2999</priceRUAH>
+            <stock>Немає в наявності</stock>
+            <param name="Артикул">1051085106314</param>
+            <param name="Бренд">Fiskars</param>
+            <param name="Оригінальність">Оригінал</param>
+            <param name="Стан товару">Новий</param>
+            <param name="Категорія Хорошоп">Акції</param>
+            <condition>0</condition>
+        </item>
+        <item>
+            <id>1027528102485</id>
+            <categoryId>28</categoryId>
+            <code>1027528102485</code>
+            <vendor>Fiskars</vendor>
+            <name>Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок мачете Gerber Compact Clearpath</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок мачете Gerber Compact Clearpath</span></strong></p> <p><strong>Набір Fiskars: Сучкоріз телескопічний Fiskars Solid L13 + у подарунок мачете Gerber Compact Clearpath</strong>&nbsp;&mdash; телескопічний гілкоріз для високих гілок і мачете для густої поросли.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Гілкоріз телескопічний Fiskars Solid L13</strong></p> <p>Площинний гілкоріз із висувними ручками, який дістає до високих гілок без драбини й дає чистий зріз живої деревини.</p> <p><strong>Мачете Gerber Compact Clearpath</strong></p> <p>Мачете з довгим лезом для розчищення поросли, кущів і тонких гілок на ділянці чи в поході.</p> <p><strong>Для чого</strong></p><ul><li><p>обрізка дерев на висоті;</p></li><li><p>розчищення ділянки від кущів;</p></li><li><p>підготовка гілля на розпал;</p></li><li><p>роботи на дачі.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>оригінальні Fiskars і Gerber;</p></li><li><p>мачете — у подарунок;</p></li><li><p>подарунок для господаря ділянки.</p></li></ul>]]></description>
+            <url>https://fiskars-gratis.com.ua/nabir-fiskars-suchkoriz-teleskopichnyi-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath/</url>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-98813696609886_+bcc7debb07.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-36316965543025_+ef947ffc3d.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-95548040913480_+8959a11657.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-71478541149937_+aa1d9d7108.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-84049009791160_+a3cef15d1b.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-15352944147350_+409de2f8ad.jpg</image>
+            <image>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-95295269740454_+e086327a4e.jpg</image>
+            <priceRUAH>2299</priceRUAH>
+            <stock>В наявності</stock>
+            <param name="Артикул">1027528102485</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
