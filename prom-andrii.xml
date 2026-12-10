@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 16:05">
+<yml_catalog date="2026-12-10 06:36">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -159,7 +159,7 @@
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -226,7 +226,7 @@
     <price>1069</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-dlia-sina-ergocomfort-90489817686205_+145949ee90.png</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -1233,33 +1233,6 @@
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: ножиці для кущів White HS53 + у подарунок гілкоріз White L32</span></strong></p> <p><strong>Набір Fiskars: ножиці для кущів White HS53 + у подарунок гілкоріз White L32</strong>&nbsp;&mdash; комплект садових інструментів для комплексного догляду за кущами, живоплотом і деревами. До набору входять&nbsp;<strong>ножиці для кущів Fiskars White HS53</strong>&nbsp;та&nbsp;<strong>гілкоріз Fiskars White L32</strong>, які дозволяють виконувати як точне формування рослин, так і обрізання товстіших гілок. Комплект стане практичним рішенням для догляду за садом, присадибною ділянкою або декоративними насадженнями.</p> <p><strong>Комплектація набору</strong></p> <p>До набору входять два інструменти, призначені для різних видів обрізки та догляду за рослинами.</p> <p><a href="https://ratis.com.ua/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931/"><strong>Ножиці для кущів Fiskars White HS53</strong></a></p> <p>Ручний інструмент для акуратного формування живоплоту, декоративних кущів і підрізання молодих пагонів. Довгі леза забезпечують рівний та чистий зріз, допомагаючи підтримувати охайний вигляд рослин і створювати бажану форму крони.</p> <p><a href="https://ratis.com.ua/hilkoriz-fiskars-white-l32-1026930/"><strong>Гілкоріз Fiskars White L32</strong></a></p> <p>Інструмент для обрізання товстіших гілок дерев і кущів. Завдяки довгим руків&#39;ям створюється додатковий важіль, що дозволяє прикладати менше зусиль під час зрізання гілок середнього діаметра.</p> <p><strong>Призначення</strong></p> <p>Набір призначений для комплексного догляду за деревами, кущами та декоративними насадженнями. Підходить для:</p> <ul> <li> <p>формування живоплоту та декоративних кущів;</p> </li> <li> <p>підрізання молодих пагонів і тонких гілок;</p> </li> <li> <p>видалення сухих, пошкоджених і зайвих гілок;</p> </li> <li> <p>обрізання гілок середнього діаметра;</p> </li> <li> <p>догляду за садом, клумбами та прибудинковою територією.</p> </li> </ul> <p><strong>Матеріали</strong></p> <p>Робочі леза інструментів виготовлені із загартованої сталі, що забезпечує тривале збереження гостроти, високу стійкість до механічних навантажень і корозії. Руків&#39;я виконані з легких і міцних матеріалів, які забезпечують комфортне утримання та зручність під час тривалої роботи.</p> <p><strong>Особливості</strong></p> <ul> <li> <p>універсальний комплект для комплексного догляду за кущами та деревами;</p> </li> <li> <p>поєднання ножиць для точної обрізки та гілкоріза для силових робіт;</p> </li> <li> <p>ефективна робота з пагонами та гілками різного діаметра;</p> </li> <li> <p>ергономічна конструкція для комфортного використання;</p> </li> <li> <p>висока якість матеріалів і довговічність інструментів Fiskars;</p> </li> <li> <p>практичне рішення для регулярного догляду за присадибною ділянкою.</p> </li> </ul> <p>&nbsp;</p>]]></description_ua>
     <param name="Гарантия">60 мес.</param>
    </offer>
-<offer id="1023739100077" group_id="11489" available="true">
-    <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil/</url>
-    <oldprice>6528</oldprice>
-    <price>2529</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1192</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-20174288914803_+21bb746d43.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-48706311834482_+bb8ee154fc.jpeg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-61429318340921_+d4775cbd30.jpeg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-36865335824780_+2ea60d091a.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-43275074737002_+6339fbfa30.jpeg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-rotisser-24-sm-podarunok-nabir-nozhiv-v-derevianomu-blotsi-kitchen-devil-15750483565934_+350b8d02f8.jpeg</picture>
-    <dimensions>
-     <weight unit="kg">3.45</weight>
-     <width unit="cm">28</width>
-     <height unit="cm">18</height>
-     <length unit="cm">40</length>
-    </dimensions>
-    <vendorCode>1023739100077</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці</span></strong></p> <p><strong>Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці</strong>&nbsp;&mdash; комплект кухонного посуду та інструментів для повного циклу приготування страв. До набору входять&nbsp;<strong>сковорода Fiskars Rotisser 24 см</strong>&nbsp;і&nbsp;<strong>набір ножів Fiskars Kitchen Devils у дерев&#39;яному блоці</strong>, які забезпечують комфортне смаження, тушкування, нарізання та підготовку продуктів. Комплект стане практичним рішенням для щоденного використання на домашній кухні.</p> <p><strong>Комплектація набору</strong></p> <p>До комплекту входять сковорода та набір кухонних ножів, призначених для різних етапів приготування їжі.</p> <p><strong>Сковорода Fiskars Rotisser 24 см</strong></p> <p>Призначена для смаження, тушкування та обсмажування різноманітних продуктів. Підходить для приготування м&#39;яса, риби, овочів, яєць та інших страв. Антипригарне покриття&nbsp;<strong>Hardtec Superior+</strong>&nbsp;запобігає пригоранню, а масивне дно забезпечує рівномірний розподіл тепла. Сковорода сумісна з усіма типами плит, включаючи індукційні.</p> <p><strong>Набір ножів Fiskars Kitchen Devils у дерев&#39;яному блоці</strong></p> <p>Комплект містить інструменти для більшості кухонних завдань:</p> <ul> <li> <p>хлібний ніж &mdash; для нарізання хліба та випічки;</p> </li> <li> <p>ніж для нарізання (лезо 18 см) &mdash; для м&#39;яса, риби та великих продуктів;</p> </li> <li> <p>універсальний ніж (лезо 10 см) &mdash; для щоденного використання;</p> </li> <li> <p>ніж для овочів і фруктів (лезо 8 см) &mdash; для точного очищення та нарізання;</p> </li> <li> <p>малий ніж (лезо 6,5 см) &mdash; для дрібних кулінарних робіт;</p> </li> <li> <p>кухонні ножиці &mdash; для швидкої обробки продуктів і пакування.</p> </li> </ul> <p>Дерев&#39;яний блок із нековзкими елементами забезпечує компактне, безпечне та зручне зберігання всіх інструментів.</p> <p><strong>Призначення</strong></p> <p>Набір призначений для повсякденного приготування страв. Підходить для:</p> <ul> <li> <p>смаження м&#39;яса, риби, овочів та інших продуктів;</p> </li> <li> <p>тушкування й обсмажування страв;</p> </li> <li> <p>нарізання хліба, м&#39;яса, риби та великих продуктів;</p> </li> <li> <p>очищення, підготовки та нарізання овочів і фруктів;</p> </li> <li> <p>швидкої обробки продуктів за допомогою кухонних ножиць.</p> </li> </ul> <p><strong>Матеріали</strong></p> <p>Сковорода виготовлена з високоякісного алюмінію та оснащена антипригарним покриттям&nbsp;<strong>Hardtec Superior+</strong>, що забезпечує ефективне приготування та легкий догляд. Леза ножів виконані з якісної нержавіючої сталі, яка довго зберігає гостроту та стійка до корозії. Руків&#39;я ножів мають ергономічну форму для комфортного й безпечного використання, а блок виготовлений із натуральної деревини.</p> <p><strong>Особливості</strong></p> <ul> <li> <p>універсальний комплект для приготування та нарізання продуктів;</p> </li> <li> <p>сковорода з антипригарним покриттям&nbsp;<strong>Hardtec Superior+</strong>;</p> </li> <li> <p>сумісність із усіма типами плит, включаючи індукційні;</p> </li> <li> <p>набір ножів для різних кулінарних завдань;</p> </li> <li> <p>дерев&#39;яний блок для безпечного та компактного зберігання;</p> </li> <li> <p>висока якість матеріалів і довговічність продукції Fiskars.</p> </li> </ul> <p>&nbsp;</p>]]></description>
-    <name_ua><![CDATA[Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці</span></strong></p> <p><strong>Набір Fiskars: сковорода Rotisser 24 см + у подарунок ножі Kitchen Devils у блоці</strong>&nbsp;&mdash; комплект кухонного посуду та інструментів для повного циклу приготування страв. До набору входять&nbsp;<strong>сковорода Fiskars Rotisser 24 см</strong>&nbsp;і&nbsp;<strong>набір ножів Fiskars Kitchen Devils у дерев&#39;яному блоці</strong>, які забезпечують комфортне смаження, тушкування, нарізання та підготовку продуктів. Комплект стане практичним рішенням для щоденного використання на домашній кухні.</p> <p><strong>Комплектація набору</strong></p> <p>До комплекту входять сковорода та набір кухонних ножів, призначених для різних етапів приготування їжі.</p> <p><strong>Сковорода Fiskars Rotisser 24 см</strong></p> <p>Призначена для смаження, тушкування та обсмажування різноманітних продуктів. Підходить для приготування м&#39;яса, риби, овочів, яєць та інших страв. Антипригарне покриття&nbsp;<strong>Hardtec Superior+</strong>&nbsp;запобігає пригоранню, а масивне дно забезпечує рівномірний розподіл тепла. Сковорода сумісна з усіма типами плит, включаючи індукційні.</p> <p><strong>Набір ножів Fiskars Kitchen Devils у дерев&#39;яному блоці</strong></p> <p>Комплект містить інструменти для більшості кухонних завдань:</p> <ul> <li> <p>хлібний ніж &mdash; для нарізання хліба та випічки;</p> </li> <li> <p>ніж для нарізання (лезо 18 см) &mdash; для м&#39;яса, риби та великих продуктів;</p> </li> <li> <p>універсальний ніж (лезо 10 см) &mdash; для щоденного використання;</p> </li> <li> <p>ніж для овочів і фруктів (лезо 8 см) &mdash; для точного очищення та нарізання;</p> </li> <li> <p>малий ніж (лезо 6,5 см) &mdash; для дрібних кулінарних робіт;</p> </li> <li> <p>кухонні ножиці &mdash; для швидкої обробки продуктів і пакування.</p> </li> </ul> <p>Дерев&#39;яний блок із нековзкими елементами забезпечує компактне, безпечне та зручне зберігання всіх інструментів.</p> <p><strong>Призначення</strong></p> <p>Набір призначений для повсякденного приготування страв. Підходить для:</p> <ul> <li> <p>смаження м&#39;яса, риби, овочів та інших продуктів;</p> </li> <li> <p>тушкування й обсмажування страв;</p> </li> <li> <p>нарізання хліба, м&#39;яса, риби та великих продуктів;</p> </li> <li> <p>очищення, підготовки та нарізання овочів і фруктів;</p> </li> <li> <p>швидкої обробки продуктів за допомогою кухонних ножиць.</p> </li> </ul> <p><strong>Матеріали</strong></p> <p>Сковорода виготовлена з високоякісного алюмінію та оснащена антипригарним покриттям&nbsp;<strong>Hardtec Superior+</strong>, що забезпечує ефективне приготування та легкий догляд. Леза ножів виконані з якісної нержавіючої сталі, яка довго зберігає гостроту та стійка до корозії. Руків&#39;я ножів мають ергономічну форму для комфортного й безпечного використання, а блок виготовлений із натуральної деревини.</p> <p><strong>Особливості</strong></p> <ul> <li> <p>універсальний комплект для приготування та нарізання продуктів;</p> </li> <li> <p>сковорода з антипригарним покриттям&nbsp;<strong>Hardtec Superior+</strong>;</p> </li> <li> <p>сумісність із усіма типами плит, включаючи індукційні;</p> </li> <li> <p>набір ножів для різних кулінарних завдань;</p> </li> <li> <p>дерев&#39;яний блок для безпечного та компактного зберігання;</p> </li> <li> <p>висока якість матеріалів і довговічність продукції Fiskars.</p> </li> </ul> <p>&nbsp;</p>]]></description_ua>
-    <param name="Гарантия">60 мес.</param>
-   </offer>
 <offer id="1000773105909" group_id="14489" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm/</url>
     <oldprice>5798</oldprice>
@@ -1448,7 +1421,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-45918477240956_+9c023ee19f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-64637580659607_+c9d384b787.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-98107994949241_+59af1d2273.jpeg</picture>
@@ -1476,7 +1449,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -2269,7 +2242,7 @@
     <price>3299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>51</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/trymach-teleskopichnyi-quikfit-l-62569400449206_+884747818f.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/trymach-teleskopichnyi-quikfit-l-60939471556537_+9d13a6d11f.png</picture>
     <dimensions>
@@ -3117,7 +3090,7 @@
     <price>1599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>264</quantity_in_stock>
+    <quantity_in_stock>263</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/14/nozhytsi-dlia-metalu-z-korotkym-lezom-powergear-69377146487899_+c7b60afc60.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/14/nozhytsi-dlia-metalu-z-korotkym-lezom-powergear-15054524274374_+a361d8a33b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/14/nozhytsi-dlia-metalu-z-korotkym-lezom-powergear-59075632773303_+01f07448dd.jpg</picture>
@@ -3740,7 +3713,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -3761,7 +3734,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>28</quantity_in_stock>
+    <quantity_in_stock>27</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-93811543123555_+dcc34866af.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-18806713970439_+f0faf0f462.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-84903176269918_+dd17e2ea21.png</picture>
@@ -3784,7 +3757,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-34700090871095_+ab46608c96.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-15365417385023_+a0255b34ae.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-51419633299471_+ec55a9ae11.png</picture>
@@ -3807,7 +3780,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -3870,7 +3843,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-84247034469713_+a44b8ba605.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-37842163366507_+3cb25e370f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-81674711878161_+559bebfbe0.png</picture>
@@ -3888,7 +3861,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -3907,7 +3880,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -3991,7 +3964,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-14770034324774_+00541b628f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-28645700027087_+7b1fa6cbf4.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-37882102102030_+80674c25e3.png</picture>
@@ -5176,31 +5149,6 @@
     <param name="Код запчастини">1078497</param>
     <param name="Виробник">Fiskars</param>
    </offer>
-<offer id="1019354" group_id="3492" available="true">
-    <url>https://fiskars-gratis.com.ua/skrebok-avtomobilnyi-fiskars-solid-1019354/</url>
-    <price>319</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1140</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-46861657243390_+d1c2ae8995.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-82231664622799_+61bc64ffe5.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-67176702943325_+7b3f0ff99f.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-16081562994669_+d6a00c0495.jpg</picture>
-    <dimensions>
-     <weight unit="kg">0.4</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">10</height>
-     <length unit="cm">40</length>
-    </dimensions>
-    <vendorCode>1019354</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скребок автомобільний Fiskars Solid (1019354)]]></name>
-    <description><![CDATA[<p data-end="311" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Скребок автомобільний Fiskars Solid 1019354</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501430632)</span> &mdash; ручний зимовий інструмент для очищення автомобільних стекол і зовнішніх поверхонь від льоду, намерзлого снігу та криги. Використовується для зняття льоду з лобового, бокових і заднього скла, а також дзеркал та інших зовнішніх деталей автомобіля перед виїздом.</span></p> <p data-end="543" data-start="313"><span style="font-size:18px;"><strong data-end="329" data-start="313">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення автомобільних вікон і дзеркал у зимовий період, коли на поверхні утворюється льодовий наліт; застосовується для швидкого видалення льоду без застосування аерозолів чи інших хімічних засобів.</span></p> <p data-end="786" data-start="545"><span style="font-size:18px;"><strong data-end="561" data-start="545">Конструкція:</strong></span><span style="font-size:14px;"> робоча частина оснащена твердою кромкою або щіточним елементом для зчищення льоду зі скла. Ергономічна рукоять забезпечує надійний захват та контроль під час чищення, зменшуючи навантаження на руку і підвищуючи ефективність.</span></p> <p data-end="1008" data-start="788"><span style="font-size:18px;"><strong data-end="802" data-start="788">Матеріали:</strong> </span><span style="font-size:14px;">скребок виготовлений із міцного пластику або композитного матеріалу, стійкого до низьких температур і механічних навантажень. Рукоять адаптована для комфортного використання в холодних умовах без ковзання.</span></p> <p data-end="1206" data-start="1010"><span style="font-size:18px;"><strong data-end="1026" data-start="1010">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Solid бренду Fiskars та призначений для регулярного очищення автомобільних поверхонь від льоду й снігу в зимовий період.</span></p>]]></description>
-    <name_ua><![CDATA[Скребок автомобільний Fiskars Solid (1019354)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="311" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Скребок автомобільний Fiskars Solid 1019354</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501430632)</span> &mdash; ручний зимовий інструмент для очищення автомобільних стекол і зовнішніх поверхонь від льоду, намерзлого снігу та криги. Використовується для зняття льоду з лобового, бокових і заднього скла, а також дзеркал та інших зовнішніх деталей автомобіля перед виїздом.</span></p> <p data-end="543" data-start="313"><span style="font-size:18px;"><strong data-end="329" data-start="313">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення автомобільних вікон і дзеркал у зимовий період, коли на поверхні утворюється льодовий наліт; застосовується для швидкого видалення льоду без застосування аерозолів чи інших хімічних засобів.</span></p> <p data-end="786" data-start="545"><span style="font-size:18px;"><strong data-end="561" data-start="545">Конструкція:</strong></span><span style="font-size:14px;"> робоча частина оснащена твердою кромкою або щіточним елементом для зчищення льоду зі скла. Ергономічна рукоять забезпечує надійний захват та контроль під час чищення, зменшуючи навантаження на руку і підвищуючи ефективність.</span></p> <p data-end="1008" data-start="788"><span style="font-size:18px;"><strong data-end="802" data-start="788">Матеріали:</strong> </span><span style="font-size:14px;">скребок виготовлений із міцного пластику або композитного матеріалу, стійкого до низьких температур і механічних навантажень. Рукоять адаптована для комфортного використання в холодних умовах без ковзання.</span></p> <p data-end="1206" data-start="1010"><span style="font-size:18px;"><strong data-end="1026" data-start="1010">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Solid бренду Fiskars та призначений для регулярного очищення автомобільних поверхонь від льоду й снігу в зимовий період.</span></p>]]></description_ua>
-    <param name="Код запчастини">1019354</param>
-    <param name="Виробник">Fiskars</param>
-   </offer>
 <offer id="1052457" group_id="1501" available="true">
     <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-drive-1052457/</url>
     <price>2389</price>
@@ -5552,7 +5500,7 @@
     <price>568</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-91647425061699_+efb38d53f1.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-73465714108127_+1ba4af3b5a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-35122456426225_+4bd9306169.jpg</picture>
@@ -5641,7 +5589,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>511</quantity_in_stock>
+    <quantity_in_stock>509</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -5871,7 +5819,7 @@
     <price>1769</price>
     <currencyId>UAH</currencyId>
     <categoryId>1188</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-37897111840433_+b12075c5d6.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-63818970916456_+e1ee7f1663.jpg</picture>
     <dimensions>
@@ -7493,7 +7441,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>493</quantity_in_stock>
+    <quantity_in_stock>492</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -7775,7 +7723,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/43486539543327_+ee3060134d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/44431144415286_+30b7e1e7bd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/30974332225551_+2e4fe313a3.jpg</picture>
@@ -7874,9 +7822,9 @@
     <vendorCode>1052239100131</vendorCode>
     <vendor>Fiskars</vendor>
     <name><![CDATA[Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; ківш для каш і соусів та два ножі Control   щоденна кухонна база.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong></p> <p>Сталевий ківш середнього об єму з покриттям Hard Face: для каші, соусу, підігріву молока чи супу на всіх типах плит.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач   один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>каші, соуси, підігрів молока;</p></li><li><p>невеликі порції супу;</p></li><li><p>нарізання та чищення продуктів;</p></li><li><p>щоденне приготування.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>покриття Hard Face;</p></li><li><p>для всіх типів плит;</p></li><li><p>ножі Control   у подарунок.</p></li></ul>]]></description>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</span></strong></p>    <p><strong>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; ківш для каш і соусів та два ножі Control &mdash; щоденна кухонна база.</p>    <p><strong>Що входить у набір</strong></p>    <p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong></p>    <p>Сталевий ківш середнього об&rsquo;єму з покриттям Hard Face: для каші, соусу, підігріву молока чи супу на всіх типах плит.</p>    <p><strong>Ножі Fiskars Control, 2 шт</strong></p>    <p>Два кухонні ножі для щоденних задач &mdash; один для нарізання, інший для чищення та дрібної роботи.</p>    <p><strong>Для чого</strong></p>    <ul>   <li>   <p>каші, соуси, підігрів молока;</p>   </li>   <li>   <p>невеликі порції супу;</p>   </li>   <li>   <p>нарізання та чищення продуктів;</p>   </li>   <li>   <p>щоденне приготування.</p>   </li>  </ul>    <p><strong>Переваги</strong></p>    <ul>   <li>   <p>покриття Hard Face;</p>   </li>   <li>   <p>для всіх типів плит;</p>   </li>   <li>   <p>ножі Control &mdash; у подарунок.</p>   </li>  </ul>  ]]></description>
     <name_ua><![CDATA[Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; ківш для каш і соусів та два ножі Control   щоденна кухонна база.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong></p> <p>Сталевий ківш середнього об єму з покриттям Hard Face: для каші, соусу, підігріву молока чи супу на всіх типах плит.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач   один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>каші, соуси, підігрів молока;</p></li><li><p>невеликі порції супу;</p></li><li><p>нарізання та чищення продуктів;</p></li><li><p>щоденне приготування.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>покриття Hard Face;</p></li><li><p>для всіх типів плит;</p></li><li><p>ножі Control   у подарунок.</p></li></ul>]]></description_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</span></strong></p>    <p><strong>Набір Fiskars: Ківш Hard Face Steel 1,8 л з кришкою + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; ківш для каш і соусів та два ножі Control &mdash; щоденна кухонна база.</p>    <p><strong>Що входить у набір</strong></p>    <p><strong>Ківш Fiskars Hard Face Steel 1,8 л з кришкою</strong></p>    <p>Сталевий ківш середнього об&rsquo;єму з покриттям Hard Face: для каші, соусу, підігріву молока чи супу на всіх типах плит.</p>    <p><strong>Ножі Fiskars Control, 2 шт</strong></p>    <p>Два кухонні ножі для щоденних задач &mdash; один для нарізання, інший для чищення та дрібної роботи.</p>    <p><strong>Для чого</strong></p>    <ul>   <li>   <p>каші, соуси, підігрів молока;</p>   </li>   <li>   <p>невеликі порції супу;</p>   </li>   <li>   <p>нарізання та чищення продуктів;</p>   </li>   <li>   <p>щоденне приготування.</p>   </li>  </ul>    <p><strong>Переваги</strong></p>    <ul>   <li>   <p>покриття Hard Face;</p>   </li>   <li>   <p>для всіх типів плит;</p>   </li>   <li>   <p>ножі Control &mdash; у подарунок.</p>   </li>  </ul>  ]]></description_ua>
    </offer>
 <offer id="1052247102427" group_id="169489" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-hard-face-steel-28-sm-u-podarunok-nizh-dlia-chyshchennia-sensei-7-sm/</url>
