@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 23:49">
+<yml_catalog date="2026-12-11 14:11">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -53,7 +53,7 @@
       <offer id="1052247" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-steel-28-sm-1052247/</url>
         <price>3649</price>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/11/skovoroda-fiskars-hard-face-steel-28-sm-1052247-97232654657027_+15a3753e88.jpg</picture>
@@ -1877,10 +1877,10 @@
         <param name="Код УКТ ЗЕД">7615108000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1052239" available="false">
+      <offer id="1052239" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-fiskars-hard-face-steel-18-l-z-kryshkoiu-1052239/</url>
         <price>3299</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>34</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/78905929771929_+5535a4cc73.jpg</picture>
@@ -2536,7 +2536,7 @@
       <offer id="1000773" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773/</url>
         <price>3999</price>
-        <stock_quantity>509</stock_quantity>
+        <stock_quantity>507</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
@@ -2696,7 +2696,7 @@
       <offer id="1050247" available="true">
         <url>https://fiskars-gratis.com.ua/nszh-gerber-straightlace-modern-folding-box-1050247/</url>
         <price>1769</price>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1014</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-37897111840433_+b12075c5d6.jpg</picture>
@@ -5463,7 +5463,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>54</stock_quantity>
+        <stock_quantity>52</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 23:49">
+<yml_catalog date="2026-12-11 14:10">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -1364,7 +1364,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>30</quantity_in_stock>
+    <quantity_in_stock>28</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-16028398386274_+568d7120db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-12895555606171_+5bcd1c3abd.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-66553987141464_+d2c4756d63.jpeg</picture>
@@ -1449,7 +1449,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -1625,7 +1625,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>184</quantity_in_stock>
+    <quantity_in_stock>182</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -3321,7 +3321,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/40/nozhytsi-fiskars-fx1-21-sm-blakytni-20982406871786_+9003a05b4e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/40/nozhytsi-fiskars-fx1-21-sm-blakytni-92170104389279_+dc32cd56f2.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/40/nozhytsi-fiskars-fx1-21-sm-blakytni-19488964392065_+7bfa865717.png</picture>
@@ -3383,28 +3383,6 @@
     <description><![CDATA[<p data-end="312" data-start="20"><strong data-end="66" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Fiskars Pink Ribbon 21cm 1072689</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018889)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель належить до спеціальної колекції Fiskars Pink Ribbon та поєднує функціональність, ергономічну конструкцію й характерний рожевий дизайн.</p> <p data-end="500" data-start="314"><strong data-end="330" data-start="314">Призначення:</strong>&nbsp;підходять для побутових, офісних, творчих і швейних робіт. Зручні для різання паперу, тканини, пакувальних матеріалів та інших матеріалів, що потребують акуратного різу.</p> <p data-end="677" data-start="502"><strong data-end="518" data-start="502">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для рівного та точного різання. Ергономічні ручки забезпечують комфортне утримання та хороший контроль під час роботи.</p> <p data-end="759" data-start="679"><strong data-end="693" data-start="679">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="955" data-start="761"><strong data-end="777" data-start="761">Особливості:</strong>&nbsp;довжина 21 см, гострі леза з нержавіючої сталі, ергономічні ручки та впізнаваний дизайн Pink Ribbon. Ножиці призначені для регулярного використання в побуті, офісі та творчості.</p> <p data-end="1009" data-start="957"><strong data-end="974" data-start="957">Комплектація:</strong>&nbsp;ножиці Fiskars Pink Ribbon &mdash; 1 шт.</p>]]></description>
     <name_ua><![CDATA[Ножиці Fiskars Pink Ribbon 21cm (1072689)]]></name_ua>
     <description_ua><![CDATA[<p data-end="312" data-start="20"><strong data-end="66" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Fiskars Pink Ribbon 21cm 1072689</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018889)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель належить до спеціальної колекції Fiskars Pink Ribbon та поєднує функціональність, ергономічну конструкцію й характерний рожевий дизайн.</p> <p data-end="500" data-start="314"><strong data-end="330" data-start="314">Призначення:</strong>&nbsp;підходять для побутових, офісних, творчих і швейних робіт. Зручні для різання паперу, тканини, пакувальних матеріалів та інших матеріалів, що потребують акуратного різу.</p> <p data-end="677" data-start="502"><strong data-end="518" data-start="502">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для рівного та точного різання. Ергономічні ручки забезпечують комфортне утримання та хороший контроль під час роботи.</p> <p data-end="759" data-start="679"><strong data-end="693" data-start="679">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="955" data-start="761"><strong data-end="777" data-start="761">Особливості:</strong>&nbsp;довжина 21 см, гострі леза з нержавіючої сталі, ергономічні ручки та впізнаваний дизайн Pink Ribbon. Ножиці призначені для регулярного використання в побуті, офісі та творчості.</p> <p data-end="1009" data-start="957"><strong data-end="974" data-start="957">Комплектація:</strong>&nbsp;ножиці Fiskars Pink Ribbon &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
-<offer id="1072922" group_id="37487" available="true">
-    <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-375-21-sm/</url>
-    <oldprice>1480</oldprice>
-    <price>999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-52604055440987_+7b6c784840.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-22832355475112_+6aef624f45.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1072922</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name>
-    <description><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description_ua>
    </offer>
 <offer id="1087486" group_id="39487" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-ff-siri-21cm/</url>
@@ -3487,7 +3465,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>59</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -3530,7 +3508,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-66822550593995_+6a92c49465.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-67903323560117_+97b42a89cf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-94299321922368_+72f76e14e0.png</picture>
@@ -3674,7 +3652,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-66856692547031_+f0de17be15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-52724028681852_+f6ef372b50.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-26853019685921_+84c62f42b9.png</picture>
@@ -3713,7 +3691,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -3780,7 +3758,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -3861,7 +3839,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -3880,7 +3858,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -3964,7 +3942,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-14770034324774_+00541b628f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-28645700027087_+7b1fa6cbf4.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30-sm-lopatka-dereviana-dlia-hrylia-norden-1066429-vydelka-dlia-hrylia-norden-grill-shchyptsi-dlia-hrylia-norden-grill-37882102102030_+80674c25e3.png</picture>
@@ -4637,6 +4615,28 @@
     <name_ua><![CDATA[Ножиці для хоббі 13см (1005154)]]></name_ua>
     <description_ua><![CDATA[<p data-end="377" data-start="20"><strong data-end="71" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці для хоббі 13см 1005154</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501989109)</span> &mdash; компактний інструмент для рукоділля, творчості та виконання точних ріжучих робіт із легкими матеріалами. Короткі безпечні леза зручні для невеликих розрізів, а ергономічні ручки забезпечують комфортне використання. Модель підходить як для правшів, так і для лівшів.&nbsp;</p> <p data-end="616" data-start="379"><strong data-end="395" data-start="379">Призначення:</strong>&nbsp;підходять для різання паперу, плівки, подарункової стрічки, обгорткового паперу та інших легких матеріалів. Зручні для рукоділля, творчих робіт і виконання невеликих точних розрізів.&nbsp;</p> <p data-end="831" data-start="618"><strong data-end="634" data-start="618">Конструкція:</strong>&nbsp;ножиці оснащені короткими лезами із закругленими кінцями, що робить їх зручними та безпечнішими під час роботи. Ергономічна ручка забезпечує надійне утримання та хороший контроль над інструментом.</p> <p data-end="1025" data-start="833"><strong data-end="847" data-start="833">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з ударостійкого матеріалу. Леза забезпечують тривалу гостроту та точне різання.&nbsp;</p> <p data-end="1263" data-start="1027"><strong data-end="1043" data-start="1027">Особливості:</strong>&nbsp;компактний розмір 13 см, коротке та безпечне лезо, ергономічна конструкція, можливість використання правою та лівою рукою. Ножиці виготовлені у Фінляндії та мають 25-річну гарантію.&nbsp;</p> <p data-end="1319" data-start="1265"><strong data-end="1282" data-start="1265">Комплектація:</strong>&nbsp;ножиці Fiskars Classic 13 см &mdash; 1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1072922" group_id="37487" available="">
+    <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-375-21-sm/</url>
+    <oldprice>1480</oldprice>
+    <price>999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-52604055440987_+7b6c784840.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-22832355475112_+6aef624f45.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1072922</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name>
+    <description><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name_ua>
+    <description_ua><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1080088" group_id="38487" available="">
     <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-moomin-21cm/</url>
     <oldprice>1170</oldprice>
@@ -5295,7 +5295,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>54</quantity_in_stock>
+    <quantity_in_stock>52</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -5589,7 +5589,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>509</quantity_in_stock>
+    <quantity_in_stock>507</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -5819,7 +5819,7 @@
     <price>1769</price>
     <currencyId>UAH</currencyId>
     <categoryId>1188</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-37897111840433_+b12075c5d6.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-63818970916456_+e1ee7f1663.jpg</picture>
     <dimensions>
@@ -7441,7 +7441,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>492</quantity_in_stock>
+    <quantity_in_stock>491</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
