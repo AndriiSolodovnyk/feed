@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-14 22:04</date>
+    <date>2026-12-15 16:28</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -163,7 +163,7 @@
         <category>
             <id>33</id>
             <parentId>9</parentId>
-            <name>Щітки та скрібки для авто</name>
+            <name>Щітки та скребки для авто</name>
         </category>
         <category>
             <id>34</id>
@@ -1783,7 +1783,7 @@
             <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
             <image>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</image>
             <priceRUAH>899</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <guarantee type="manufacturer">60</guarantee>
             <param name="Артикул">1014775</param>
             <param name="Бренд">Fiskars</param>
@@ -2533,7 +2533,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/19/37180964977668_+acccb7eacd.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/19/69009236333836_+27e4ebb7e1.jpg</image>
             <priceRUAH>699</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1005005</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -15067,7 +15067,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501430625</param>
             <param name="Код УКТ ЗЕД">9603909100</param>
-            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скрібки для авто</param>
+            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скребки для авто</param>
             <condition>0</condition>
         </item>
         <item>
@@ -15091,7 +15091,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501410573</param>
             <param name="Код УКТ ЗЕД">3926909790</param>
-            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скрібки для авто</param>
+            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скребки для авто</param>
             <condition>0</condition>
         </item>
         <item>
@@ -15108,14 +15108,14 @@
             <image>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-67176702943325_+7b3f0ff99f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-16081562994669_+d6a00c0495.jpg</image>
             <priceRUAH>319</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1019354</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501430632</param>
             <param name="Код УКТ ЗЕД">9603909900</param>
-            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скрібки для авто</param>
+            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скребки для авто</param>
             <condition>0</condition>
         </item>
         <item>
@@ -15138,7 +15138,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6411501410528</param>
             <param name="Код УКТ ЗЕД">9603 90 99 00</param>
-            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скрібки для авто</param>
+            <param name="Категорія Хорошоп">FISKARS / Зимові товари Fiskars / Щітки та скребки для авто</param>
             <condition>0</condition>
         </item>
         <item>

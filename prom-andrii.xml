@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 22:04">
+<yml_catalog date="2026-12-15 16:28">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -23,7 +23,7 @@
    <category id="1088" parentId="1055">Вила для саду</category>
    <category id="1178" parentId="1055">Точила для сокир та ножів</category>
    <category id="1193" parentId="1174">Зимові товари Fiskars</category>
-   <category id="1140" parentId="1193">Щітки та скрібки для авто</category>
+   <category id="1140" parentId="1193">Щітки та скребки для авто</category>
    <category id="1200" parentId="1193">Інструмент для прибирання снігу</category>
    <category id="1009" parentId="1174">Посуд та кухонний інвентар Fiskars</category>
    <category id="1179" parentId="1009">Кришталь</category>
@@ -153,28 +153,6 @@
     <name_ua><![CDATA[Ножиці для кущів Fiskars SingleStep HS22 (1001433)]]></name_ua>
     <description_ua><![CDATA[<p data-end="346" data-start="0"><span style="font-size:18px;"><strong data-end="54" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Ножиці для кущів Fiskars SingleStep HS22 1001433</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501147301)</span> &mdash; ручний садовий інструмент для обрізання й формування чагарників, живоплоту та декоративних рослин на присадибних ділянках. Використовуються для зрізання сухих і живих гілок малого та середнього діаметру, проріджування кущів, підтримки форми насаджень і догляду за садовими зеленими зонами.</span></p> <p data-end="528" data-start="348"><span style="font-size:18px;"><strong data-end="364" data-start="348">Призначення:</strong></span><span style="font-size:14px;"> підходять для регулярного догляду за кущовими рослинами, живоплотами, плодовими чагарниками та декоративними насадженнями, де потрібні точні і контрольовані зрізи.</span></p> <p data-end="729" data-start="530"><span style="font-size:18px;"><strong data-end="546" data-start="530">Конструкція:</strong> </span><span style="font-size:14px;">ножиці оснащені ріжучими лезами і ручками оптимальної довжини для ефективного захоплення гілок. Ергономічний дизайн руків&rsquo;я забезпечує комфорт під час тривалого ручного використання.</span></p> <p data-end="918" data-start="731"><span style="font-size:18px;"><strong data-end="745" data-start="731">Матеріали:</strong></span><span style="font-size:14px;"> ріжучі леза виготовлені зі сталі, стійкої до корозії та зношування, що підтримує якість зрізу при регулярних роботах. Руків&rsquo;я адаптоване для зручного утримання інструмента.</span></p> <p data-end="1089" data-is-last-node="" data-is-only-node="" data-start="920"><span style="font-size:18px;"><strong data-end="936" data-start="920">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії SingleStep бренду Fiskars та призначений для систематичного догляду за кущовими насадженнями.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
-   </offer>
-<offer id="1014775" group_id="1464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
-    <oldprice>1800</oldprice>
-    <price>899</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
-    <dimensions>
-     <weight unit="kg">2.1</weight>
-     <width unit="cm">25</width>
-     <height unit="cm">12</height>
-     <length unit="cm">130</length>
-    </dimensions>
-    <vendorCode>1014775</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name>
-    <description><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description>
-    <name_ua><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name_ua>
-    <description_ua><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description_ua>
-    <param name="Гарантия">60 мес.</param>
    </offer>
 <offer id="1070715" group_id="1465" available="true">
     <url>https://fiskars-gratis.com.ua/vyla-sadovi-white/</url>
@@ -383,7 +361,7 @@
     <price>1549</price>
     <currencyId>UAH</currencyId>
     <categoryId>1176</categoryId>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/6/nozhytsi-dlia-travy-fiskars-white-gs41-1026917-71445211644230_+2ce1ec7dae.jpeg</picture>
     <dimensions>
      <weight unit="kg">0.6</weight>
@@ -1337,7 +1315,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -1365,7 +1343,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>28</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-16028398386274_+568d7120db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-12895555606171_+5bcd1c3abd.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-66553987141464_+d2c4756d63.jpeg</picture>
@@ -1450,7 +1428,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -1476,7 +1454,7 @@
     <price>1799</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>35</quantity_in_stock>
+    <quantity_in_stock>34</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nozhytsi-dlia-travy-fiskars-white-gs41-podarunok-pylka-sadova-ruchna-fiskars-solid-sw-16-52895945025512_+54bc0d6273.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nozhytsi-dlia-travy-fiskars-white-gs41-podarunok-pylka-sadova-ruchna-fiskars-solid-sw-16-94949912625986_+f0649dfa1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nozhytsi-dlia-travy-fiskars-white-gs41-podarunok-pylka-sadova-ruchna-fiskars-solid-sw-16-27340933047223_+fabebb4c4a.jpeg</picture>
@@ -1938,29 +1916,6 @@
     <name_ua><![CDATA[Культиватор Ergo (1027019)]]></name_ua>
     <description_ua><![CDATA[<p data-end="299" data-start="0"><span style="font-size:18px;"><strong data-end="30" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Культиватор Ergo 1027019</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501350732)</span> &mdash; ручний садовий інструмент для розпушування ґрунту, аерації та догляду за рослинами на грядках, клумбах і в теплицях. Використовується для підготовки землі до висаджування, видалення дрібних бур&rsquo;янів і покращення доступу повітря та вологи до кореневої системи рослин.</span></p> <p data-end="499" data-start="301"><span style="font-size:18px;"><strong data-end="317" data-start="301">Призначення:</strong></span><span style="font-size:14px;"> підходить для розпушування верхнього шару ґрунту, обробки міжрядь, перемішування добрив і компосту, а також для підтримання належної структури ґрунту під час сезонних садових робіт.</span></p> <p data-end="721" data-start="501"><span style="font-size:18px;"><strong data-end="517" data-start="501">Конструкція:</strong></span><span style="font-size:14px;"> оснащений міцними зубцями для ефективного проникнення в ґрунт і його розпушування. Ергономічна форма ручки забезпечує зручне утримання інструмента та точний контроль під час роботи на невеликих ділянках.</span></p> <p data-end="892" data-start="723"><span style="font-size:18px;"><strong data-end="737" data-start="723">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з якісного пластику , стійка&nbsp;до механічних навантажень і корозії. Рукоятка адаптована до регулярного використання в умовах саду та городу.</span></p> <p data-end="1111" data-is-last-node="" data-is-only-node="" data-start="894"><span style="font-size:18px;"><strong data-end="910" data-start="894">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії Ergo бренду Fiskars та призначена для регулярного догляду за ґрунтом, де потрібна точність роботи та ефективне розпушування землі навколо рослин.</span></p>]]></description_ua>
    </offer>
-<offer id="1057179" group_id="19464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179/</url>
-    <price>3099</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>648</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-40568881200832_+88acb7e4e6.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-61282787102177_+12d22de961.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-16381498126247_+5c89253a93.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/40/lopata-roler-dlia-snihu-fiskars-snowxpert-roller-x-series-1057179-92692592880718_+8a05c1bfa9.jpg</picture>
-    <dimensions>
-     <weight unit="kg">2.1</weight>
-     <width unit="cm">25</width>
-     <height unit="cm">12</height>
-     <length unit="cm">130</length>
-    </dimensions>
-    <vendorCode>1057179</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата ролер для снігу Fiskars SnowXpert Roller X-series (1057179)]]></name>
-    <description><![CDATA[<p data-end="339" data-start="0"><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата ролер для снігу Fiskars SnowXpert Roller X-series 1057179</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501410283)</span> &mdash; ручний інструмент для швидкого прибирання снігу на прибудинкових територіях, пішохідних доріжках, під&rsquo;їздах і майданчиках із твердим покриттям. Використовується для переміщення та відштовхування свіжого й помірно ущільненого снігу без необхідності його піднімання.</span></p>    <p data-end="571" data-start="341"><span style="font-size:18px;"><strong data-end="357" data-start="341">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення тротуарів, дворів, терас, паркувальних зон, доріжок навколо будинку та інших ділянок із регулярним накопиченням снігу. Ефективна для щоденного зимового догляду за прибудинковою територією.</span></p>    <p data-end="921" data-start="573"><span style="font-size:18px;"><strong data-end="589" data-start="573">Конструкція:</strong></span><span style="font-size:14px;"> інструмент виконаний у форматі ролера з широкою робочою частиною, що дозволяє переміщувати значний об&rsquo;єм снігу за один прохід. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє зменшенню навантаження на спину під час тривалого використання. Конструкція адаптована для плавного ковзання по твердих поверхнях.</span></p>    <p data-end="1119" data-start="923"><span style="font-size:18px;"><strong data-end="937" data-start="923">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з ударостійкого морозостійкого полімеру, розрахованого на експлуатацію в зимових умовах. Держак має міцну конструкцію, стійку до регулярних навантажень.</span></p>    <p data-end="1305" data-is-last-node="" data-is-only-node="" data-start="1121"><span style="font-size:18px;"><strong data-end="1137" data-start="1121">Особливості:</strong></span><span style="font-size:14px;"> модель належить до зимової серії SnowXpert Roller X-series бренду Fiskars і призначена для систематичного використання під час прибирання снігу в холодний період року.</span></p>  ]]></description>
-    <name_ua><![CDATA[Лопата ролер для снігу Fiskars SnowXpert Roller X-series (1057179)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="339" data-start="0"><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата ролер для снігу Fiskars SnowXpert Roller X-series 1057179</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501410283)</span> &mdash; ручний інструмент для швидкого прибирання снігу на прибудинкових територіях, пішохідних доріжках, під&rsquo;їздах і майданчиках із твердим покриттям. Використовується для переміщення та відштовхування свіжого й помірно ущільненого снігу без необхідності його піднімання.</span></p>    <p data-end="571" data-start="341"><span style="font-size:18px;"><strong data-end="357" data-start="341">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення тротуарів, дворів, терас, паркувальних зон, доріжок навколо будинку та інших ділянок із регулярним накопиченням снігу. Ефективна для щоденного зимового догляду за прибудинковою територією.</span></p>    <p data-end="921" data-start="573"><span style="font-size:18px;"><strong data-end="589" data-start="573">Конструкція:</strong></span><span style="font-size:14px;"> інструмент виконаний у форматі ролера з широкою робочою частиною, що дозволяє переміщувати значний об&rsquo;єм снігу за один прохід. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє зменшенню навантаження на спину під час тривалого використання. Конструкція адаптована для плавного ковзання по твердих поверхнях.</span></p>    <p data-end="1119" data-start="923"><span style="font-size:18px;"><strong data-end="937" data-start="923">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з ударостійкого морозостійкого полімеру, розрахованого на експлуатацію в зимових умовах. Держак має міцну конструкцію, стійку до регулярних навантажень.</span></p>    <p data-end="1305" data-is-last-node="" data-is-only-node="" data-start="1121"><span style="font-size:18px;"><strong data-end="1137" data-start="1121">Особливості:</strong></span><span style="font-size:14px;"> модель належить до зимової серії SnowXpert Roller X-series бренду Fiskars і призначена для систематичного використання під час прибирання снігу в холодний період року.</span></p>  ]]></description_ua>
-   </offer>
 <offer id="1062473" group_id="20464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-ta-hrabli-myfirst-fiskars-essentials-1062473/</url>
     <price>1299</price>
@@ -2176,7 +2131,7 @@
     <price>390</price>
     <currencyId>UAH</currencyId>
     <categoryId>1139</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/27432600889537_+8923d11500.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/76530754984638_+61619a83e2.png</picture>
     <dimensions>
@@ -2197,7 +2152,7 @@
     <price>390</price>
     <currencyId>UAH</currencyId>
     <categoryId>1139</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/5/72814417502980_+882f1e0d08.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/22352454899649_+0fb50f5e1f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-stud-18-sm-chorni-6-36-16-l-fiskars-85738231897435_+26130f7b4c.png</picture>
@@ -3392,7 +3347,7 @@
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/nozhytsi-fiskars-pink-ribbon-21cm-12837959135893_+c61d795829.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/nozhytsi-fiskars-pink-ribbon-21cm-77587770617841_+bfc2eb9088.png</picture>
     <dimensions>
@@ -3436,7 +3391,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>91</quantity_in_stock>
+    <quantity_in_stock>90</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/lopata-shtykova-fiskars-prima-chorna-fsc-21894990442558_+5493ed8dd1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/lopata-shtykova-fiskars-prima-chorna-fsc-63968331365053_+7eaf958a47.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/lopata-shtykova-fiskars-prima-chorna-fsc-19435321107113_+f41440202e.png</picture>
@@ -3489,7 +3444,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>58</quantity_in_stock>
+    <quantity_in_stock>54</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -3634,7 +3589,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-71932673917419_+54180165d6.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-63885160276658_+0ab5c20689.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-79673787318144_+eca3706fc9.png</picture>
@@ -3736,7 +3691,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-93811543123555_+dcc34866af.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-18806713970439_+f0faf0f462.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-84903176269918_+dd17e2ea21.png</picture>
@@ -3863,7 +3818,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -3882,7 +3837,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4018,200 +3973,6 @@
     <name_ua><![CDATA[Скрепер для снігу Fiskars SnowXpert (1062828)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скрепер для снігу Fiskars SnowXpert</span></strong></p>    <p>Широкий скрепер для швидкого розчищення снігу на доріжках, подвір&#39;ї та біля гаража.</p>    <p><strong>Призначення:</strong>&nbsp;штовхання та зсування снігу з великих площ, розчищення доріжок, тротуарів, під&#39;їздів.</p>    <p><strong>Конструкція:</strong>&nbsp;широка робоча частина зсуває великий об&#39;єм снігу за прохід, зміцнена кромка, довгий держак для роботи без нахилу.</p>    <p><strong>Матеріали:</strong>&nbsp;робоча частина виготовлена з міцного пластику, держак &mdash; з металу.</p>    <p><strong>Особливості:</strong>&nbsp;належить до серії SnowXpert, легкий і довговічний, ефективний на великих площах.</p>    <p><strong>Комплектація:</strong>&nbsp;скрепер для снігу Fiskars SnowXpert &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
-<offer id="1062827" group_id="48464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-fiskars-snowxpert-chorna-1062827/</url>
-    <price>2099</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>297</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/27/lopata-dlja-sngu-fiskars-snowxpert-chorna-1062827-37152566920679_+8b17270127.jpg</picture>
-    <vendorCode>1062827</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для снігу Fiskars SnowXpert чорна (1062827)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу Fiskars SnowXpert чорна</span></strong></p>    <p>Легка та міцна лопата для прибирання снігу біля будинку.</p>    <p><strong>Призначення:</strong>&nbsp;прибирання та відкидання снігу з доріжок, сходів, ґанку, біля автомобіля.</p>    <p><strong>Конструкція:</strong>&nbsp;ковш оптимальної форми набирає та утримує сніг, зміцнена кромка, ергономічний держак з ручкою.</p>    <p><strong>Матеріали:</strong>&nbsp;ковш виготовлений з міцного пластику, держак &mdash; з металу.</p>    <p><strong>Особливості:</strong>&nbsp;належить до серії SnowXpert, невелика вага, довговічність у морозну погоду.</p>    <p><strong>Комплектація:</strong>&nbsp;лопата для снігу Fiskars SnowXpert &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для снігу Fiskars SnowXpert чорна (1062827)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу Fiskars SnowXpert чорна</span></strong></p>    <p>Легка та міцна лопата для прибирання снігу біля будинку.</p>    <p><strong>Призначення:</strong>&nbsp;прибирання та відкидання снігу з доріжок, сходів, ґанку, біля автомобіля.</p>    <p><strong>Конструкція:</strong>&nbsp;ковш оптимальної форми набирає та утримує сніг, зміцнена кромка, ергономічний держак з ручкою.</p>    <p><strong>Матеріали:</strong>&nbsp;ковш виготовлений з міцного пластику, держак &mdash; з металу.</p>    <p><strong>Особливості:</strong>&nbsp;належить до серії SnowXpert, невелика вага, довговічність у морозну погоду.</p>    <p><strong>Комплектація:</strong>&nbsp;лопата для снігу Fiskars SnowXpert &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057186" group_id="61464" available="true">
-    <url>https://fiskars-gratis.com.ua/skreper-dlia-snihu-vyhnutyi-x-series/</url>
-    <price>3999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skreper-dlja-sngu-vignutiy-x-series-63250408745241_+153b2b3014.png</picture>
-    <vendorCode>1057186</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скрепер для снігу вигнутий X-series]]></name>
-    <description><![CDATA[<p><strong>Скрепер для снігу вигнутий Fiskars X-series 1057186</strong> (штрихкод - 6411501410351) &mdash; широкий скрепер для швидкого розчищення снігу та сльоти з великих площ: під&#39;їздів до будинку, доріжок, тротуарів, подвір&#39;я та паркувальних місць. Вигнутий держак дозволяє працювати з рівною спиною, а ківш шириною 53 см за один прохід зсуває великий об&#39;єм снігу.</p>    <h3>Призначення</h3>    <p>Скрепер призначений для зсування свіжого та злежаного снігу, а також сльоти. Підходить для регулярного прибирання приватної території, входів до будинків, гаражних заїздів і тротуарів біля будинку.</p>    <h3>Конструкція</h3>    <ul>   <li>Широкий ківш 53 см &mdash; швидке розчищення великих площ.</li>   <li>Вигнутий ергономічний держак зменшує навантаження на спину під час роботи.</li>   <li>Запатентована металева кромка легко врізається в утрамбований сніг і служить утричі довше за звичайну.</li>   <li>Текстуровані неслизькі ручки зменшують втому рук, дають кращий контроль і захищають від холоду.</li>  </ul>    <h3>Матеріали</h3>    <p>Ківш виготовлений з армованого полімеру, що витримує морози до &minus;30 &deg;C. Поверхня ковша з матеріалу з низьким тертям, тому сніг легко зісковзує і не налипає. Легкий держак з анодованого алюмінію &mdash; міцний і довговічний.</p>    <h3>Особливості</h3>    <ul>   <li>Серія X-series &mdash; інструменти Fiskars для інтенсивного використання.</li>   <li>Металева кромка ковша служить у 3 рази довше.</li>   <li>Морозостійкий ківш &mdash; до &minus;30 &deg;C.</li>   <li>Довжина інструмента &mdash; 153 см.</li>  </ul>  ]]></description>
-    <name_ua><![CDATA[Скрепер для снігу вигнутий X-series]]></name_ua>
-    <description_ua><![CDATA[<p><strong>Скрепер для снігу вигнутий Fiskars X-series 1057186</strong> (штрихкод - 6411501410351) &mdash; широкий скрепер для швидкого розчищення снігу та сльоти з великих площ: під&#39;їздів до будинку, доріжок, тротуарів, подвір&#39;я та паркувальних місць. Вигнутий держак дозволяє працювати з рівною спиною, а ківш шириною 53 см за один прохід зсуває великий об&#39;єм снігу.</p>    <h3>Призначення</h3>    <p>Скрепер призначений для зсування свіжого та злежаного снігу, а також сльоти. Підходить для регулярного прибирання приватної території, входів до будинків, гаражних заїздів і тротуарів біля будинку.</p>    <h3>Конструкція</h3>    <ul>   <li>Широкий ківш 53 см &mdash; швидке розчищення великих площ.</li>   <li>Вигнутий ергономічний держак зменшує навантаження на спину під час роботи.</li>   <li>Запатентована металева кромка легко врізається в утрамбований сніг і служить утричі довше за звичайну.</li>   <li>Текстуровані неслизькі ручки зменшують втому рук, дають кращий контроль і захищають від холоду.</li>  </ul>    <h3>Матеріали</h3>    <p>Ківш виготовлений з армованого полімеру, що витримує морози до &minus;30 &deg;C. Поверхня ковша з матеріалу з низьким тертям, тому сніг легко зісковзує і не налипає. Легкий держак з анодованого алюмінію &mdash; міцний і довговічний.</p>    <h3>Особливості</h3>    <ul>   <li>Серія X-series &mdash; інструменти Fiskars для інтенсивного використання.</li>   <li>Металева кромка ковша служить у 3 рази довше.</li>   <li>Морозостійкий ківш &mdash; до &minus;30 &deg;C.</li>   <li>Довжина інструмента &mdash; 153 см.</li>  </ul>  ]]></description_ua>
-   </offer>
-<offer id="1057393" group_id="53464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-avtomobilna-fiskars-x-series-dlia-prybyrannia-snihu-1057393/</url>
-    <price>2199</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-avtomoblna-fiskars-x-series-dlja-pribirannja-sngu-1057393-60140528220196_+6a6665133a.jpg</picture>
-    <vendorCode>1057393</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата автомобільна Fiskars X-series для прибирання снігу (1057393)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата автомобільна Fiskars X-series для прибирання снігу (1057393)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057187" group_id="54464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-teleskopichna-dlia-avtomobilia-fiskars-x-series-1057187/</url>
-    <price>2499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-64694129435074_+82bf89f1b5.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-86083837997687_+b2ce2f6024.jpg</picture>
-    <vendorCode>1057187</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1079857" group_id="50464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857/</url>
-    <price>1599</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/1/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857-60827354044679_+76077d9761.png</picture>
-    <vendorCode>1079857</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для снігу автомобільна Fiskars Fius (1079857)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу автомобільна Fiskars Fius</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу автомобільна Fiskars Fius &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для снігу автомобільна Fiskars Fius (1079857)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу автомобільна Fiskars Fius</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу автомобільна Fiskars Fius &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1001574" group_id="51464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-avtomobilia-ta-kempinhu-fiskars-1001574/</url>
-    <price>1999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-dlja-avtomoblja-ta-kempngu-fiskars-1001574-60078276678188_+4c97d5df07.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-dlja-avtomoblja-ta-kempngu-fiskars-1001574-46100198679142_+0b0ccf73f6.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/2/lopata-dlja-avtomoblja-ta-kempngu-fiskars-1001574-15002382683606_+25a2146afc.jpg</picture>
-    <vendorCode>1001574</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для автомобіля та кемпінгу Fiskars (1001574)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для автомобіля та кемпінгу Fiskars</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p>    <p><strong>Особливості:</strong>&nbsp;fiskars &mdash; фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для автомобіля та кемпінгу Fiskars &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для автомобіля та кемпінгу Fiskars (1001574)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для автомобіля та кемпінгу Fiskars</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;матеріали обрано з розрахунку на навантаження, вологу та часте використання.</p>    <p><strong>Особливості:</strong>&nbsp;fiskars &mdash; фінська компанія, що веде історію з 1649 року і створює садовий, кухонний і домашній інструмент з особливою увагою до зручності.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для автомобіля та кемпінгу Fiskars &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1000740" group_id="55464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-avtomobilia-polehshena-fiskars-snow-light-1000740/</url>
-    <price>1649</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-dlja-avtomoblja-polegshena-fiskars-snow-light-1000740-25300009480337_+bb57b19678.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-dlja-avtomoblja-polegshena-fiskars-snow-light-1000740-66032478599367_+b2a24f9b28.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-dlja-avtomoblja-polegshena-fiskars-snow-light-1000740-18793172962688_+aee39668a2.jpg</picture>
-    <vendorCode>1000740</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для автомобіля полегшена Fiskars Snow Light (1000740)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для автомобіля полегшена Fiskars Snow Light</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для автомобіля полегшена Fiskars Snow Light &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для автомобіля полегшена Fiskars Snow Light (1000740)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для автомобіля полегшена Fiskars Snow Light</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для автомобіля полегшена Fiskars Snow Light &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1052526" group_id="59464" available="true">
-    <url>https://fiskars-gratis.com.ua/skrebok-dlia-snihu-fiskars-solid-1052526/</url>
-    <price>2299</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-62157834745424_+9fba1cf618.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-23794607492108_+48713953d6.jpg</picture>
-    <vendorCode>1052526</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057178" group_id="58464" available="true">
-    <url>https://fiskars-gratis.com.ua/skreper-dlia-snihu-fiskars-x-series-1057178/</url>
-    <price>3299</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-83273511758279_+0a367f3a84.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-48600025396737_+8390e02e1b.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-54813182968000_+31aa695f5a.jpg</picture>
-    <vendorCode>1057178</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скрепер для снігу Fiskars X-series (1057178)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Скрепер для снігу Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер для снігу Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Скрепер для снігу Fiskars X-series (1057178)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скрепер для снігу Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер для снігу Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057177" group_id="56464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-fiskars-x-series-1057177/</url>
-    <price>2499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/12/lopata-dlja-sngu-fiskars-x-series-1057177-60367647871954_+e1b9bd14c2.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/12/lopata-dlja-sngu-fiskars-x-series-1057177-43512053207190_+86a6d69ec0.jpg</picture>
-    <vendorCode>1057177</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для снігу Fiskars X-series (1057177)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для снігу Fiskars X-series (1057177)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057188" group_id="57464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-teleskopichna-fiskars-x-series-1057188/</url>
-    <price>2899</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/13/lopata-dlja-sngu-teleskopchna-fiskars-x-series-1057188-71083816837017_+8134b5706e.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/13/lopata-dlja-sngu-teleskopchna-fiskars-x-series-1057188-96312786941430_+a282f39e60.jpg</picture>
-    <vendorCode>1057188</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата для снігу телескопічна Fiskars X-series (1057188)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу телескопічна Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу телескопічна Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата для снігу телескопічна Fiskars X-series (1057188)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу телескопічна Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу телескопічна Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1001631" group_id="52464" available="true">
-    <url>https://fiskars-gratis.com.ua/skreper-volokusha-dlia-prybyrannia-snihu-fiskarsfessional-1001631/</url>
-    <price>8699</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/14/skreper-volokusha-dlja-pribirannja-sngu-fiskarsfessional-1001631-64706363296125_+f9088d1052.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/14/skreper-volokusha-dlja-pribirannja-sngu-fiskarsfessional-1001631-92653519406532_+a08adc1f89.jpg</picture>
-    <vendorCode>1001631</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скрепер-волокуша для прибирання снігу Fiskarsfessional (1001631)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Скрепер-волокуша для прибирання снігу Fiskarsfessional</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер-волокуша для прибирання снігу Fiskarsfessional &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Скрепер-волокуша для прибирання снігу Fiskarsfessional (1001631)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скрепер-волокуша для прибирання снігу Fiskarsfessional</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер-волокуша для прибирання снігу Fiskarsfessional &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1003470" group_id="60464" available="true">
-    <url>https://fiskars-gratis.com.ua/skreper-dlia-snihu-fiskars-snowxpert-1003470/</url>
-    <price>4999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-73080738649830_+19bbf0a3a8.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-50307699464811_+9ed620f073.jpg</picture>
-    <vendorCode>1003470</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скрепер для снігу Fiskars SnowXpert (1003470)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Скрепер для снігу Fiskars SnowXpert</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер для снігу Fiskars SnowXpert &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Скрепер для снігу Fiskars SnowXpert (1003470)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скрепер для снігу Fiskars SnowXpert</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скрепер для снігу Fiskars SnowXpert &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
 <offer id="1052045" group_id="2460" available="">
     <url>https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/</url>
     <oldprice>3949</oldprice>
@@ -4261,6 +4022,28 @@
     <name_ua><![CDATA[Сокира-колун Fiskars L Х21 (1015642)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Сокира-колун Fiskars L X21</span></strong></p> <p><span>&nbsp;призначена для ефективного розколювання деревини середнього та великого розміру під час заготівлі дров, господарських робіт або використання на природі. Інструмент допомагає швидко розколювати колоди, підготовлювати паливо для опалення та очищати деревину від сучків.</span></p> <p><span><strong>Призначення.</strong>&nbsp;Модель оптимально підходить для розколювання колод середнього діаметра та великих дерев&#39;яних заготовок. Геометрія леза забезпечує ефективне розділення волокон деревини, що сприяє продуктивній роботі.</span></p> <p><span><strong>Конструкція.</strong>&nbsp;Клиноподібне лезо легко входить у деревину та допомагає швидше розколювати колоди. Подовжене руків&#39;я забезпечує більшу силу замаху, а збалансована конструкція сприяє кращому контролю інструмента під час роботи.</span></p> <p><span><strong>Матеріали.</strong>&nbsp;Робоча частина виготовлена з міцної сталі, стійкої до ударних навантажень і зношування. Руків&#39;я забезпечує надійний хват і розраховане на регулярне використання. До комплекту входить пластиковий захисний чохол для безпечного зберігання та транспортування.</span></p> <p><span><strong>Особливості.</strong>&nbsp;Сокира-колун належить до серії L від Fiskars і призначена для регулярної заготівлі дров та розколювання деревини середнього діаметра.</span></p> <p><span><strong>Важливо.</strong>&nbsp;Ефективність роботи залежить від типу, вологості та структури деревини, а також від правильної техніки використання інструмента.</span></p>]]></description_ua>
     <param name="Гарантия">300 мес.</param>
+   </offer>
+<offer id="1014775" group_id="1464" available="">
+    <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
+    <oldprice>1800</oldprice>
+    <price>899</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
+    <dimensions>
+     <weight unit="kg">2.1</weight>
+     <width unit="cm">25</width>
+     <height unit="cm">12</height>
+     <length unit="cm">130</length>
+    </dimensions>
+    <vendorCode>1014775</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name>
+    <description><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description>
+    <name_ua><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name_ua>
+    <description_ua><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description_ua>
+    <param name="Гарантия">60 мес.</param>
    </offer>
 <offer id="1001622" group_id="3489" available="">
     <url>https://fiskars-gratis.com.ua/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622/</url>
@@ -5345,31 +5128,6 @@
     <param name="Код запчастини">1078497</param>
     <param name="Виробник">Fiskars</param>
    </offer>
-<offer id="1019354" group_id="3492" available="true">
-    <url>https://fiskars-gratis.com.ua/skrebok-avtomobilnyi-fiskars-solid-1019354/</url>
-    <price>319</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1140</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-46861657243390_+d1c2ae8995.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-82231664622799_+61bc64ffe5.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-67176702943325_+7b3f0ff99f.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/31/skrebok-avtomobilnyi-fiskars-solid-1019354-16081562994669_+d6a00c0495.jpg</picture>
-    <dimensions>
-     <weight unit="kg">0.4</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">10</height>
-     <length unit="cm">40</length>
-    </dimensions>
-    <vendorCode>1019354</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скребок автомобільний Fiskars Solid (1019354)]]></name>
-    <description><![CDATA[<p data-end="311" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Скребок автомобільний Fiskars Solid 1019354</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501430632)</span> &mdash; ручний зимовий інструмент для очищення автомобільних стекол і зовнішніх поверхонь від льоду, намерзлого снігу та криги. Використовується для зняття льоду з лобового, бокових і заднього скла, а також дзеркал та інших зовнішніх деталей автомобіля перед виїздом.</span></p> <p data-end="543" data-start="313"><span style="font-size:18px;"><strong data-end="329" data-start="313">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення автомобільних вікон і дзеркал у зимовий період, коли на поверхні утворюється льодовий наліт; застосовується для швидкого видалення льоду без застосування аерозолів чи інших хімічних засобів.</span></p> <p data-end="786" data-start="545"><span style="font-size:18px;"><strong data-end="561" data-start="545">Конструкція:</strong></span><span style="font-size:14px;"> робоча частина оснащена твердою кромкою або щіточним елементом для зчищення льоду зі скла. Ергономічна рукоять забезпечує надійний захват та контроль під час чищення, зменшуючи навантаження на руку і підвищуючи ефективність.</span></p> <p data-end="1008" data-start="788"><span style="font-size:18px;"><strong data-end="802" data-start="788">Матеріали:</strong> </span><span style="font-size:14px;">скребок виготовлений із міцного пластику або композитного матеріалу, стійкого до низьких температур і механічних навантажень. Рукоять адаптована для комфортного використання в холодних умовах без ковзання.</span></p> <p data-end="1206" data-start="1010"><span style="font-size:18px;"><strong data-end="1026" data-start="1010">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Solid бренду Fiskars та призначений для регулярного очищення автомобільних поверхонь від льоду й снігу в зимовий період.</span></p>]]></description>
-    <name_ua><![CDATA[Скребок автомобільний Fiskars Solid (1019354)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="311" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Скребок автомобільний Fiskars Solid 1019354</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501430632)</span> &mdash; ручний зимовий інструмент для очищення автомобільних стекол і зовнішніх поверхонь від льоду, намерзлого снігу та криги. Використовується для зняття льоду з лобового, бокових і заднього скла, а також дзеркал та інших зовнішніх деталей автомобіля перед виїздом.</span></p> <p data-end="543" data-start="313"><span style="font-size:18px;"><strong data-end="329" data-start="313">Призначення:</strong></span><span style="font-size:14px;"> підходить для очищення автомобільних вікон і дзеркал у зимовий період, коли на поверхні утворюється льодовий наліт; застосовується для швидкого видалення льоду без застосування аерозолів чи інших хімічних засобів.</span></p> <p data-end="786" data-start="545"><span style="font-size:18px;"><strong data-end="561" data-start="545">Конструкція:</strong></span><span style="font-size:14px;"> робоча частина оснащена твердою кромкою або щіточним елементом для зчищення льоду зі скла. Ергономічна рукоять забезпечує надійний захват та контроль під час чищення, зменшуючи навантаження на руку і підвищуючи ефективність.</span></p> <p data-end="1008" data-start="788"><span style="font-size:18px;"><strong data-end="802" data-start="788">Матеріали:</strong> </span><span style="font-size:14px;">скребок виготовлений із міцного пластику або композитного матеріалу, стійкого до низьких температур і механічних навантажень. Рукоять адаптована для комфортного використання в холодних умовах без ковзання.</span></p> <p data-end="1206" data-start="1010"><span style="font-size:18px;"><strong data-end="1026" data-start="1010">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Solid бренду Fiskars та призначений для регулярного очищення автомобільних поверхонь від льоду й снігу в зимовий період.</span></p>]]></description_ua>
-    <param name="Код запчастини">1019354</param>
-    <param name="Виробник">Fiskars</param>
-   </offer>
 <offer id="1052457" group_id="1501" available="true">
     <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-drive-1052457/</url>
     <price>2389</price>
@@ -5516,7 +5274,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>45</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -5810,7 +5568,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>507</quantity_in_stock>
+    <quantity_in_stock>505</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -7662,7 +7420,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>488</quantity_in_stock>
+    <quantity_in_stock>486</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -7884,22 +7642,6 @@
     <description><![CDATA[<p data-end="263" data-start="20"><strong data-end="78" data-start="20">Набір ножів для стейку Fiskars 6 шт. червоні (1062002)</strong>&nbsp;&mdash; практичний комплект столових ножів для сервірування м&#39;ясних страв, стейків та іншої їжі. Гострі леза забезпечують зручне нарізання м&#39;яса, а ергономічні ручки комфортно лежать у руці.</p> <p data-end="372" data-start="265"><strong data-end="281" data-start="265">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="565" data-start="374"><strong data-end="390" data-start="374">Конструкція:</strong>&nbsp;ножі мають гострі леза із зубчастою ріжучою кромкою, яка полегшує нарізання м&#39;ясних страв. Ергономічні ручки забезпечують надійне та комфортне утримання під час використання.</p> <p data-end="647" data-start="567"><strong data-end="581" data-start="567">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="860" data-start="649"><strong data-end="665" data-start="649">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо для ефективного нарізання м&#39;яса, зручні ручки та яскравий червоний колір. Ножі підходять для щоденного використання та сервірування святкового столу.</p> <p data-end="902" data-start="862"><strong data-end="879" data-start="862">Комплектація:</strong>&nbsp;ніж для стейку &mdash; 6 шт.</p>]]></description>
     <name_ua><![CDATA[Набір ножів для стейку 6шт червоні (1062002)]]></name_ua>
     <description_ua><![CDATA[<p data-end="263" data-start="20"><strong data-end="78" data-start="20">Набір ножів для стейку Fiskars 6 шт. червоні (1062002)</strong>&nbsp;&mdash; практичний комплект столових ножів для сервірування м&#39;ясних страв, стейків та іншої їжі. Гострі леза забезпечують зручне нарізання м&#39;яса, а ергономічні ручки комфортно лежать у руці.</p> <p data-end="372" data-start="265"><strong data-end="281" data-start="265">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="565" data-start="374"><strong data-end="390" data-start="374">Конструкція:</strong>&nbsp;ножі мають гострі леза із зубчастою ріжучою кромкою, яка полегшує нарізання м&#39;ясних страв. Ергономічні ручки забезпечують надійне та комфортне утримання під час використання.</p> <p data-end="647" data-start="567"><strong data-end="581" data-start="567">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="860" data-start="649"><strong data-end="665" data-start="649">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо для ефективного нарізання м&#39;яса, зручні ручки та яскравий червоний колір. Ножі підходять для щоденного використання та сервірування святкового столу.</p> <p data-end="902" data-start="862"><strong data-end="879" data-start="862">Комплектація:</strong>&nbsp;ніж для стейку &mdash; 6 шт.</p>]]></description_ua>
-   </offer>
-<offer id="1078492" group_id="4492" available="true">
-    <url>https://fiskars-gratis.com.ua/shchitka-skrebok-teleskopichna-povorotna-fiskars-x-series-1078492/</url>
-    <price>2349</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1140</categoryId>
-    <quantity_in_stock>52</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-98473617143241_+adc1b77b39.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-85838455205821_+55ea0216db.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-22270793508142_+aa6b1ae1b6.jpg</picture>
-    <vendorCode>1078492</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Щітка-скребок телескопічна поворотна Fiskars X-series™ (1078492)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Щітка-скребок телескопічна поворотна Fiskars X-series </span></strong></p> <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p> <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу.</p> <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p> <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p> <p><strong>Комплектація:</strong>&nbsp;Щітка-скребок телескопічна поворотна Fiskars X-series    1 шт.</p>]]></description>
-    <name_ua><![CDATA[Щітка-скребок телескопічна поворотна Fiskars X-series™ (1078492)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Щітка-скребок телескопічна поворотна Fiskars X-series </span></strong></p> <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p> <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу.</p> <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p> <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p> <p><strong>Комплектація:</strong>&nbsp;Щітка-скребок телескопічна поворотна Fiskars X-series    1 шт.</p>]]></description_ua>
    </offer>
 <offer id="1071919105204" group_id="158489" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-fiskars-lopata-klasychna-drenazhna-u-podarunok-sokyra-kolun-solid-a18/</url>
