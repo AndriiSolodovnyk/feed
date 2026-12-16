@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 16:28">
+<yml_catalog date="2026-12-16 07:53">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -28,7 +28,7 @@
       <offer id="1059096" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-steel-28-sm-1059096/</url>
         <price>2300</price>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/10/skovoroda-fiskars-steel-28-sm-1059096-91628952092943_+c6ceebf7e4.jpeg</picture>
@@ -53,7 +53,7 @@
       <offer id="1052247" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-steel-28-sm-1052247/</url>
         <price>3649</price>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/11/skovoroda-fiskars-hard-face-steel-28-sm-1052247-97232654657027_+15a3753e88.jpg</picture>
@@ -78,7 +78,7 @@
       <offer id="1024458" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-handy-28-sm-1024458/</url>
         <price>1900</price>
-        <stock_quantity>93</stock_quantity>
+        <stock_quantity>99</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/skovoroda-fiskars-handy-28-sm-1024458-35260909044832_+5273e73a6e.jpg</picture>
@@ -99,7 +99,7 @@
       <offer id="1075041" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-375-anniversary-24cm-1075041/</url>
         <price>2618</price>
-        <stock_quantity>296</stock_quantity>
+        <stock_quantity>302</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/13/skovoroda-fiskars-375-anniversary-24cm-1075041-78701288961717_+2ec1bcddae.jpg</picture>
@@ -273,7 +273,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-all-steel-pure-24-sm-matova/</url>
         <price>5255</price>
         <price_old>5745</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-91385514098853_+2331d84044.png</picture>
@@ -315,11 +315,11 @@
         <param name="Код УКТ ЗЕД">7323930090</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1065627" available="false">
+      <offer id="1065627" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-all-steel-pure-28-sm-matova/</url>
         <price>4700</price>
         <price_old>5140</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/skovoroda-all-steel-pure-28-sm-matova-58181003871289_+1bc4ebae2a.png</picture>
@@ -347,7 +347,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-wok-all-steel-pure-28-matova/</url>
         <price>6565</price>
         <price_old>7239</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/18/skovoroda-wok-all-steel-pure-28-matova-76744785227556_+f6322a2a20.png</picture>
@@ -389,10 +389,10 @@
         <param name="Код УКТ ЗЕД">7323930090</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1075701" available="false">
+      <offer id="1075701" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-folken-22-sm/</url>
         <price>3969</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/20/skovoroda-chavunna-folken-22-sm-28343019282055_+f6bf8b8182.png</picture>
@@ -434,11 +434,11 @@
         <param name="Код УКТ ЗЕД">7323920000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1075700" available="false">
+      <offer id="1075700" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-folken-24-sm/</url>
         <price>4325</price>
         <price_old>4500</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/21/skovoroda-chavunna-folken-24-sm-29357747077968_+067a9a6748.png</picture>
@@ -484,7 +484,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-folken-28-sm/</url>
         <price>5030</price>
         <price_old>5250</price_old>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-13664419520656_+3205aa32ac.png</picture>
@@ -530,7 +530,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-ff-24-sm-nerzhaviiucha-stal/</url>
         <price>2189</price>
         <price_old>2539</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/24/skovoroda-ff-24-sm-nerzhaviiucha-stal-65001895548329_+283e4e9a42.png</picture>
@@ -577,7 +577,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-ff-26-sm-nerzhaviiucha-stal/</url>
         <price>2665</price>
         <price_old>2879</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/25/skovoroda-ff-26-sm-nerzhaviiucha-stal-25552172424624_+a410c5c260.png</picture>
@@ -624,7 +624,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-hard-face-20-sm/</url>
         <price>2950</price>
         <price_old>3215</price_old>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/27/skovoroda-hard-face-20-sm-92621588406336_+fb81ae48ad.png</picture>
@@ -671,7 +671,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-hard-face-26-sm/</url>
         <price>3829</price>
         <price_old>4180</price_old>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-15329370515422_+82cb34b8ca.png</picture>
@@ -718,7 +718,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-hard-face-28-sm/</url>
         <price>4099</price>
         <price_old>4480</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-19059564593433_+7a13d328b1.png</picture>
@@ -764,7 +764,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-dlia-mlyntsiv-hard-face-22-sm/</url>
         <price>2925</price>
         <price_old>3199</price_old>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-25476939268314_+7c17d0d7d1.png</picture>
@@ -855,11 +855,11 @@
         <param name="Код УКТ ЗЕД">7323930090</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1067632" available="false">
+      <offer id="1067632" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-norden-26-sm-z-mineralnym-pokryttiam/</url>
         <price>8370</price>
         <price_old>8940</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/skovoroda-norden-26-sm-z-mineralnym-pokryttiam-57067315962225_+7e2f14b0c5.png</picture>
@@ -906,7 +906,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-norden-28-sm-bez-pokryttia/</url>
         <price>8760</price>
         <price_old>9535</price_old>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/34/skovoroda-norden-28-sm-bez-pokryttia-90007828162429_+fba55f87dd.png</picture>
@@ -955,7 +955,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-norden-24-sm/</url>
         <price>9289</price>
         <price_old>10149</price_old>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/35/skovoroda-chavunna-norden-24-sm-33682383026145_+a260827428.png</picture>
@@ -1002,7 +1002,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-norden-26-sm/</url>
         <price>9625</price>
         <price_old>10477</price_old>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/skovoroda-chavunna-norden-26-sm-48924106261479_+266e5b066f.png</picture>
@@ -1044,11 +1044,11 @@
         <param name="Код УКТ ЗЕД">7323920000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1026571" available="false">
+      <offer id="1026571" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-chavunna-norden-28-sm/</url>
         <price>10550</price>
         <price_old>11458</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/skovoroda-chavunna-norden-28-sm-55027756872012_+b46906a46b.png</picture>
@@ -1077,7 +1077,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-taiten-24-sm/</url>
         <price>6565</price>
         <price_old>7145</price_old>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/38/skovoroda-taiten-24-sm-76458641696665_+f05c3dd150.png</picture>
@@ -1206,10 +1206,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1072313" available="false">
+      <offer id="1072313" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-vok-fiskars-form-28-sm-1072313/</url>
         <price>4330</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/skovoroda-vok-fiskars-form-28-sm-1072313-75435473170331_+4d0688b5de.jpg</picture>
@@ -1226,10 +1226,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1072312" available="false">
+      <offer id="1072312" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-form-28-sm-1072312/</url>
         <price>2995</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/39/skovoroda-fiskars-form-28-sm-1072312-25864809016210_+30f99400bc.jpg</picture>
@@ -1249,10 +1249,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1064745" available="false">
+      <offer id="1064745" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-all-steel-matova-28-sm-1064745/</url>
         <price>5470</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/40/skovoroda-fiskars-all-steel-matova-28-sm-1064745-51777055716194_+71f0054ff4.jpg</picture>
@@ -1269,10 +1269,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
       </offer>
-      <offer id="1064744" available="false">
+      <offer id="1064744" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-all-steel-matova-26-sm-1064744/</url>
         <price>5249</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/41/skovoroda-fiskars-all-steel-matova-26-sm-1064744-91642321009478_+7f05396497.jpg</picture>
@@ -1289,10 +1289,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
       </offer>
-      <offer id="1064743" available="false">
+      <offer id="1064743" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-all-steel-matova-24-sm-1064743/</url>
         <price>4985</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/skovoroda-fiskars-all-steel-matova-24-sm-1064743-19348800886279_+c6b1aae7e7.jpg</picture>
@@ -1309,10 +1309,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
       </offer>
-      <offer id="1072249" available="false">
+      <offer id="1072249" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-form-20-sm-1072249/</url>
         <price>1999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/46/skovoroda-fiskars-form-20-sm-1072249-53795268774322_+ecd0b5f1d3.jpg</picture>
@@ -1329,10 +1329,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1064747" available="false">
+      <offer id="1064747" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-staleva-fiskars-all-steel-wok-28-sm-1064747/</url>
         <price>6569</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/48/skovoroda-staleva-fiskars-all-steel-wok-28-sm-1064747-59826388446465_+64a564e4aa.jpg</picture>
@@ -1349,10 +1349,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
       </offer>
-      <offer id="1067636" available="false">
+      <offer id="1067636" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-vok-fiskars-norden-28sm-z-mineralnym-pokryttiam-1067636/</url>
         <price>8925</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/1/skovoroda-vok-fiskars-norden-28sm-z-mneralnim-pokrittjam-1067636-79016913614049_+8514977fec.jpg</picture>
@@ -1370,10 +1370,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1067633" available="false">
+      <offer id="1067633" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-norden-steel-28-sm-z-pokryttiam-1067633/</url>
         <price>8925</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/2/skovoroda-fiskars-norden-steel-28-sm-z-pokrittjam-1067633-66507007308873_+4de3c5264d.jpg</picture>
@@ -1391,10 +1391,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1075458" available="false">
+      <offer id="1075458" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-24-sm-1075458/</url>
         <price>3499</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/6/skovoroda-fiskars-hard-face-24-sm-1075458-94439890534959_+333b08f246.jpg</picture>
@@ -1414,10 +1414,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1075521" available="false">
+      <offer id="1075521" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-30-sm-1075521/</url>
         <price>4675</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/11/skovoroda-fiskars-hard-face-30-sm-1075521-63921576888333_+72b2b2fb9a.jpg</picture>
@@ -1437,10 +1437,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1066948" available="false">
+      <offer id="1066948" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-taiten-28-sm-1066948/</url>
         <price>7440</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/skovoroda-fiskars-taiten-28-sm-1066948-22363921659877_+b66106beae.jpg</picture>
@@ -1460,10 +1460,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди</param>
       </offer>
-      <offer id="1066947" available="false">
+      <offer id="1066947" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-taiten-26-sm-1066947/</url>
         <price>7200</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/13/skovoroda-fiskars-taiten-26-sm-1066947-97929521035181_+0880f2bd8a.jpg</picture>
@@ -1558,7 +1558,7 @@
         <url>https://fiskars-gratis.com.ua/kastrulia-all-steel-3-l-matova/</url>
         <price>5475</price>
         <price_old>6049</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/14/kastrulia-all-steel-3-l-matova-28202264138266_+741ddb949a.png</picture>
@@ -1605,7 +1605,7 @@
       <offer id="1064752" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-all-steel-5-l-matova/</url>
         <price>6190</price>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/kastrulia-all-steel-5-l-matova-26888152792560_+93018a7e80.png</picture>
@@ -1652,7 +1652,7 @@
         <url>https://fiskars-gratis.com.ua/kastrulia-chavunna-folken-4l/</url>
         <price>6515</price>
         <price_old>6755</price_old>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/19/kastrulia-chavunna-folken-4l-52813707490101_+f982a59daa.png</picture>
@@ -1698,7 +1698,7 @@
         <url>https://fiskars-gratis.com.ua/kastrulia-z-kryshkoiu-ff-30-l-nerzhaviiucha-stal/</url>
         <price>3789</price>
         <price_old>4085</price_old>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/23/kastrulia-z-kryshkoiu-ff-30-l-nerzhaviiucha-stal-43903014101160_+bc380471a6.png</picture>
@@ -1745,7 +1745,7 @@
       <offer id="1075526" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-hard-face-35-l/</url>
         <price>5475</price>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/26/kastrulia-hard-face-35-l-83069214714349_+60f9b38194.png</picture>
@@ -1791,7 +1791,7 @@
         <url>https://fiskars-gratis.com.ua/kastrulia-norden-3-l-bez-pokryttia/</url>
         <price>9145</price>
         <price_old>9835</price_old>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/31/kastrulia-norden-3-l-bez-pokryttia-17347329861272_+031ff3cbfe.png</picture>
@@ -1898,10 +1898,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1072317" available="false">
+      <offer id="1072317" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-z-kryshkoiu-fiskars-form-5-l-1072317/</url>
         <price>4439</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/kastrulja-z-krishkou-fiskars-form-5-l-1072317-28606662872326_+b4dfac7abe.jpg</picture>
@@ -1921,10 +1921,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1072318" available="false">
+      <offer id="1072318" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-z-kryshkoiu-fiskars-form-7-l-1072318/</url>
         <price>5325</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/45/kastrulja-z-krishkou-fiskars-form-7-l-1072318-21685532144174_+30feeff2da.jpg</picture>
@@ -1944,10 +1944,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1075697" available="false">
+      <offer id="1075697" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-chavunna-fiskars-folken-6l-1075697/</url>
         <price>7799</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/5/kastrulja-chavunna-fiskars-folken-6l-1075697-77340964525049_+4a730e4942.jpg</picture>
@@ -1966,10 +1966,10 @@
         <param name="Код УКТ ЗЕД">7323 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1075527" available="false">
+      <offer id="1075527" available="true">
         <url>https://fiskars-gratis.com.ua/kastrulia-fiskars-hard-face-5-l-1075527/</url>
         <price>5999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/kastrulja-fiskars-hard-face-5-l-1075527-48795132761828_+e5631359a3.jpg</picture>
@@ -1989,10 +1989,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1026567" available="false">
+      <offer id="1026567" available="true">
         <url>https://fiskars-gratis.com.ua/chavunna-kastrulia-fiskars-norden-5-l-ovalna-1026567/</url>
         <price>15050</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/49/chavunna-kastrulja-fiskars-norden-5-l-ovalna-1026567-88201534280693_+622dfe191c.jpg</picture>
@@ -2011,10 +2011,10 @@
         <param name="Код УКТ ЗЕД">7323 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Каструлі</param>
       </offer>
-      <offer id="1026565" available="false">
+      <offer id="1026565" available="true">
         <url>https://fiskars-gratis.com.ua/chavunna-kastrulia-fiskars-norden-4-l-1026565/</url>
         <price>13780</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1001</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/50/chavunna-kastrulja-fiskars-norden-4-l-1026565-44992968221461_+1677a5e037.jpg</picture>
@@ -2088,7 +2088,7 @@
       <offer id="1050245" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-wingtip-modern-malyi-1050245/</url>
         <price>1399</price>
-        <stock_quantity>220</stock_quantity>
+        <stock_quantity>223</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/44/nizh-skladnyi-gerber-wingtip-modern-malyi-1050245-44552224455631_+516ebf0cb8.jpg</picture>
@@ -2111,7 +2111,7 @@
       <offer id="1055366" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-sumo-folder-black-fe-gb-1055366/</url>
         <price>2499</price>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>53</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/45/nizh-skladnyi-gerber-sumo-folder-black-fe-gb-1055366-48166615204719_+24eb303fdb.jpg</picture>
@@ -2175,7 +2175,7 @@
       <offer id="1066487" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-quadrant16l-1066487/</url>
         <price>2298</price>
-        <stock_quantity>402</stock_quantity>
+        <stock_quantity>405</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/48/nizh-skladnyi-gerber-quadrant16l-1066487-88556619773303_+c76e6fde45.png</picture>
@@ -2241,7 +2241,7 @@
       <offer id="1055363" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-flatiron-d2-micarta-1055363/</url>
         <price>3849</price>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/1/nizh-skladnyi-gerber-flatiron-d2-micarta-1055363-18526840873285_+372744b11b.jpg</picture>
@@ -2265,7 +2265,7 @@
       <offer id="1055364" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladanyi-gerber-asada-1055364/</url>
         <price>2999</price>
-        <stock_quantity>332</stock_quantity>
+        <stock_quantity>356</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/2/nizh-skladanyi-gerber-asada-1055364-84082465979075_+efe81a2cc8.jpg</picture>
@@ -2352,10 +2352,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1065567" available="false">
+      <offer id="1065567" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fileinyi-fiskars-essential-18-sm-1065567/</url>
         <price>847</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/6/nizh-fileinyi-fiskars-essential-18-sm-1065567-50960032720090_+eb1df98459.jpg</picture>
@@ -2375,11 +2375,11 @@
         <param name="Код УКТ ЗЕД">8211920000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065565" available="false">
+      <offer id="1065565" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-fiskars-essential-21sm-1065565/</url>
         <price>1059</price>
         <price_old>1114</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/7/nizh-dlia-shef-kukharia-fiskars-essential-21sm-1065565-53553694462884_+1683d9f6e4.jpg</picture>
@@ -2401,7 +2401,7 @@
       <offer id="1065599" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599/</url>
         <price>568</price>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-91647425061699_+efb38d53f1.jpg</picture>
@@ -2493,7 +2493,7 @@
       <offer id="1000776" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-fiskars-lifestyle-3-shtuky-1000776/</url>
         <price>899</price>
-        <stock_quantity>46</stock_quantity>
+        <stock_quantity>51</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/20/nabir-nozhiv-fiskars-lifestyle-3-shtuky-1000776-58683508883471_+c7b9e7d877.jpg</picture>
@@ -2514,7 +2514,7 @@
       <offer id="1001319" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-fiskars-control-2-sht-1001319/</url>
         <price>699</price>
-        <stock_quantity>319</stock_quantity>
+        <stock_quantity>141</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
@@ -2536,7 +2536,7 @@
       <offer id="1000773" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773/</url>
         <price>3999</price>
-        <stock_quantity>505</stock_quantity>
+        <stock_quantity>779</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
@@ -2558,7 +2558,7 @@
       <offer id="1063144" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-gerber-ceviche-7eboxgrnblk-1063144/</url>
         <price>1769</price>
-        <stock_quantity>753</stock_quantity>
+        <stock_quantity>756</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1007</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/27/nizh-gerber-ceviche-7eboxgrnblk-1063144-39831877532524_+da92454f0c.jpg</picture>
@@ -2581,7 +2581,7 @@
       <offer id="1063145" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-gerber-ceviche-9eboxgrnblk-1063145/</url>
         <price>1999</price>
-        <stock_quantity>798</stock_quantity>
+        <stock_quantity>810</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1007</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/28/nizh-gerber-ceviche-9eboxgrnblk-1063145-79499331646641_+dd95122288.jpg</picture>
@@ -2626,7 +2626,7 @@
       <offer id="1052470" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fileinyi-gerber-controller-6-box-1052470/</url>
         <price>2549</price>
-        <stock_quantity>205</stock_quantity>
+        <stock_quantity>251</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1007</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/30/nizh-fileinyi-gerber-controller-6-box-1052470-49966343003451_+60d0e6ba17.jpg</picture>
@@ -2649,7 +2649,7 @@
       <offer id="1064424" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-turystychnyi-gerber-mansfield-1064424/</url>
         <price>2549</price>
-        <stock_quantity>285</stock_quantity>
+        <stock_quantity>288</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1014</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/31/nizh-turystychnyi-gerber-mansfield-1064424-82788301827483_+69eded9d33.jpg</picture>
@@ -2672,7 +2672,7 @@
       <offer id="1064425" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-kyshenkovyi-gerber-sharkbelly-fine-edge-1064425/</url>
         <price>2549</price>
-        <stock_quantity>78</stock_quantity>
+        <stock_quantity>81</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1014</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/32/nizh-kyshenkovyi-gerber-sharkbelly-fine-edge-1064425-67342756636598_+fee37420f8.jpg</picture>
@@ -2696,7 +2696,7 @@
       <offer id="1050247" available="true">
         <url>https://fiskars-gratis.com.ua/nszh-gerber-straightlace-modern-folding-box-1050247/</url>
         <price>1769</price>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>64</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1014</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-37897111840433_+b12075c5d6.jpg</picture>
@@ -2718,7 +2718,7 @@
       <offer id="1059841" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-gerber-downwind-caper-siryi-1059841/</url>
         <price>1999</price>
-        <stock_quantity>356</stock_quantity>
+        <stock_quantity>359</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1014</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/34/nizh-gerber-downwind-caper-siryi-1059841-50619684979548_+8787d257c1.jpg</picture>
@@ -2763,7 +2763,7 @@
       <offer id="1067368" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-spire-ao-g10-eb/</url>
         <price>3849</price>
-        <stock_quantity>147</stock_quantity>
+        <stock_quantity>150</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/nizh-spire-ao-g10-eb-33080681909341_+f684d50843.jpg</picture>
@@ -2850,7 +2850,7 @@
       <offer id="1075839" available="true">
         <url>https://fiskars-gratis.com.ua/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839/</url>
         <price>3596</price>
-        <stock_quantity>617</stock_quantity>
+        <stock_quantity>606</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839-45127284275523_+cbe8c8c20e.jpg</picture>
@@ -2897,7 +2897,7 @@
       <offer id="1027855" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladanyi-gerber-vital-pocket-folder-1027855/</url>
         <price>3100</price>
-        <stock_quantity>131</stock_quantity>
+        <stock_quantity>136</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/24/nizh-skladanyi-gerber-vital-pocket-folder-1027855-19411525475865_+36c4d11706.jpg</picture>
@@ -2991,7 +2991,7 @@
       <offer id="1075834" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-santoku-fiskars-cleaver-all-steel-16-sm/</url>
         <price>6089</price>
-        <stock_quantity>169</stock_quantity>
+        <stock_quantity>166</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-santoku-fiskars-cleaver-all-steel-16-sm-46339224894432_+6135572017.png</picture>
@@ -3014,7 +3014,7 @@
       <offer id="1015987" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-ff-dlia-miakoho-syru/</url>
         <price>630</price>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-ff-dlia-miakoho-syru-29859177223056_+70b2739ef2.png</picture>
@@ -3137,7 +3137,7 @@
       <offer id="1027873" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-herber-flatiron-folder-g10/</url>
         <price>3263</price>
-        <stock_quantity>306</stock_quantity>
+        <stock_quantity>310</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/7/nizh-skladnyi-herber-flatiron-folder-g10-69264965826188_+ac6a5dbe8c.png</picture>
@@ -3345,10 +3345,10 @@
         <param name="Код УКТ ЗЕД">8211100000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1057542" available="false">
+      <offer id="1057542" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-ff-dlia-koreneplodiv/</url>
         <price>755</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>30</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/4/nizh-ff-dlia-koreneplodiv-42899483639817_+d6e48dfb3a.png</picture>
@@ -3395,7 +3395,7 @@
       <offer id="1057534" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-ff-dlia-shef-kukharia-velykyi/</url>
         <price>1659</price>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>50</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/6/nizh-ff-dlia-shef-kukharia-velykyi-97003173618685_+961fac36b3.png</picture>
@@ -3415,10 +3415,10 @@
         <param name="Код УКТ ЗЕД">8211920000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065568" available="false">
+      <offer id="1065568" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-koreneplodiv-essential-11-sm/</url>
         <price>585</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-dlia-koreneplodiv-essential-11-sm-33052145736965_+8f9864248c.png</picture>
@@ -3442,7 +3442,7 @@
         <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-velykyi-folken-fsc-20-sm/</url>
         <price>2725</price>
         <price_old>2945</price_old>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/10/nizh-dlia-shef-kukharia-velykyi-folken-fsc-20-sm-72655615079185_+7622d4b7f4.png</picture>
@@ -3550,7 +3550,7 @@
         <url>https://fiskars-gratis.com.ua/nizh-skladanyi-gerber-asada-folder/</url>
         <price>1499</price>
         <price_old>2999</price_old>
-        <stock_quantity>389</stock_quantity>
+        <stock_quantity>392</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-95297631944767_+5cfef48f15.png</picture>
@@ -3607,10 +3607,10 @@
         <param name="Стан товару">Новий</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065569" available="false">
+      <offer id="1065569" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-tomativ-fiskars-essential-115-sm-1065569/</url>
         <price>550</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/39863751168687_+1a7a6f741e.jpg</picture>
@@ -3721,10 +3721,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1052460" available="false">
+      <offer id="1052460" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-randy-newberg-1052460/</url>
         <price>2999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/46316423894380_+212b5a6fe1.png</picture>
@@ -3745,10 +3745,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1054946" available="false">
+      <offer id="1054946" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-fileinyi-1054946/</url>
         <price>2845</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/30/nzh-fiskars-hard-edge-fleyniy-1054946-80747651241884_+7e7c89642e.jpg</picture>
@@ -3766,10 +3766,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051760" available="false">
+      <offer id="1051760" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-myasa-1051760/</url>
         <price>2845</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/31/nzh-fiskars-hard-edge-dlja-mjasa-1051760-37397324047780_+a19026fa2a.jpg</picture>
@@ -3788,10 +3788,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062889" available="false">
+      <offer id="1062889" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-ovochiv-fiskars-all-steel-1062889/</url>
         <price>3795</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/32/nzh-dlja-ovochv-fiskars-all-steel-1062889-32340293601254_+bf52abfae9.jpg</picture>
@@ -3808,10 +3808,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062888" available="false">
+      <offer id="1062888" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-tomativ-fiskars-all-steel-1062888/</url>
         <price>3795</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/nzh-dlja-tomatv-fiskars-all-steel-1062888-28051535074478_+88803d4d3d.jpg</picture>
@@ -3828,10 +3828,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062887" available="false">
+      <offer id="1062887" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-koreneplodiv-fiskars-all-steel-1062887/</url>
         <price>3795</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/34/nzh-dlja-koreneplodv-fiskars-all-steel-1062887-75273369926288_+c6c67ce094.jpg</picture>
@@ -3849,10 +3849,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051761" available="false">
+      <offer id="1051761" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-santoku-1051761/</url>
         <price>2845</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/35/nzh-fiskars-hard-edge-santoku-1051761-83314471186670_+a7400d387c.jpg</picture>
@@ -3869,10 +3869,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051747" available="false">
+      <offer id="1051747" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-shef-kukharia-velykyi-1051747/</url>
         <price>2845</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/nzh-fiskars-hard-edge-dlja-shef-kuxarja-velikiy-1051747-74518291530183_+c16dd9eb12.jpg</picture>
@@ -3889,10 +3889,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1054945" available="false">
+      <offer id="1054945" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-khliba-1054945/</url>
         <price>2845</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/nzh-fiskars-hard-edge-dlja-xlba-1054945-23905149199884_+6477851859.jpg</picture>
@@ -3911,10 +3911,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066833" available="false">
+      <offer id="1066833" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-ovochiv-fiskars-taiten-10-sm-1066833/</url>
         <price>5499</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/38/nzh-dlja-ovochv-fiskars-taiten-10-sm-1066833-67464928039872_+efc43085f4.jpg</picture>
@@ -3934,10 +3934,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026420" available="false">
+      <offer id="1026420" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-dlia-shef-kukharia-malyi-1026420/</url>
         <price>5750</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/39/nzh-fiskars-norden-dlja-shef-kuxarja-maliy-1026420-27722001498290_+b3f4418fae.jpg</picture>
@@ -3954,10 +3954,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062884" available="false">
+      <offer id="1062884" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-santoku-all-steel-1062884/</url>
         <price>4999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/40/nzh-fiskars-santoku-all-steel-1062884-15385399204247_+81225c532f.jpg</picture>
@@ -3974,10 +3974,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062882" available="false">
+      <offer id="1062882" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-shef-kukharia-velykyi-fiskars-all-steel-1062882/</url>
         <price>4999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/41/nzh-shef-kuxarja-velikiy-fiskars-all-steel-1062882-15273016471630_+4fe1aeae00.jpg</picture>
@@ -3995,10 +3995,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026424" available="false">
+      <offer id="1026424" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-dlia-koreneplodiv-1026424/</url>
         <price>4800</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/nzh-fiskars-norden-dlja-koreneplodv-1026424-15737035993799_+1f963db17e.jpg</picture>
@@ -4016,10 +4016,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062886" available="false">
+      <offer id="1062886" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-shef-kukharia-malyi-fiskars-all-steel-1062886/</url>
         <price>4375</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/43/nzh-shef-kuxarja-maliy-fiskars-all-steel-1062886-24338574566317_+1aa4fbfcfe.jpg</picture>
@@ -4036,10 +4036,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1075694" available="false">
+      <offer id="1075694" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-santoku-fsc-folken-16-sm-1075694/</url>
         <price>2725</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/44/nzh-fiskars-santoku-fsc-folken-16-sm-1075694-16480637400597_+94ae62e351.jpg</picture>
@@ -4056,10 +4056,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003092" available="false">
+      <offer id="1003092" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-dlia-tomativ-1003092/</url>
         <price>1320</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/45/nzh-fiskars-edge-dlja-tomatv-1003092-90474459053354_+800ac97fcb.jpg</picture>
@@ -4077,10 +4077,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003091" available="false">
+      <offer id="1003091" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-dlia-ovochiv-1003091/</url>
         <price>1320</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/46/nzh-fiskars-edge-dlja-ovochv-1003091-75648594207587_+ec6b22594c.jpg</picture>
@@ -4097,10 +4097,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065566" available="false">
+      <offer id="1065566" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-kukhonnyi-fiskars-essential-21-sm-1065566/</url>
         <price>1059</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/47/nzh-kuxonniy-fiskars-essential-21-sm-1065566-76295456282344_+59767e76dc.jpg</picture>
@@ -4118,10 +4118,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065564" available="false">
+      <offer id="1065564" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-khliba-fiskars-essential-23-sm-1065564/</url>
         <price>1059</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/48/nzh-dlja-xlba-fiskars-essential-23-sm-1065564-95402042072183_+58f2b2fc67.jpg</picture>
@@ -4138,10 +4138,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065580" available="false">
+      <offer id="1065580" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-ovochiv-fiskars-essential-7-sm-1065580/</url>
         <price>550</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/49/nzh-dlja-ovochv-fiskars-essential-7-sm-1065580-22437653742895_+ac7e5f107e.jpg</picture>
@@ -4158,10 +4158,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1075695" available="false">
+      <offer id="1075695" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-khliba-fiskars-fsc-21-sm-1075695/</url>
         <price>2725</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/50/nzh-dlja-xlba-fiskars-fsc-21-sm-1075695-77359989239933_+08282d3008.jpg</picture>
@@ -4178,10 +4178,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051748" available="false">
+      <offer id="1051748" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-shef-kukharia-serednii-1051748/</url>
         <price>2515</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/1/nzh-fiskars-hard-edge-dlja-shef-kuxarja-seredny-1051748-30693839392385_+3af6f83123.jpg</picture>
@@ -4198,10 +4198,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051749" available="false">
+      <offer id="1051749" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-shef-kukharia-malyi-1051749/</url>
         <price>2189</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/2/nzh-fiskars-hard-edge-dlja-shef-kuxarja-maliy-1051749-35628564015296_+ff4bcd334e.jpg</picture>
@@ -4219,10 +4219,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003093" available="false">
+      <offer id="1003093" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-dlia-khliba-1003093/</url>
         <price>2599</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/3/nzh-fiskars-edge-dlja-xlba-1003093-67624650022361_+5de1be6133.jpg</picture>
@@ -4239,10 +4239,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003097" available="false">
+      <offer id="1003097" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-santoku-1003097/</url>
         <price>2599</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/4/nzh-fiskars-edge-santoku-1003097-20041685379470_+80fc05ec6b.jpg</picture>
@@ -4260,10 +4260,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003094" available="false">
+      <offer id="1003094" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-dlia-shef-kukharia-19-sm-1003094/</url>
         <price>2599</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/5/nzh-fiskars-edge-dlja-shef-kuxarja-19-sm-1003094-92948407638312_+b70c4436e9.jpg</picture>
@@ -4306,10 +4306,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003095" available="false">
+      <offer id="1003095" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-dlia-shef-kukharia-15-sm-1003095/</url>
         <price>2599</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/6/nzh-fiskars-edge-dlja-shef-kuxarja-15-sm-1003095-32940988439122_+1873a26614.jpg</picture>
@@ -4326,10 +4326,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1075691" available="false">
+      <offer id="1075691" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-ovochiv-fiskars-fsc-7-sm-1075691/</url>
         <price>2079</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/7/nzh-dlja-ovochv-fiskars-fsc-7-sm-1075691-95571345656119_+7508532c59.jpg</picture>
@@ -4346,10 +4346,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1075692" available="false">
+      <offer id="1075692" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-tomativ-fiskars-fsc-12-sm-1075692/</url>
         <price>2079</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/nzh-dlja-tomatv-fiskars-fsc-12-sm-1075692-34315763982151_+1fc0ed176f.jpg</picture>
@@ -4366,10 +4366,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1075693" available="false">
+      <offer id="1075693" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-kukharskyi-malyi-fiskars-fsc-12-sm-1075693/</url>
         <price>2079</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/nzh-kuxarskiy-maliy-fiskars-fsc-12-sm-1075693-24263998026406_+a6cc0af531.jpg</picture>
@@ -4386,10 +4386,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003096" available="false">
+      <offer id="1003096" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-edge-deba-1003096/</url>
         <price>1700</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/10/nzh-fiskars-edge-deba-1003096-48846981307512_+cd0083a64c.jpg</picture>
@@ -4407,10 +4407,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051777" available="false">
+      <offer id="1051777" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-ovochiv-1051777/</url>
         <price>1450</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/11/nzh-fiskars-hard-edge-dlja-ovochv-1051777-95587974171313_+664e0d42c4.jpg</picture>
@@ -4427,10 +4427,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1051762" available="false">
+      <offer id="1051762" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-koreneplodiv-1051762/</url>
         <price>1450</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/nzh-fiskars-hard-edge-dlja-koreneplodv-1051762-69366191262486_+218bf4b49f.jpg</picture>
@@ -4449,10 +4449,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1054947" available="false">
+      <offer id="1054947" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-hard-edge-dlia-tomativ-1054947/</url>
         <price>1450</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/13/nzh-fiskars-hard-edge-dlja-tomatv-1054947-71949410329983_+8ea63c865e.jpg</picture>
@@ -4469,10 +4469,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066836" available="false">
+      <offer id="1066836" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fileinyi-fiskars-taiten-21-sm-1066836/</url>
         <price>8099</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/14/nzh-fleyniy-fiskars-taiten-21-sm-1066836-77659595099517_+a688fca489.jpg</picture>
@@ -4490,10 +4490,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066831" available="false">
+      <offer id="1066831" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-santoku-taiten-16-sm-1066831/</url>
         <price>8099</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/nzh-fiskars-santoku-taiten-16-sm-1066831-61873796416416_+adc7494ded.jpg</picture>
@@ -4513,10 +4513,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066830" available="false">
+      <offer id="1066830" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-velykyi-fiskars-taiten-20-sm-1066830/</url>
         <price>8099</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/16/nzh-dlja-shef-kuxarja-velikiy-fiskars-taiten-20-sm-1066830-38114110771665_+bdbd566de6.jpg</picture>
@@ -4536,10 +4536,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026422" available="false">
+      <offer id="1026422" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-dlia-myasa-1026422/</url>
         <price>8430</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/nzh-fiskars-norden-dlja-mjasa-1026422-98881430341649_+4558345020.jpg</picture>
@@ -4557,10 +4557,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026421" available="false">
+      <offer id="1026421" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-dlia-khliba-1026421/</url>
         <price>8430</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/18/nzh-fiskars-norden-dlja-xlba-1026421-11867473033147_+126625be36.jpg</picture>
@@ -4578,10 +4578,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026419" available="false">
+      <offer id="1026419" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-dlia-shef-kukharia-velykyi-1026419/</url>
         <price>8430</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/19/nzh-fiskars-norden-dlja-shef-kuxarja-velikiy-1026419-35981099087212_+7deb3641e7.jpg</picture>
@@ -4599,10 +4599,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066832" available="false">
+      <offer id="1066832" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-serednii-fiskars-taiten-16-sm-1066832/</url>
         <price>7439</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/20/nzh-dlja-shef-kuxarja-seredny-fiskars-taiten-16-sm-1066832-35004324654372_+34f1352243.jpg</picture>
@@ -4622,10 +4622,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1026423" available="false">
+      <offer id="1026423" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-fiskars-norden-fileinyi-1026423/</url>
         <price>7290</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/21/nzh-fiskars-norden-fleyniy-1026423-38319566154478_+7166e5696f.jpg</picture>
@@ -4645,10 +4645,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1066837" available="false">
+      <offer id="1066837" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-shef-kukharia-malyi-fiskars-taiten-13-sm-1066837/</url>
         <price>6129</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/nzh-dlja-shef-kuxarja-maliy-fiskars-taiten-13-sm-1066837-76635152904936_+25b95bc2b4.jpg</picture>
@@ -4668,10 +4668,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1003099" available="false">
+      <offer id="1003099" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-fiskars-edge-z-derevyanoiu-pidstavkoiu-5-sht-1003099/</url>
         <price>9999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/23/nabr-nozhv-fiskars-edge-z-derevjanou-pdstavkou-5-sht-1003099-52579429095201_+0bb6f0f433.jpg</picture>
@@ -4691,10 +4691,10 @@
         <param name="Код УКТ ЗЕД">8211 92 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065247" available="false">
+      <offer id="1065247" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-chyshchennia-z-fiksovanym-lezom-fiskars-norden-1065247/</url>
         <price>2199</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/19/nzh-dlja-chishennja-z-fksovanim-lezom-fiskars-norden-1065247-86548722302215_+f1f82fb2d9.jpg</picture>
@@ -4714,10 +4714,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1027506" available="false">
+      <offer id="1027506" available="true">
         <url>https://fiskars-gratis.com.ua/pidstavka-dlia-nozhiv-fiskars-norden-1027506/</url>
         <price>6189</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/24/pdstavka-dlja-nozhv-fiskars-norden-1027506-36423603271217_+29cbb820a5.jpg</picture>
@@ -4737,10 +4737,10 @@
         <param name="Код УКТ ЗЕД">4419 90 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1023782" available="false">
+      <offer id="1023782" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevyanomu-blotsi-fiskars-essential-1023782/</url>
         <price>5180</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/25/nabr-nozhv-v-derevjanomu-bloc-fiskars-essential-1023782-79483709691692_+9f7c0901de.jpg</picture>
@@ -4758,10 +4758,10 @@
         <param name="Код УКТ ЗЕД">8211 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065248" available="false">
+      <offer id="1065248" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-tverdoho-syru-fiskars-norden-1065248/</url>
         <price>2199</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/nzh-dlja-tverdogo-siru-fiskars-norden-1065248-15155059364059_+f4eb03f07c.jpg</picture>
@@ -4830,7 +4830,7 @@
       <offer id="1075524" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-hard-face-2-l/</url>
         <price>4050</price>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/39/kivsh-hard-face-2-l-26076589516353_+231d0837f4.png</picture>
@@ -4875,10 +4875,10 @@
         <param name="Код УКТ ЗЕД">7615108000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1067637" available="false">
+      <offer id="1067637" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-norden-18-l-bez-pokryttia/</url>
         <price>8375</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/40/kivsh-norden-18-l-bez-pokryttia-37085250707449_+29e8534ae3.png</picture>
@@ -4926,7 +4926,7 @@
         <url>https://fiskars-gratis.com.ua/soteinyk-z-kryshkoiu-ff-26-sm-nerzhaviiucha-stal/</url>
         <price>3795</price>
         <price_old>4119</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/11/soteinyk-z-kryshkoiu-ff-26-sm-nerzhaviiucha-stal-35631102702982_+8cdb5d6377.png</picture>
@@ -4993,10 +4993,10 @@
         <param name="Код УКТ ЗЕД">7615108000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1072315" available="false">
+      <offer id="1072315" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-z-kryshkoiu-fiskars-form-15-l-1072315/</url>
         <price>2990</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/38/kvsh-z-krishkou-fiskars-form-15-l-1072315-68061080678592_+e36499a3ae.jpg</picture>
@@ -5016,10 +5016,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1064750" available="false">
+      <offer id="1064750" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-fiskars-all-steel-15-l-matovyi-1064750/</url>
         <price>4379</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/43/kvsh-fiskars-all-steel-15-l-matoviy-1064750-31111171514612_+1887a7b1e3.jpg</picture>
@@ -5036,10 +5036,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1064748" available="false">
+      <offer id="1064748" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-all-steel-matovyi-20-sm-2-l-1064748/</url>
         <price>4379</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/44/soteynik-fiskars-all-steel-matoviy-20-sm-2-l-1064748-96730853748400_+a392f5da5a.jpg</picture>
@@ -5056,10 +5056,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1064749" available="false">
+      <offer id="1064749" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-hlybokyi-fiskars-all-steel-28-sm-matovyi-1064749/</url>
         <price>6900</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/47/soteynik-glibokiy-fiskars-all-steel-28-sm-matoviy-1064749-61370342268819_+de24609adc.jpg</picture>
@@ -5076,10 +5076,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1064746" available="false">
+      <offer id="1064746" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-all-steel-26-sm-matovyi-1064746/</url>
         <price>6240</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/49/soteynik-fiskars-all-steel-26-sm-matoviy-1064746-54845074857098_+43b84e0f26.jpg</picture>
@@ -5098,10 +5098,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1067635" available="false">
+      <offer id="1067635" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-hlybokyi-fiskars-norden-28-sm-z-kryshkoiu-1067635/</url>
         <price>10610</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/50/soteynik-glibokiy-fiskars-norden-28-sm-z-krishkou-1067635-15102962106710_+b478365b20.jpg</picture>
@@ -5120,10 +5120,10 @@
         <param name="Код УКТ ЗЕД">7323 93 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1075529" available="false">
+      <offer id="1075529" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-hard-face-26-sm-1075529/</url>
         <price>5999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/7/soteynik-fiskars-hard-face-26-sm-1075529-67776926242463_+2057d3c2b4.jpg</picture>
@@ -5143,10 +5143,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1075528" available="false">
+      <offer id="1075528" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-hard-face-24-sm-1075528/</url>
         <price>5465</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/soteynik-fiskars-hard-face-24-sm-1075528-84101087681909_+26a32d4785.jpg</picture>
@@ -5166,10 +5166,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1075525" available="false">
+      <offer id="1075525" available="true">
         <url>https://fiskars-gratis.com.ua/kivsh-fiskars-hard-face-25-l-1075525/</url>
         <price>4699</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/10/kvsh-fiskars-hard-face-25-l-1075525-63964170007660_+229e41e72b.jpg</picture>
@@ -5189,10 +5189,10 @@
         <param name="Код УКТ ЗЕД">7615 10 80 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сотейники</param>
       </offer>
-      <offer id="1075530" available="false">
+      <offer id="1075530" available="true">
         <url>https://fiskars-gratis.com.ua/soteinyk-fiskars-hard-face-28-sm-1075530/</url>
         <price>6569</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1012</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/14/soteynik-fiskars-hard-face-28-sm-1075530-69408312144881_+e74291ac59.jpg</picture>
@@ -5215,7 +5215,7 @@
       <offer id="1052457" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-drive-1052457/</url>
         <price>2389</price>
-        <stock_quantity>982</stock_quantity>
+        <stock_quantity>985</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/32/multytul-gerber-lockdown-drive-1052457-41413849895154_+b3ee293453.jpg</picture>
@@ -5238,7 +5238,7 @@
       <offer id="1064441" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441/</url>
         <price>1239</price>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441-74352534279192_+fa1939e922.jpg</picture>
@@ -5278,10 +5278,10 @@
         <param name="Код УКТ ЗЕД">8205510000</param>
         <param name="Категорія Хорошоп">GERBER / Мультитули Gerber</param>
       </offer>
-      <offer id="1059837" available="false">
+      <offer id="1059837" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-stakeout16lboxslvr-1059837/</url>
         <price>2999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>147</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/35/multytul-gerber-stakeout16lboxslvr-1059837-62733526721125_+d98612cec8.jpg</picture>
@@ -5326,7 +5326,7 @@
       <offer id="1059852" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-pry-onyx-1059852/</url>
         <price>2389</price>
-        <stock_quantity>1320</stock_quantity>
+        <stock_quantity>1334</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/90122392842790_+e10528a910.png</picture>
@@ -5372,7 +5372,7 @@
       <offer id="1059830" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-armbar-slim-cut-1059830/</url>
         <price>1669</price>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>245</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/38/multytul-gerber-armbar-slim-cut-1059830-68716007779025_+7f63368520.jpg</picture>
@@ -5420,7 +5420,7 @@
       <offer id="1052456" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-armbar-cork-shimmer-gold-1052456/</url>
         <price>1899</price>
-        <stock_quantity>208</stock_quantity>
+        <stock_quantity>211</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/40/multytul-gerber-armbar-cork-shimmer-gold-1052456-40506406008064_+3402bd7e26.jpg</picture>
@@ -5463,7 +5463,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>45</stock_quantity>
+        <stock_quantity>42</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
@@ -5511,7 +5511,7 @@
       <offer id="1064416" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-herber-armbar-trade16lboxslvr/</url>
         <price>3986</price>
-        <stock_quantity>113</stock_quantity>
+        <stock_quantity>116</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/5/multytul-herber-armbar-trade16lboxslvr-89237275109905_+9d9888bbc7.png</picture>
@@ -5592,7 +5592,7 @@
       <offer id="1024856" available="true">
         <url>https://fiskars-gratis.com.ua/machete-gerber-compact-clearpath-1024856/</url>
         <price>2249</price>
-        <stock_quantity>596</stock_quantity>
+        <stock_quantity>29</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1008</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/24/machete-gerber-compact-clearpath-1024856-46076303649247_+2be344ae48.jpg</picture>
@@ -5638,11 +5638,11 @@
         <param name="Код УКТ ЗЕД">8202 10 00 00</param>
         <param name="Категорія Хорошоп">GERBER / Пили Gerber</param>
       </offer>
-      <offer id="1052025" available="false">
+      <offer id="1052025" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-machete-versafix-pro-chervonyi/</url>
         <price>1999</price>
         <price_old>2499</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1008</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-machete-versafix-pro-chervonyi-67277923268865_+725595a8a7.png</picture>
@@ -5708,10 +5708,10 @@
         <param name="Код УКТ ЗЕД">7013379100</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кришталь</param>
       </offer>
-      <offer id="1000788" available="false">
+      <offer id="1000788" available="true">
         <url>https://fiskars-gratis.com.ua/vydelka-fiskars-control-dlia-narizannia-1000788/</url>
         <price>499</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>79</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/vydelka-fiskars-control-dlia-narizannia-1000788-56729349674686_+370c8c9851.jpg</picture>
@@ -5757,7 +5757,7 @@
       <offer id="1028476" available="true">
         <url>https://fiskars-gratis.com.ua/nozhytsi-gerber-dlia-pletenoi-lisky-1028476/</url>
         <price>1289</price>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>73</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1013</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/26/nozhytsi-gerber-dlia-pletenoi-lisky-1028476-86746079202169_+32c976db64.jpg</picture>
@@ -5827,7 +5827,7 @@
       <offer id="1066431" available="true">
         <url>https://fiskars-gratis.com.ua/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30sm-1066431/</url>
         <price>5750</price>
-        <stock_quantity>326</stock_quantity>
+        <stock_quantity>254</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/13/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30sm-1066431-11480062848910_+77d5d7c5c4.jpg</picture>
@@ -6033,7 +6033,7 @@
       <offer id="1066426" available="true">
         <url>https://fiskars-gratis.com.ua/shchyptsi-dlia-hrylia-norden-grill/</url>
         <price>3865</price>
-        <stock_quantity>442</stock_quantity>
+        <stock_quantity>415</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-33434838095190_+9f34370262.png</picture>
@@ -6102,7 +6102,7 @@
       <offer id="1066427" available="true">
         <url>https://fiskars-gratis.com.ua/vydelka-dlia-hrylia-norden-grill/</url>
         <price>3865</price>
-        <stock_quantity>416</stock_quantity>
+        <stock_quantity>413</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/27/vydelka-dlia-hrylia-norden-grill-56405175162690_+ac66798614.png</picture>
@@ -6647,7 +6647,7 @@
         <url>https://fiskars-gratis.com.ua/pintset-dlia-ryby/</url>
         <price>849</price>
         <price_old>950</price_old>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/46/pintset-dlia-ryby-94418296252353_+54442c3b5b.png</picture>
@@ -7055,10 +7055,10 @@
         <param name="Код УКТ ЗЕД">8215 20 10 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1016128" available="false">
+      <offer id="1016128" available="true">
         <url>https://fiskars-gratis.com.ua/slaiser-fiskars-ff-dlia-myakoho-syru-1016128/</url>
         <price>750</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/7/slayser-fiskars-ff-dlja-mjakogo-siru-1016128-67199868113039_+846b93bba6.jpg</picture>
@@ -7078,10 +7078,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1016129" available="false">
+      <offer id="1016129" available="true">
         <url>https://fiskars-gratis.com.ua/slaiser-fiskars-ff-dlia-tverdoho-syru-1016129/</url>
         <price>750</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/slayser-fiskars-ff-dlja-tverdogo-siru-1016129-82413255992837_+43f5b6ae13.jpg</picture>
@@ -7100,10 +7100,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065245" available="false">
+      <offer id="1065245" available="true">
         <url>https://fiskars-gratis.com.ua/terka-fiskars-norden-dribna-1065245/</url>
         <price>2899</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/terka-fiskars-norden-drbna-1065245-34336291777875_+2f6d0d9966.jpg</picture>
@@ -7123,10 +7123,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065710" available="false">
+      <offer id="1065710" available="true">
         <url>https://fiskars-gratis.com.ua/tochylo-derevyane-fiskars-norden-1065710/</url>
         <price>2595</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/16/tochilo-derevjane-fiskars-norden-1065710-69809252011255_+0e9024833a.jpg</picture>
@@ -7143,10 +7143,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065581" available="false">
+      <offer id="1065581" available="true">
         <url>https://fiskars-gratis.com.ua/musat-fiskars-essential-20-sm-1065581/</url>
         <price>1035</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/musat-fiskars-essential-20-sm-1065581-37863492340941_+54e34e0812.jpg</picture>
@@ -7163,10 +7163,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1016126" available="false">
+      <offer id="1016126" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-yaiets-fiskars-form-1016126/</url>
         <price>875</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/18/nzh-dlja-jaec-fiskars-form-1016126-70684464834507_+41afc76ea3.jpg</picture>
@@ -7185,10 +7185,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1019530" available="false">
+      <offer id="1019530" available="true">
         <url>https://fiskars-gratis.com.ua/terka-fiskars-ff-z-konteinerom-bila-1019530/</url>
         <price>1315</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>48</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-78857202946470_+26a3b11446.jpg</picture>
@@ -7207,10 +7207,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065244" available="false">
+      <offer id="1065244" available="true">
         <url>https://fiskars-gratis.com.ua/terka-fiskars-norden-1065244/</url>
         <price>2899</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/21/terka-fiskars-norden-1065244-18357593292868_+c8b47cd8e3.jpg</picture>
@@ -7229,10 +7229,10 @@
         <param name="Код УКТ ЗЕД">8205 51 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065711" available="false">
+      <offer id="1065711" available="true">
         <url>https://fiskars-gratis.com.ua/doshka-obrobna-fiskars-norden-small-1065711/</url>
         <price>4399</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/doshka-obrobna-fiskars-norden-small-1065711-62711492138512_+5c949fc005.jpg</picture>
@@ -7249,10 +7249,10 @@
         <param name="Код УКТ ЗЕД">4419 90 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065712" available="false">
+      <offer id="1065712" available="true">
         <url>https://fiskars-gratis.com.ua/doshka-obrobna-fiskars-norden-large-1065712/</url>
         <price>6565</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/23/doshka-obrobna-fiskars-norden-large-1065712-91215630288702_+a07af21eb6.jpg</picture>
@@ -7269,10 +7269,10 @@
         <param name="Код УКТ ЗЕД">4419 90 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1028361" available="false">
+      <offer id="1028361" available="true">
         <url>https://fiskars-gratis.com.ua/pres-dlia-chasnyka-fiskars-form-1028361/</url>
         <price>1310</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/26/pres-dlja-chasnika-fiskars-form-1028361-96590961058075_+13021f0b98.jpg</picture>
@@ -7289,10 +7289,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027303" available="false">
+      <offer id="1027303" available="true">
         <url>https://fiskars-gratis.com.ua/shchyptsi-fiskars-form-z-sylikonom-1027303/</url>
         <price>1109</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/27/shipc-fiskars-form-z-silkonom-1027303-25146999233281_+25c7893710.jpg</picture>
@@ -7309,10 +7309,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027302" available="false">
+      <offer id="1027302" available="true">
         <url>https://fiskars-gratis.com.ua/lozhka-z-otvoramy-fiskars-form-z-sylikonom-1027302/</url>
         <price>1109</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/28/lozhka-z-otvorami-fiskars-form-z-silkonom-1027302-27467989417408_+9a64ab5b55.jpg</picture>
@@ -7330,10 +7330,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1016125" available="false">
+      <offer id="1016125" available="true">
         <url>https://fiskars-gratis.com.ua/pres-fiskars-form-dlia-tsytrusovykh-1016125/</url>
         <price>875</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/29/pres-fiskars-form-dlja-citrusovix-1016125-71005997654932_+dbd1735f27.jpg</picture>
@@ -7353,10 +7353,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027301" available="false">
+      <offer id="1027301" available="true">
         <url>https://fiskars-gratis.com.ua/lozhka-dlia-spaheti-fiskars-form-z-sylikonom-1027301/</url>
         <price>905</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/30/lozhka-dlja-spaget-fiskars-form-z-silkonom-1027301-43989236405577_+c8c7e0a1ce.jpg</picture>
@@ -7373,10 +7373,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027300" available="false">
+      <offer id="1027300" available="true">
         <url>https://fiskars-gratis.com.ua/lopatka-fiskars-form-z-sylikonom-1027300/</url>
         <price>905</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/31/lopatka-fiskars-form-z-silkonom-1027300-61242254561329_+b161be8860.jpg</picture>
@@ -7394,10 +7394,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027299" available="false">
+      <offer id="1027299" available="true">
         <url>https://fiskars-gratis.com.ua/lozhka-fiskars-form-z-sylikonom-1027299/</url>
         <price>905</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/32/lozhka-fiskars-form-z-silkonom-1027299-85035613058175_+719c9fe099.jpg</picture>
@@ -7414,10 +7414,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027304" available="false">
+      <offer id="1027304" available="true">
         <url>https://fiskars-gratis.com.ua/drushliak-fiskars-form-z-sylikonom-1027304/</url>
         <price>2399</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/drushljak-fiskars-form-z-silkonom-1027304-70489154333427_+8fdb961b07.jpg</picture>
@@ -7436,10 +7436,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1027305" available="false">
+      <offer id="1027305" available="true">
         <url>https://fiskars-gratis.com.ua/kryshka-fiskars-form-z-sylikonom-1027305/</url>
         <price>1970</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/34/krishka-fiskars-form-z-silkonom-1027305-94931572088049_+f4a1cf27c1.jpg</picture>
@@ -7456,10 +7456,10 @@
         <param name="Код УКТ ЗЕД">3924 10 00 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1065598" available="false">
+      <offer id="1065598" available="true">
         <url>https://fiskars-gratis.com.ua/tochylo-dlia-nozhiv-fiskars-essential-1065598/</url>
         <price>1090</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/35/tochilo-dlja-nozhv-fiskars-essential-1065598-82677918056069_+282b8c523a.jpg</picture>
@@ -7478,10 +7478,10 @@
         <param name="Код УКТ ЗЕД">6804 22 90 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1003098" available="false">
+      <offer id="1003098" available="true">
         <url>https://fiskars-gratis.com.ua/tochylo-fiskars-edge-dlia-nozhiv-1003098/</url>
         <price>1555</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/tochilo-fiskars-edge-dlja-nozhv-1003098-12179132837586_+0303906a0e.jpg</picture>
@@ -7498,10 +7498,10 @@
         <param name="Код УКТ ЗЕД">6804 22 90 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1002948" available="false">
+      <offer id="1002948" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-lozhok-dlia-salatu-fiskars-functional-form-2-sht.-1002948/</url>
         <price>899</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/1/nabr-lozhok-dlja-salatu-fiskars-functional-form-2-sht.-1002948-76656442683969_+b29f9f4775.jpg</picture>
@@ -7518,10 +7518,10 @@
         <param name="Код УКТ ЗЕД">8215 20 10 00</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонне приладдя</param>
       </offer>
-      <offer id="1057549" available="false">
+      <offer id="1057549" available="true">
         <url>https://fiskars-gratis.com.ua/musat-fiskars-ff-1057549/</url>
         <price>1659</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>288</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/musat-fiskars-ff-1057549-18116709119130_+db16db20ca.jpg</picture>
