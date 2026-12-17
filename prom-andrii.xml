@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-17 00:46">
+<yml_catalog date="2026-12-17 06:56">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -704,7 +704,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>267</quantity_in_stock>
+    <quantity_in_stock>256</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/47/sokyra-tesliarskafiskars-solid-a10-1051085-32349492837763_+2f75112269.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/sokyra-tesliarskafiskars-solid-a10-1051085-19406112949108_+2d6c5d965d.jpg</picture>
     <dimensions>
@@ -795,7 +795,7 @@
     <price>1777</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>205</quantity_in_stock>
+    <quantity_in_stock>204</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-69400811095303_+90e650892c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-48928306012836_+14ad4c1792.jpg</picture>
     <dimensions>
@@ -1006,28 +1006,6 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Ніж з висувним лезом Fiskars CarbonMax</span></strong></p> <p>Практичний ріжучий інструмент, призначений для виконання широкого спектра побутових, господарських і професійних робіт. Завдяки висувному лезу та ергономічній конструкції забезпечує точне різання й високий рівень контролю під час використання.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, паперу, пакувальної плівки, мотузок, текстилю, пластику, тонких кабелів та інших матеріалів. Використовується вдома, у гаражі, майстерні, на будівельному майданчику або під час виконання ремонтних і монтажних робіт.</p> <p><strong>Конструкція:</strong>&nbsp;оснащений висувним лезом із механізмом надійної фіксації, який дозволяє регулювати довжину ріжучої кромки відповідно до типу матеріалу та забезпечує безпечну експлуатацію. Ергономічне руків&#39;я сприяє надійному хвату та точному контролю інструмента під час роботи.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної вуглецевої сталі, що відзначається тривалим збереженням гостроти та можливістю повторного заточування. Корпус і руків&#39;я виконані з міцних зносостійких матеріалів, розрахованих на інтенсивне використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії&nbsp;<strong>Fiskars CarbonMax</strong>. Поєднує надійну конструкцію, зручний механізм регулювання леза та високу точність різання, що робить інструмент універсальним рішенням для щоденного використання в побуті та професійній діяльності.</p>]]></description>
     <name_ua><![CDATA[Ніж з висувним лезом Fiskars CarbonMax (1061192)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Ніж з висувним лезом Fiskars CarbonMax</span></strong></p> <p>Практичний ріжучий інструмент, призначений для виконання широкого спектра побутових, господарських і професійних робіт. Завдяки висувному лезу та ергономічній конструкції забезпечує точне різання й високий рівень контролю під час використання.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, паперу, пакувальної плівки, мотузок, текстилю, пластику, тонких кабелів та інших матеріалів. Використовується вдома, у гаражі, майстерні, на будівельному майданчику або під час виконання ремонтних і монтажних робіт.</p> <p><strong>Конструкція:</strong>&nbsp;оснащений висувним лезом із механізмом надійної фіксації, який дозволяє регулювати довжину ріжучої кромки відповідно до типу матеріалу та забезпечує безпечну експлуатацію. Ергономічне руків&#39;я сприяє надійному хвату та точному контролю інструмента під час роботи.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної вуглецевої сталі, що відзначається тривалим збереженням гостроти та можливістю повторного заточування. Корпус і руків&#39;я виконані з міцних зносостійких матеріалів, розрахованих на інтенсивне використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії&nbsp;<strong>Fiskars CarbonMax</strong>. Поєднує надійну конструкцію, зручний механізм регулювання леза та високу точність різання, що робить інструмент універсальним рішенням для щоденного використання в побуті та професійній діяльності.</p>]]></description_ua>
-    <param name="Гарантия">24 мес.</param>
-   </offer>
-<offer id="1025564" group_id="2467" available="true">
-    <url>https://fiskars-gratis.com.ua/lopatka-dlia-peresadky-fiskars-solid-1025564/</url>
-    <oldprice>319</oldprice>
-    <price>277</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>49</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/19/lopatka-dlia-peresadky-fiskars-solid-1025564-47156608600942_+ea51128c87.jpg</picture>
-    <dimensions>
-     <weight unit="kg">0.5</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">5</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1025564</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name>
-    <description><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description>
-    <name_ua><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
 <offer id="1027034" group_id="5467" available="true">
@@ -1738,7 +1716,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>30</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-32125989159834_+30647d96da.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-67637309688726_+5f686b7f1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-37978057592319_+5ced897da8.jpeg</picture>
@@ -1835,7 +1813,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -1891,7 +1869,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-44325887308020_+d71bbb92bb.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-88421065593005_+58bcdf33ca.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-58814037023767_+fb062cce33.jpeg</picture>
@@ -1948,7 +1926,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -2148,7 +2126,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>157</quantity_in_stock>
+    <quantity_in_stock>156</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -3031,7 +3009,7 @@
     <price>18700</price>
     <currencyId>UAH</currencyId>
     <categoryId>1120</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-43808043525920_+a58444696a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-51337791712519_+130a721fd2.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-25956959800794_+b697e02de1.png</picture>
@@ -3074,7 +3052,7 @@
     <price>5475</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/14/kastrulia-all-steel-3-l-matova-28202264138266_+741ddb949a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/14/kastrulia-all-steel-3-l-matova-14456223654336_+94d9bee4da.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/14/kastrulia-all-steel-3-l-matova-34652806603804_+c19a68e5a0.png</picture>
@@ -3128,7 +3106,7 @@
     <price>5255</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-91385514098853_+2331d84044.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-61309166609487_+5aa26d313f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-69813142080892_+89651e1712.png</picture>
@@ -3154,7 +3132,7 @@
     <price>6565</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/skovoroda-wok-all-steel-pure-28-matova-76744785227556_+f6322a2a20.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/62524920873293_+eded3de4f9.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/skovoroda-wok-all-steel-pure-28-matova-67788423706021_+3f47c98762.png</picture>
@@ -3257,7 +3235,7 @@
     <price>5030</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-13664419520656_+3205aa32ac.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-92635799794901_+a559ce89dd.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-59600106578551_+606f5d32ab.png</picture>
@@ -3608,7 +3586,7 @@
     <price>9289</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/skovoroda-chavunna-norden-24-sm-33682383026145_+a260827428.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/skovoroda-chavunna-norden-24-sm-86674564800110_+ce4b13ef9e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/skovoroda-chavunna-norden-24-sm-78450087138833_+4aea9737cd.png</picture>
@@ -3791,7 +3769,7 @@
     <price>3199</price>
     <currencyId>UAH</currencyId>
     <categoryId>1129</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/nozhytsi-dlia-kushchiv-fiskars-powergear-z-sylovym-pryvodom-hs72-16632124454848_+f66ffc0b40.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/59923885642705_+8c192e7107.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/74660838123081_+ef90c9e984.png</picture>
@@ -3840,7 +3818,7 @@
     <price>499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-80284227185116_+5d48223f65.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-98640353625094_+2102b2bd66.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</picture>
@@ -4065,7 +4043,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nozhytsi-fiskars-ff-siri-21cm-40691942951181_+482891fbba.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/19063982540764_+93fd8e9079.png</picture>
     <dimensions>
@@ -4140,7 +4118,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>873</quantity_in_stock>
+    <quantity_in_stock>872</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -4223,7 +4201,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-sadova-klasychna-fiskars-fscmultytul-lockdown-slim16lbox-59312000672501_+3698519bd7.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-sadova-klasychna-fiskars-fscmultytul-lockdown-slim16lbox-85208754697884_+37b6739466.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/lopata-sadova-klasychna-fiskars-fscmultytul-lockdown-slim16lbox-64050499684131_+ecaa6b7a48.png</picture>
@@ -4285,7 +4263,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-71932673917419_+54180165d6.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-63885160276658_+0ab5c20689.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/5/nozhytsi-dlia-zhyvoplotu-powergear-hs72sokyra-tesliarska-solida10-79673787318144_+eca3706fc9.png</picture>
@@ -4327,7 +4305,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-66856692547031_+f0de17be15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-52724028681852_+f6ef372b50.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-26853019685921_+84c62f42b9.png</picture>
@@ -4366,7 +4344,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>37</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -4433,7 +4411,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>95</quantity_in_stock>
+    <quantity_in_stock>94</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -4533,7 +4511,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>83</quantity_in_stock>
+    <quantity_in_stock>80</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4659,7 +4637,7 @@
     <price>2699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>41</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-86430322305283_+df1dfc80d4.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-74397449416003_+bfe4bd4b0c.jpg</picture>
     <vendorCode>1062828</vendorCode>
@@ -4674,7 +4652,7 @@
     <price>2099</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>296</quantity_in_stock>
+    <quantity_in_stock>294</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/27/lopata-dlja-sngu-fiskars-snowxpert-chorna-1062827-37152566920679_+8b17270127.jpg</picture>
     <vendorCode>1062827</vendorCode>
     <vendor>Fiskars</vendor>
@@ -4704,7 +4682,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>30</quantity_in_stock>
+    <quantity_in_stock>29</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/31/skreper-dlja-sngu-vignutiy-x-series-63250408745241_+153b2b3014.png</picture>
     <vendorCode>1057186</vendorCode>
     <vendor>Fiskars</vendor>
@@ -6168,7 +6146,7 @@
     <price>1599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857-60827354044679_+76077d9761.png</picture>
     <vendorCode>1079857</vendorCode>
     <vendor>Fiskars</vendor>
@@ -7494,6 +7472,28 @@
     <description_ua><![CDATA[<article data-scroll-anchor="false" data-testid="conversation-turn-113" data-turn="user" data-turn-id="d5531aab-f19b-47d6-ae0a-0a5456c23f05" dir="auto" tabindex="-1"></article><article data-scroll-anchor="true" data-testid="conversation-turn-114" data-turn="assistant" data-turn-id="request-699321d5-8138-832e-b944-980a5aec2874-8" dir="auto" tabindex="-1"><p data-end="342" data-start="0"><span style="font-size:18px;"><strong data-end="60" data-start="0"><strong><span style="font-size:18px;">Набір садовий Fiskars лопатка, культиватор 1052090</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310927)</span> &mdash; лопатка та культиватор</strong> </span><span style="font-size:14px;">&mdash; комплект ручних інструментів для дрібних земляних та доглядових робіт у саду, на городі, у квітниках і контейнерах. Використовується для підготовки ґрунту, посадки розсади, перемішування та розпушування верхнього шару ґрунту, а також догляду за рослинами у важкодоступних місцях.</span></p> <p data-end="567" data-start="344"><span style="font-size:18px;"><strong data-end="360" data-start="344">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; посадки та пересаджування рослин, розпушування ґрунту, видалення бур&rsquo;янів, аерації клумб і грядок, догляду за рослинами у теплицях, балконних ящиках і садових ділянках.</span></p> <p data-end="897" data-start="569"><span style="font-size:18px;"><strong data-end="585" data-start="569">Конструкція:</strong> </span><span style="font-size:14px;">набір складається з лопатки та культиватора з короткими ручками, адаптованих для роботи однією або двома руками у безпосередній близькості до ґрунту. Лопатка має компактне робоче полотно для підсипання та переміщення ґрунту, культиватор оснащений зубцями для розпушування та перемішування верхнього шару ґрунту.</span></p> <p data-end="1112" data-start="899"><span style="font-size:18px;"><strong data-end="913" data-start="899">Матеріали:</strong> </span><span style="font-size:14px;">робочі частини виготовлені з міцного пластику,&nbsp;стійкого&nbsp;до зношування та механічних навантажень при регулярному використанні. Руків&rsquo;я адаптовані для комфортного захвату та контролю рухів під час ручної роботи.</span></p> <p data-end="1313" data-is-last-node="" data-is-only-node="" data-start="1114"><span style="font-size:18px;"><strong data-end="1130" data-start="1114">Особливості:</strong></span><span style="font-size:14px;"> комплект належить до серії бренду Fiskars та призначений для дрібних садових і городніх робіт, де потрібен контроль над ґрунтом і доглядом за рослинами.</span></p> </article>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
+<offer id="1025564" group_id="2467" available="">
+    <url>https://fiskars-gratis.com.ua/lopatka-dlia-peresadky-fiskars-solid-1025564/</url>
+    <oldprice>319</oldprice>
+    <price>277</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/lopatka-dlia-peresadky-fiskars-solid-1025564-47156608600942_+ea51128c87.jpg</picture>
+    <dimensions>
+     <weight unit="kg">0.5</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">5</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1025564</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name>
+    <description><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description>
+    <name_ua><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name_ua>
+    <description_ua><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description_ua>
+    <param name="Гарантия">24 мес.</param>
+   </offer>
 <offer id="1025565" group_id="4467" available="">
     <url>https://fiskars-gratis.com.ua/kultyvator-fiskars-solid-1025565/</url>
     <price>377</price>
@@ -8272,7 +8272,7 @@
     <price>1962</price>
     <currencyId>UAH</currencyId>
     <categoryId>1138</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/rizak-dlia-paperu-fiskars-recycled-surecut-1004639-61675440934300_+962f8ea576.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/rizak-dlia-paperu-fiskars-recycled-surecut-1004639-33405540696648_+2de797fd34.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/rizak-dlia-paperu-fiskars-recycled-surecut-1004639-15854303925953_+361e83649f.jpg</picture>
@@ -8295,7 +8295,7 @@
     <price>1071</price>
     <currencyId>UAH</currencyId>
     <categoryId>1138</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/rizak-dlia-paperu-22sm-fiskars-1004723-79592080621293_+201552e13d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/rizak-dlia-paperu-22sm-fiskars-1004723-45003686175061_+310eb342db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/rizak-dlia-paperu-22sm-fiskars-1004723-47389680630127_+e00f6218d8.jpg</picture>
@@ -8570,7 +8570,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>39</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -8866,7 +8866,7 @@
     <price>568</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-91647425061699_+efb38d53f1.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-73465714108127_+1ba4af3b5a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-35122456426225_+4bd9306169.jpg</picture>
@@ -9001,7 +9001,7 @@
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>141</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-56203335779112_+b9f714d8a3.jpg</picture>
     <dimensions>
@@ -9023,7 +9023,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>779</quantity_in_stock>
+    <quantity_in_stock>776</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -9070,7 +9070,7 @@
     <price>799</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-42051246428676_+d33cdbe56a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-97758557219523_+2578e4aa15.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-78863889484994_+89e8b4d4a5.jpg</picture>
@@ -9749,7 +9749,7 @@
     <price>2199</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>319</quantity_in_stock>
+    <quantity_in_stock>321</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/36/lopatka-dereviana-dlia-hrylia-norden-1066429-30015308621525_+56abbedc52.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/36/lopatka-dereviana-dlia-hrylia-norden-1066429-42972024497797_+7785570662.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/36/lopatka-dereviana-dlia-hrylia-norden-1066429-42207035514320_+98258ac972.png</picture>
@@ -10025,7 +10025,7 @@
     <price>1515</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/2/terka-ff-malenka-dlia-tsedry-lymonu-imbyru-shokoladu-77192424262448_+d7792c6dad.jpeg</picture>
     <dimensions>
      <weight unit="kg">0.5</weight>
@@ -10230,7 +10230,7 @@
     <price>3865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>415</quantity_in_stock>
+    <quantity_in_stock>414</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-33434838095190_+9f34370262.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-60186051108908_+6f09f7c9f8.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-33631942862025_+9ee1c696dc.png</picture>
@@ -10255,7 +10255,7 @@
     <price>3865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>413</quantity_in_stock>
+    <quantity_in_stock>412</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/27/vydelka-dlia-hrylia-norden-grill-56405175162690_+ac66798614.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/27/vydelka-dlia-hrylia-norden-grill-64306798115102_+fee810cf32.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/27/76665210872601_+3b308ce3e5.png</picture>
@@ -10426,7 +10426,7 @@
     <price>299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/lozhka-dlia-spahetti-fiskars-essential-51548347964897_+0243f2e2a7.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/54451359592180_+9f5a507a4e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/lozhka-dlia-spahetti-fiskars-essential-40768927718272_+d982aa8dad.png</picture>
@@ -10952,7 +10952,7 @@
     <price>789</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/terka-extra-dribna-84761715530791_+494e7224de.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/terka-extra-dribna-59490792768746_+1493797d44.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/terka-extra-dribna-11302836365285_+6773f4fd91.png</picture>
@@ -11198,7 +11198,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>522</quantity_in_stock>
+    <quantity_in_stock>518</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -11360,7 +11360,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>392</quantity_in_stock>
+    <quantity_in_stock>391</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-95297631944767_+5cfef48f15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-54996011176490_+c6ee6f1754.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-83959021540328_+2ae795337d.png</picture>
@@ -13928,7 +13928,7 @@
     <price>2349</price>
     <currencyId>UAH</currencyId>
     <categoryId>1140</categoryId>
-    <quantity_in_stock>51</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-98473617143241_+adc1b77b39.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-85838455205821_+55ea0216db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-22270793508142_+aa6b1ae1b6.jpg</picture>
