@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-19 00:17">
+<yml_catalog date="2026-12-19 05:58">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -349,22 +349,6 @@
     <description><![CDATA[<p><strong>Сковорода Fiskars All Steel Pure 28 см</strong>   сковорода з нержавіючої сталі без покриття, на якій продукти обсмажуються до золотистої скоринки.</p><h3>Для чого</h3><p>Смаження стейків, м'яса, птиці й риби, обсмажування овочів.</p><h3>Конструкція</h3><ul><li>Багатошарова конструкція рівномірно прогріває всю поверхню.</li><li>Ручка міцно закріплена.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь без антипригарного покриття.</p><h3>Сумісність</h3><p>Довговічна. Підходить для всіх типів плит, зокрема індукційних, можна ставити в духовку і мити в посудомийній машині.</p><p><strong>Комплектація:</strong> сковорода Fiskars All Steel Pure 28 см   1 шт.</p>]]></description>
     <name_ua><![CDATA[Сковорода Fiskars All Steel Pure 28 см (1057594)]]></name_ua>
     <description_ua><![CDATA[<p><strong>Сковорода Fiskars All Steel Pure 28 см</strong>   сковорода з нержавіючої сталі без покриття, на якій продукти обсмажуються до золотистої скоринки.</p><h3>Для чого</h3><p>Смаження стейків, м'яса, птиці й риби, обсмажування овочів.</p><h3>Конструкція</h3><ul><li>Багатошарова конструкція рівномірно прогріває всю поверхню.</li><li>Ручка міцно закріплена.</li></ul><h3>Матеріали</h3><p>Нержавіюча сталь без антипригарного покриття.</p><h3>Сумісність</h3><p>Довговічна. Підходить для всіх типів плит, зокрема індукційних, можна ставити в духовку і мити в посудомийній машині.</p><p><strong>Комплектація:</strong> сковорода Fiskars All Steel Pure 28 см   1 шт.</p>]]></description_ua>
-   </offer>
-<offer id="1052223" group_id="33485" available="">
-    <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-26-sm-1052223/</url>
-    <price>3099</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1094</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/30/57404391578230_+ef57006c91.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/30/24361755381051_+56d8e63ee8.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/30/23066081823289_+41a99abcbd.jpg</picture>
-    <vendorCode>1052223</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Сковорода Fiskars Hard Face 26 см (1052223)]]></name>
-    <description><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong>   сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см   1 шт.</p>]]></description>
-    <name_ua><![CDATA[Сковорода Fiskars Hard Face 26 см (1052223)]]></name_ua>
-    <description_ua><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong>   сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см   1 шт.</p>]]></description_ua>
    </offer>
 <offer id="1064073" group_id="43487" available="">
     <url>https://fiskars-gratis.com.ua/nozhytsi-dytiachi-fiskars-morph-kids-13-sm-blakytni-1064073/</url>
@@ -990,6 +974,50 @@
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Ніж з висувним лезом Fiskars CarbonMax</span></strong></p> <p>Практичний ріжучий інструмент, призначений для виконання широкого спектра побутових, господарських і професійних робіт. Завдяки висувному лезу та ергономічній конструкції забезпечує точне різання й високий рівень контролю під час використання.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, паперу, пакувальної плівки, мотузок, текстилю, пластику, тонких кабелів та інших матеріалів. Використовується вдома, у гаражі, майстерні, на будівельному майданчику або під час виконання ремонтних і монтажних робіт.</p> <p><strong>Конструкція:</strong>&nbsp;оснащений висувним лезом із механізмом надійної фіксації, який дозволяє регулювати довжину ріжучої кромки відповідно до типу матеріалу та забезпечує безпечну експлуатацію. Ергономічне руків&#39;я сприяє надійному хвату та точному контролю інструмента під час роботи.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної вуглецевої сталі, що відзначається тривалим збереженням гостроти та можливістю повторного заточування. Корпус і руків&#39;я виконані з міцних зносостійких матеріалів, розрахованих на інтенсивне використання.</p> <p><strong>Особливості:</strong>&nbsp;належить до серії&nbsp;<strong>Fiskars CarbonMax</strong>. Поєднує надійну конструкцію, зручний механізм регулювання леза та високу точність різання, що робить інструмент універсальним рішенням для щоденного використання в побуті та професійній діяльності.</p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
+<offer id="1001622" group_id="3489" available="true">
+    <url>https://fiskars-gratis.com.ua/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622/</url>
+    <price>999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1177</categoryId>
+    <quantity_in_stock>80</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-38969493694733_+aa39636bec.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-47422005984420_+b641539286.jpg</picture>
+    <dimensions>
+     <weight unit="kg">0.3</weight>
+     <width unit="cm">10</width>
+     <height unit="cm">3</height>
+     <length unit="cm">22</length>
+    </dimensions>
+    <vendorCode>1001622</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Ніж загального призначення K40 Fiskars (1001622)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Ніж загального призначення Fiskars K40</span></strong></p> <p>Практичний ручний інструмент, призначений для широкого спектра різальних робіт у домашньому господарстві, майстерні, на дачі або під час активного відпочинку. Завдяки міцній конструкції та фіксованому лезу забезпечує надійність і точний контроль під час роботи.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, пакувальних матеріалів, мотузок, тканини, шкіри, пластику та інших матеріалів. Використовується для виконання побутових, господарських, ремонтних і допоміжних робіт, а також під час туризму, риболовлі чи кемпінгу.</p> <p><strong>Конструкція:</strong>&nbsp;ніж оснащений міцним фіксованим лезом, яке забезпечує стабільність і точність різання. Ергономічне руків&#39;я сприяє надійному хвату, покращує контроль інструмента та забезпечує комфорт навіть під час тривалого використання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної сталі, що характеризується тривалим збереженням гостроти, високою міцністю та можливістю повторного заточування. Руків&#39;я виконане зі зносостійкого матеріалу, стійкого до механічних навантажень і регулярної експлуатації.</p> <p><strong>Особливості:</strong>&nbsp;універсальна конструкція робить ніж практичним рішенням для широкого спектра повсякденних завдань. Поєднує міцність, довговічність, ергономічність і надійність, характерні для інструментів&nbsp;<strong>Fiskars</strong>.</p>]]></description>
+    <name_ua><![CDATA[Ніж загального призначення K40 Fiskars (1001622)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Ніж загального призначення Fiskars K40</span></strong></p> <p>Практичний ручний інструмент, призначений для широкого спектра різальних робіт у домашньому господарстві, майстерні, на дачі або під час активного відпочинку. Завдяки міцній конструкції та фіксованому лезу забезпечує надійність і точний контроль під час роботи.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, пакувальних матеріалів, мотузок, тканини, шкіри, пластику та інших матеріалів. Використовується для виконання побутових, господарських, ремонтних і допоміжних робіт, а також під час туризму, риболовлі чи кемпінгу.</p> <p><strong>Конструкція:</strong>&nbsp;ніж оснащений міцним фіксованим лезом, яке забезпечує стабільність і точність різання. Ергономічне руків&#39;я сприяє надійному хвату, покращує контроль інструмента та забезпечує комфорт навіть під час тривалого використання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної сталі, що характеризується тривалим збереженням гостроти, високою міцністю та можливістю повторного заточування. Руків&#39;я виконане зі зносостійкого матеріалу, стійкого до механічних навантажень і регулярної експлуатації.</p> <p><strong>Особливості:</strong>&nbsp;універсальна конструкція робить ніж практичним рішенням для широкого спектра повсякденних завдань. Поєднує міцність, довговічність, ергономічність і надійність, характерні для інструментів&nbsp;<strong>Fiskars</strong>.</p>]]></description_ua>
+    <param name="Гарантия">24 мес.</param>
+   </offer>
+<offer id="1025564" group_id="2467" available="true">
+    <url>https://fiskars-gratis.com.ua/lopatka-dlia-peresadky-fiskars-solid-1025564/</url>
+    <oldprice>319</oldprice>
+    <price>277</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>6</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/lopatka-dlia-peresadky-fiskars-solid-1025564-47156608600942_+ea51128c87.jpg</picture>
+    <dimensions>
+     <weight unit="kg">0.5</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">5</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1025564</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name>
+    <description><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description>
+    <name_ua><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name_ua>
+    <description_ua><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description_ua>
+    <param name="Гарантия">24 мес.</param>
+   </offer>
 <offer id="1027034" group_id="5467" available="true">
     <url>https://fiskars-gratis.com.ua/vylka-dlia-posadky-fiskars-white-1027034/</url>
     <price>377</price>
@@ -1016,7 +1044,7 @@
     <price>277</price>
     <currencyId>UAH</currencyId>
     <categoryId>1090</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/24/lopatka-dlia-rozsady-fiskars-white-1027033-86885566409648_+ea5a4b42ec.jpg</picture>
     <dimensions>
      <weight unit="kg">0.5</weight>
@@ -1698,7 +1726,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>34</quantity_in_stock>
+    <quantity_in_stock>33</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-32125989159834_+30647d96da.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-67637309688726_+5f686b7f1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-37978057592319_+5ced897da8.jpeg</picture>
@@ -1795,7 +1823,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -1823,7 +1851,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>28</quantity_in_stock>
+    <quantity_in_stock>27</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-16028398386274_+568d7120db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-12895555606171_+5bcd1c3abd.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-66553987141464_+d2c4756d63.jpeg</picture>
@@ -1880,7 +1908,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-45918477240956_+9c023ee19f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-64637580659607_+c9d384b787.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-98107994949241_+59af1d2273.jpeg</picture>
@@ -1908,7 +1936,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -2156,7 +2184,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>59</quantity_in_stock>
+    <quantity_in_stock>57</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-53859063065044_+b45e38e5f1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-93548410822903_+accd02aa20.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-65393682270740_+57e1726ea8.png</picture>
@@ -2489,7 +2517,7 @@
     <price>2300</price>
     <currencyId>UAH</currencyId>
     <categoryId>1087</categoryId>
-    <quantity_in_stock>52</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/44/lopata-sadova-klasychna-fiskars-fsc-1071929-72768843280182_+68cf3ee8c9.jpg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -3082,13 +3110,13 @@
     <name_ua><![CDATA[Каструля All Steel 5 л матова (1064752)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Каструля All Steel 5 л матова 1064752</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002014997)</span> &mdash; місткий та довговічний кухонний посуд із нержавіючої сталі для приготування супів, гарнірів, макаронів, овочів, м&#39;яса та інших страв. Міцна конструкція та матова поверхня роблять каструлю практичною для щоденного використання.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для варіння, тушкування та приготування великих порцій страв. Об&#39;єм 5 л зручний для супів, гарнірів, макаронів та інших страв для всієї родини.</p>    <p><strong>Конструкція:</strong>&nbsp;каструля оснащена товстим багатошаровим дном, яке забезпечує рівномірне нагрівання та ефективний розподіл тепла. Ергономічні бічні ручки забезпечують надійне утримання та зручне переміщення каструлі. Конструкція дозволяє використовувати посуд як на плиті, так і в духовці.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус і ручки виготовлені з високоякісної нержавіючої сталі. Внутрішня поверхня не має антипригарного покриття. Матова зовнішня поверхня стійка до щоденного використання та проста у догляді.</p>    <p><strong>Особливості:</strong>&nbsp;об&#39;єм &mdash; 5 л. Каструля підходить для всіх типів плит, включаючи індукційні, та може використовуватися в духовці. Нержавіюча сталь не вбирає запахи та не впливає на смак продуктів. Посуд можна мити в посудомийній машині.</p>    <p><strong>Комплектація:</strong>&nbsp;каструля Fiskars All Steel 5 л &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
-<offer id="1065628" group_id="11485" available="true">
+<offer id="1065627" group_id="11485" available="true">
     <url>https://fiskars-gratis.com.ua/skovoroda-all-steel-pure-24-sm-matova/</url>
     <oldprice>5745</oldprice>
     <price>5255</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-91385514098853_+2331d84044.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-61309166609487_+5aa26d313f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-69813142080892_+89651e1712.png</picture>
@@ -3101,12 +3129,12 @@
      <height unit="cm">8</height>
      <length unit="cm">46</length>
     </dimensions>
-    <vendorCode>1065628</vendorCode>
+    <vendorCode>1065627</vendorCode>
     <vendor>Fiskars</vendor>
-    <name><![CDATA[Сковорода All Steel Pure 24 см матова (1065628)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 24 см матова 1065628</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015888)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування м&#39;яса, риби, овочів та інших продуктів. Матова поверхня надає посуду сучасного вигляду, а міцна конструкція розрахована на тривале використання.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 24 см зручний для приготування невеликих і середніх порцій.</p>    <p><strong>Конструкція:</strong>&nbsp;сковорода має товсте дно, яке забезпечує рівномірний розподіл тепла та стабільне нагрівання робочої поверхні. Ергономічна ручка забезпечує комфортне та надійне утримання під час приготування.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус виготовлений із високоякісної нержавіючої сталі. Робоча поверхня не має антипригарного покриття, що забезпечує високу термостійкість і довговічність. Матова зовнішня поверхня стійка до щоденного використання.</p>    <p><strong>Особливості:</strong>&nbsp;діаметр &mdash; 24 см. Сковорода підходить для всіх типів плит, включаючи індукційні, та може використовуватися в духовці. Відсутність антипригарного покриття дозволяє використовувати посуд при високих температурах. Сковороду можна мити в посудомийній машині.</p>    <p><strong>Комплектація:</strong>&nbsp;сковорода Fiskars All Steel Pure 24 см &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Сковорода All Steel Pure 24 см матова (1065628)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 24 см матова 1065628</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015888)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування м&#39;яса, риби, овочів та інших продуктів. Матова поверхня надає посуду сучасного вигляду, а міцна конструкція розрахована на тривале використання.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 24 см зручний для приготування невеликих і середніх порцій.</p>    <p><strong>Конструкція:</strong>&nbsp;сковорода має товсте дно, яке забезпечує рівномірний розподіл тепла та стабільне нагрівання робочої поверхні. Ергономічна ручка забезпечує комфортне та надійне утримання під час приготування.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус виготовлений із високоякісної нержавіючої сталі. Робоча поверхня не має антипригарного покриття, що забезпечує високу термостійкість і довговічність. Матова зовнішня поверхня стійка до щоденного використання.</p>    <p><strong>Особливості:</strong>&nbsp;діаметр &mdash; 24 см. Сковорода підходить для всіх типів плит, включаючи індукційні, та може використовуватися в духовці. Відсутність антипригарного покриття дозволяє використовувати посуд при високих температурах. Сковороду можна мити в посудомийній машині.</p>    <p><strong>Комплектація:</strong>&nbsp;сковорода Fiskars All Steel Pure 24 см &mdash; 1 шт.</p>  ]]></description_ua>
+    <name><![CDATA[Сковорода All Steel Pure 24 см матова (1065627)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>    <p><strong>Конструкція:</strong>&nbsp;сковорода має товсте багатошарове дно, яке сприяє рівномірному розподілу тепла та стабільному нагріванню робочої поверхні. Ергономічна ручка забезпечує комфортне та надійне утримання під час приготування.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус виготовлений із високоякісної нержавіючої сталі. Робоча поверхня не має антипригарного покриття, що забезпечує високу термостійкість та довговічність. Матова поверхня стійка до щоденного використання.</p>    <p><strong>Особливості:</strong>&nbsp;діаметр &mdash; 28 см. Сковорода підходить для всіх типів плит, включаючи індукційні, та може використовуватися в духовці. Відсутність антипригарного покриття дозволяє використовувати сковороду при високих температурах. Посуд можна мити в посудомийній машині.</p>    <p><strong>Комплектація:</strong>&nbsp;сковорода Fiskars All Steel Pure 28 см &mdash; 1 шт.</p>  ]]></description>
+    <name_ua><![CDATA[Сковорода All Steel Pure 24 см матова (1065627)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>    <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>    <p><strong>Конструкція:</strong>&nbsp;сковорода має товсте багатошарове дно, яке сприяє рівномірному розподілу тепла та стабільному нагріванню робочої поверхні. Ергономічна ручка забезпечує комфортне та надійне утримання під час приготування.</p>    <p><strong>Матеріали:</strong>&nbsp;корпус виготовлений із високоякісної нержавіючої сталі. Робоча поверхня не має антипригарного покриття, що забезпечує високу термостійкість та довговічність. Матова поверхня стійка до щоденного використання.</p>    <p><strong>Особливості:</strong>&nbsp;діаметр &mdash; 28 см. Сковорода підходить для всіх типів плит, включаючи індукційні, та може використовуватися в духовці. Відсутність антипригарного покриття дозволяє використовувати сковороду при високих температурах. Посуд можна мити в посудомийній машині.</p>    <p><strong>Комплектація:</strong>&nbsp;сковорода Fiskars All Steel Pure 28 см &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1065629" group_id="13485" available="true">
     <url>https://fiskars-gratis.com.ua/skovoroda-wok-all-steel-pure-28-matova/</url>
@@ -3404,7 +3432,7 @@
     <price>4099</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-19059564593433_+7a13d328b1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-74527986892270_+433ac5bc11.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-53417714881185_+ed2152bfa7.png</picture>
@@ -3773,30 +3801,6 @@
     <name_ua><![CDATA[Ножиці для кущів Fiskars PowerGear ™ з силовим приводом HS72 (1000596)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Ножиці для кущів Fiskars PowerGear &trade; з силовим приводом HS72 1000596</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501147905)</span> &mdash; потужний та ергономічний ручний інструмент для підрізання й формування кущів, живоплотів та декоративних рослин. Завдяки запатентованому механізму PowerGear&trade; інструмент полегшує процес обрізки, роблячи його швидким та менш виснажливим.&nbsp;<b data-index-in-node="304" data-path-to-node="0">Призначення:</b>призначені для точного стриження й підрізання чагарників, зелених огорож та молодих гілок у саду, на присадибних ділянках і в паркових зонах.&nbsp;</p>    <p><b data-index-in-node="459" data-path-to-node="0">Конструкція:</b>&nbsp;леза із суцільнометалевим профілем забезпечують рівний та чистий зріз по всій довжині. Силовий механізм PowerGear&trade; оптимально розподіляє зусилля під час стискання ручок, значно знижуючи навантаження на кисті та передпліччя. Легкі й міцні рукоятки забезпечують зручний важіль і повний контроль над інструментом.&nbsp;</p>    <p><b data-index-in-node="783" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з загартованої антикорозійної сталі із захисним покриттям, що зменшує тертя та запобігає налипанню соку рослин. Рукоятки виконані з легкого й міцного армованого скловолокном поліаміду (FiberComp&trade;) з протиковзним покриттям SoftGrip&trade;.</p>    <p><b data-index-in-node="1044" data-path-to-node="0">Особливості:</b>запатентований зубчастий механізм PowerGear&trade; збільшує силу різання у 3,5 раза порівняно зі стандартними ножицями. Антифрикційне покриття лез гарантує гладкий зріз та полегшує очищення після роботи. Легка вага інструмента дозволяє тривалий час працювати без втоми в руках.&nbsp;</p>    <p><b data-index-in-node="1329" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці для кущів Fiskars PowerGear&trade; HS72 (1000596) &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
-<offer id="1000813" group_id="29487" available="true">
-    <url>https://fiskars-gratis.com.ua/nozhytsi-manikiurni-vyhnuti/</url>
-    <oldprice>1036</oldprice>
-    <price>499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-80284227185116_+5d48223f65.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-98640353625094_+2102b2bd66.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-33346696133632_+ed58d30383.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1000813</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name>
-    <description><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name_ua>
-    <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1002934" group_id="30487" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-klasychni-manikiurni-fiskars/</url>
     <oldprice>1036</oldprice>
@@ -3998,13 +4002,35 @@
     <name_ua><![CDATA[Ножиці Fiskars Pink Ribbon 21cm (1072689)]]></name_ua>
     <description_ua><![CDATA[<p data-end="312" data-start="20"><strong data-end="66" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Fiskars Pink Ribbon 21cm 1072689</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018889)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель належить до спеціальної колекції Fiskars Pink Ribbon та поєднує функціональність, ергономічну конструкцію й характерний рожевий дизайн.</p> <p data-end="500" data-start="314"><strong data-end="330" data-start="314">Призначення:</strong>&nbsp;підходять для побутових, офісних, творчих і швейних робіт. Зручні для різання паперу, тканини, пакувальних матеріалів та інших матеріалів, що потребують акуратного різу.</p> <p data-end="677" data-start="502"><strong data-end="518" data-start="502">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для рівного та точного різання. Ергономічні ручки забезпечують комфортне утримання та хороший контроль під час роботи.</p> <p data-end="759" data-start="679"><strong data-end="693" data-start="679">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="955" data-start="761"><strong data-end="777" data-start="761">Особливості:</strong>&nbsp;довжина 21 см, гострі леза з нержавіючої сталі, ергономічні ручки та впізнаваний дизайн Pink Ribbon. Ножиці призначені для регулярного використання в побуті, офісі та творчості.</p> <p data-end="1009" data-start="957"><strong data-end="974" data-start="957">Комплектація:</strong>&nbsp;ножиці Fiskars Pink Ribbon &mdash; 1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1072922" group_id="37487" available="true">
+    <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-375-21-sm/</url>
+    <oldprice>1480</oldprice>
+    <price>999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>3</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-52604055440987_+7b6c784840.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-22832355475112_+6aef624f45.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1072922</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name>
+    <description><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name_ua>
+    <description_ua><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1087486" group_id="39487" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-ff-siri-21cm/</url>
     <oldprice>1170</oldprice>
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nozhytsi-fiskars-ff-siri-21cm-40691942951181_+482891fbba.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/19063982540764_+93fd8e9079.png</picture>
     <dimensions>
@@ -4079,7 +4105,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>872</quantity_in_stock>
+    <quantity_in_stock>871</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -4122,7 +4148,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-66822550593995_+6a92c49465.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-67903323560117_+97b42a89cf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-94299321922368_+72f76e14e0.png</picture>
@@ -4453,7 +4479,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>79</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -4472,7 +4498,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>80</quantity_in_stock>
+    <quantity_in_stock>78</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4677,7 +4703,7 @@
     <price>199</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/17300982614864_+8f1bdbcdc4.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/41881552269095_+e0fcceaf7a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/81007114612354_+bc6eba51ec.jpg</picture>
@@ -5904,7 +5930,7 @@
     <price>799</price>
     <currencyId>UAH</currencyId>
     <categoryId>1125</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-66041187960190_+de13a3c245.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-55865141908052_+26eb689b80.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/nozhic-dlja-mkro-obrzki-fiskars-solid-sp13-1051600-89057713793719_+d1fa050b40.jpg</picture>
@@ -6006,7 +6032,7 @@
     <price>2599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1087</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/lopata-prjama-z-zaokruglenim-lezom-fiskars-ergonomic-1066710-34817122911187_+12aa6e2582.jpg</picture>
     <vendorCode>1066710</vendorCode>
     <vendor>Fiskars</vendor>
@@ -6061,21 +6087,6 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата з закругленим лезом Fiskars Solid Metal</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;цільнометалева конструкція: і робоча частина, і держак зі сталі.</p> <p><strong>Особливості:</strong>&nbsp;solid Metal розрахований на важкий ґрунт і великі навантаження, де дерев'яний держак міг би не витримати.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата з закругленим лезом Fiskars Solid Metal   1 шт.</p>]]></description>
     <name_ua><![CDATA[Лопата з закругленим лезом Fiskars Solid Metal (1066717)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата з закругленим лезом Fiskars Solid Metal</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;цільнометалева конструкція: і робоча частина, і держак зі сталі.</p> <p><strong>Особливості:</strong>&nbsp;solid Metal розрахований на важкий ґрунт і великі навантаження, де дерев'яний держак міг би не витримати.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата з закругленим лезом Fiskars Solid Metal   1 шт.</p>]]></description_ua>
-   </offer>
-<offer id="1057187" group_id="54464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-teleskopichna-dlia-avtomobilia-fiskars-x-series-1057187/</url>
-    <price>2499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-64694129435074_+82bf89f1b5.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-86083837997687_+b2ce2f6024.jpg</picture>
-    <vendorCode>1057187</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1079857" group_id="50464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857/</url>
@@ -6215,7 +6226,7 @@
     <price>2299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-62157834745424_+9fba1cf618.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-23794607492108_+48713953d6.jpg</picture>
     <vendorCode>1052526</vendorCode>
@@ -6230,7 +6241,7 @@
     <price>3299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-83273511758279_+0a367f3a84.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-48600025396737_+8390e02e1b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-54813182968000_+31aa695f5a.jpg</picture>
@@ -7380,28 +7391,6 @@
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Сокира-колун Fiskars L X21</span></strong></p> <p><span>&nbsp;призначена для ефективного розколювання деревини середнього та великого розміру під час заготівлі дров, господарських робіт або використання на природі. Інструмент допомагає швидко розколювати колоди, підготовлювати паливо для опалення та очищати деревину від сучків.</span></p> <p><span><strong>Призначення.</strong>&nbsp;Модель оптимально підходить для розколювання колод середнього діаметра та великих дерев&#39;яних заготовок. Геометрія леза забезпечує ефективне розділення волокон деревини, що сприяє продуктивній роботі.</span></p> <p><span><strong>Конструкція.</strong>&nbsp;Клиноподібне лезо легко входить у деревину та допомагає швидше розколювати колоди. Подовжене руків&#39;я забезпечує більшу силу замаху, а збалансована конструкція сприяє кращому контролю інструмента під час роботи.</span></p> <p><span><strong>Матеріали.</strong>&nbsp;Робоча частина виготовлена з міцної сталі, стійкої до ударних навантажень і зношування. Руків&#39;я забезпечує надійний хват і розраховане на регулярне використання. До комплекту входить пластиковий захисний чохол для безпечного зберігання та транспортування.</span></p> <p><span><strong>Особливості.</strong>&nbsp;Сокира-колун належить до серії L від Fiskars і призначена для регулярної заготівлі дров та розколювання деревини середнього діаметра.</span></p> <p><span><strong>Важливо.</strong>&nbsp;Ефективність роботи залежить від типу, вологості та структури деревини, а також від правильної техніки використання інструмента.</span></p>]]></description_ua>
     <param name="Гарантия">300 мес.</param>
    </offer>
-<offer id="1001622" group_id="3489" available="">
-    <url>https://fiskars-gratis.com.ua/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622/</url>
-    <price>999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1177</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-38969493694733_+aa39636bec.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-47422005984420_+b641539286.jpg</picture>
-    <dimensions>
-     <weight unit="kg">0.3</weight>
-     <width unit="cm">10</width>
-     <height unit="cm">3</height>
-     <length unit="cm">22</length>
-    </dimensions>
-    <vendorCode>1001622</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Ніж загального призначення K40 Fiskars (1001622)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Ніж загального призначення Fiskars K40</span></strong></p> <p>Практичний ручний інструмент, призначений для широкого спектра різальних робіт у домашньому господарстві, майстерні, на дачі або під час активного відпочинку. Завдяки міцній конструкції та фіксованому лезу забезпечує надійність і точний контроль під час роботи.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, пакувальних матеріалів, мотузок, тканини, шкіри, пластику та інших матеріалів. Використовується для виконання побутових, господарських, ремонтних і допоміжних робіт, а також під час туризму, риболовлі чи кемпінгу.</p> <p><strong>Конструкція:</strong>&nbsp;ніж оснащений міцним фіксованим лезом, яке забезпечує стабільність і точність різання. Ергономічне руків&#39;я сприяє надійному хвату, покращує контроль інструмента та забезпечує комфорт навіть під час тривалого використання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної сталі, що характеризується тривалим збереженням гостроти, високою міцністю та можливістю повторного заточування. Руків&#39;я виконане зі зносостійкого матеріалу, стійкого до механічних навантажень і регулярної експлуатації.</p> <p><strong>Особливості:</strong>&nbsp;універсальна конструкція робить ніж практичним рішенням для широкого спектра повсякденних завдань. Поєднує міцність, довговічність, ергономічність і надійність, характерні для інструментів&nbsp;<strong>Fiskars</strong>.</p>]]></description>
-    <name_ua><![CDATA[Ніж загального призначення K40 Fiskars (1001622)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Ніж загального призначення Fiskars K40</span></strong></p> <p>Практичний ручний інструмент, призначений для широкого спектра різальних робіт у домашньому господарстві, майстерні, на дачі або під час активного відпочинку. Завдяки міцній конструкції та фіксованому лезу забезпечує надійність і точний контроль під час роботи.</p> <p><strong>Призначення:</strong>&nbsp;підходить для розрізання картону, пакувальних матеріалів, мотузок, тканини, шкіри, пластику та інших матеріалів. Використовується для виконання побутових, господарських, ремонтних і допоміжних робіт, а також під час туризму, риболовлі чи кемпінгу.</p> <p><strong>Конструкція:</strong>&nbsp;ніж оснащений міцним фіксованим лезом, яке забезпечує стабільність і точність різання. Ергономічне руків&#39;я сприяє надійному хвату, покращує контроль інструмента та забезпечує комфорт навіть під час тривалого використання.</p> <p><strong>Матеріали:</strong>&nbsp;лезо виготовлене з високоякісної сталі, що характеризується тривалим збереженням гостроти, високою міцністю та можливістю повторного заточування. Руків&#39;я виконане зі зносостійкого матеріалу, стійкого до механічних навантажень і регулярної експлуатації.</p> <p><strong>Особливості:</strong>&nbsp;універсальна конструкція робить ніж практичним рішенням для широкого спектра повсякденних завдань. Поєднує міцність, довговічність, ергономічність і надійність, характерні для інструментів&nbsp;<strong>Fiskars</strong>.</p>]]></description_ua>
-    <param name="Гарантия">24 мес.</param>
-   </offer>
 <offer id="1052090" group_id="1467" available="">
     <url>https://fiskars-gratis.com.ua/nabir-sadovyi-fiskars-lopatka-kultyvator-1052090/</url>
     <price>298</price>
@@ -7421,28 +7410,6 @@
     <description><![CDATA[<article data-scroll-anchor="false" data-testid="conversation-turn-113" data-turn="user" data-turn-id="d5531aab-f19b-47d6-ae0a-0a5456c23f05" dir="auto" tabindex="-1"></article><article data-scroll-anchor="true" data-testid="conversation-turn-114" data-turn="assistant" data-turn-id="request-699321d5-8138-832e-b944-980a5aec2874-8" dir="auto" tabindex="-1"><p data-end="342" data-start="0"><span style="font-size:18px;"><strong data-end="60" data-start="0"><strong><span style="font-size:18px;">Набір садовий Fiskars лопатка, культиватор 1052090</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310927)</span> &mdash; лопатка та культиватор</strong> </span><span style="font-size:14px;">&mdash; комплект ручних інструментів для дрібних земляних та доглядових робіт у саду, на городі, у квітниках і контейнерах. Використовується для підготовки ґрунту, посадки розсади, перемішування та розпушування верхнього шару ґрунту, а також догляду за рослинами у важкодоступних місцях.</span></p> <p data-end="567" data-start="344"><span style="font-size:18px;"><strong data-end="360" data-start="344">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; посадки та пересаджування рослин, розпушування ґрунту, видалення бур&rsquo;янів, аерації клумб і грядок, догляду за рослинами у теплицях, балконних ящиках і садових ділянках.</span></p> <p data-end="897" data-start="569"><span style="font-size:18px;"><strong data-end="585" data-start="569">Конструкція:</strong> </span><span style="font-size:14px;">набір складається з лопатки та культиватора з короткими ручками, адаптованих для роботи однією або двома руками у безпосередній близькості до ґрунту. Лопатка має компактне робоче полотно для підсипання та переміщення ґрунту, культиватор оснащений зубцями для розпушування та перемішування верхнього шару ґрунту.</span></p> <p data-end="1112" data-start="899"><span style="font-size:18px;"><strong data-end="913" data-start="899">Матеріали:</strong> </span><span style="font-size:14px;">робочі частини виготовлені з міцного пластику,&nbsp;стійкого&nbsp;до зношування та механічних навантажень при регулярному використанні. Руків&rsquo;я адаптовані для комфортного захвату та контролю рухів під час ручної роботи.</span></p> <p data-end="1313" data-is-last-node="" data-is-only-node="" data-start="1114"><span style="font-size:18px;"><strong data-end="1130" data-start="1114">Особливості:</strong></span><span style="font-size:14px;"> комплект належить до серії бренду Fiskars та призначений для дрібних садових і городніх робіт, де потрібен контроль над ґрунтом і доглядом за рослинами.</span></p> </article>]]></description>
     <name_ua><![CDATA[Набір садовий Fiskars лопатка, культиватор (1052090)]]></name_ua>
     <description_ua><![CDATA[<article data-scroll-anchor="false" data-testid="conversation-turn-113" data-turn="user" data-turn-id="d5531aab-f19b-47d6-ae0a-0a5456c23f05" dir="auto" tabindex="-1"></article><article data-scroll-anchor="true" data-testid="conversation-turn-114" data-turn="assistant" data-turn-id="request-699321d5-8138-832e-b944-980a5aec2874-8" dir="auto" tabindex="-1"><p data-end="342" data-start="0"><span style="font-size:18px;"><strong data-end="60" data-start="0"><strong><span style="font-size:18px;">Набір садовий Fiskars лопатка, культиватор 1052090</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310927)</span> &mdash; лопатка та культиватор</strong> </span><span style="font-size:14px;">&mdash; комплект ручних інструментів для дрібних земляних та доглядових робіт у саду, на городі, у квітниках і контейнерах. Використовується для підготовки ґрунту, посадки розсади, перемішування та розпушування верхнього шару ґрунту, а також догляду за рослинами у важкодоступних місцях.</span></p> <p data-end="567" data-start="344"><span style="font-size:18px;"><strong data-end="360" data-start="344">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; посадки та пересаджування рослин, розпушування ґрунту, видалення бур&rsquo;янів, аерації клумб і грядок, догляду за рослинами у теплицях, балконних ящиках і садових ділянках.</span></p> <p data-end="897" data-start="569"><span style="font-size:18px;"><strong data-end="585" data-start="569">Конструкція:</strong> </span><span style="font-size:14px;">набір складається з лопатки та культиватора з короткими ручками, адаптованих для роботи однією або двома руками у безпосередній близькості до ґрунту. Лопатка має компактне робоче полотно для підсипання та переміщення ґрунту, культиватор оснащений зубцями для розпушування та перемішування верхнього шару ґрунту.</span></p> <p data-end="1112" data-start="899"><span style="font-size:18px;"><strong data-end="913" data-start="899">Матеріали:</strong> </span><span style="font-size:14px;">робочі частини виготовлені з міцного пластику,&nbsp;стійкого&nbsp;до зношування та механічних навантажень при регулярному використанні. Руків&rsquo;я адаптовані для комфортного захвату та контролю рухів під час ручної роботи.</span></p> <p data-end="1313" data-is-last-node="" data-is-only-node="" data-start="1114"><span style="font-size:18px;"><strong data-end="1130" data-start="1114">Особливості:</strong></span><span style="font-size:14px;"> комплект належить до серії бренду Fiskars та призначений для дрібних садових і городніх робіт, де потрібен контроль над ґрунтом і доглядом за рослинами.</span></p> </article>]]></description_ua>
-    <param name="Гарантия">24 мес.</param>
-   </offer>
-<offer id="1025564" group_id="2467" available="">
-    <url>https://fiskars-gratis.com.ua/lopatka-dlia-peresadky-fiskars-solid-1025564/</url>
-    <oldprice>319</oldprice>
-    <price>277</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/19/lopatka-dlia-peresadky-fiskars-solid-1025564-47156608600942_+ea51128c87.jpg</picture>
-    <dimensions>
-     <weight unit="kg">0.5</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">5</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1025564</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name>
-    <description><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description>
-    <name_ua><![CDATA[Лопатка для пересадки Fiskars Solid (1025564)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="322" data-start="0"><span style="font-size:18px;"><strong data-end="49" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопатка для пересадки Fiskars Solid 1025564</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310132)</span> &mdash; ручний садовий інструмент для точкових земляних робіт при пересадці рослин і догляді за ґрунтом. Використовується для висаджування та пересаджування саджанців, квітів і декоративних рослин, підсипання та переміщення ґрунту в клумбах, контейнерах, теплицях та на грядках.</span></p> <p data-end="574" data-start="324"><span style="font-size:18px;"><strong data-end="340" data-start="324">Призначення:</strong></span><span style="font-size:14px;"> підходить для робіт малого масштабу &mdash; підготовки посадкових лунок, заповнення ґрунту навколо кореневої системи, акуратного переміщення рослин та розпушування верхнього шару ґрунту під час догляду за рослинами на присадибних ділянках.</span></p> <p data-end="817" data-start="576"><span style="font-size:18px;"><strong data-end="592" data-start="576">Конструкція:</strong></span><span style="font-size:14px;"> робоче вузьке полотно лопатки забезпечує контрольований захват ґрунту та точне направлення під час підсипання й висаджування рослин. Коротка ручка адаптована для комфортної ручної роботи у безпосередній близькості до ґрунту.</span></p> <p data-end="1005" data-start="819"><span style="font-size:18px;"><strong data-end="833" data-start="819">Матеріали:</strong></span><span style="font-size:14px;"> </span><span style="font-size:14px;">робоча частина виготовлена з міцного пластику, стійкого&nbsp;до механічного&nbsp;зношування при регулярному використанні. Руків&rsquo;я адаптоване для надійного захвату та контролю рухів.</span></p> <p data-end="1159" data-is-last-node="" data-is-only-node="" data-start="1007"><span style="font-size:18px;"><strong data-end="1023" data-start="1007">Особливості:</strong> </span><span style="font-size:14px;">інструмент належить до серії Solid бренду Fiskars та призначений для точних садових і пересадкових задач.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
 <offer id="1025565" group_id="4467" available="">
@@ -7697,6 +7664,30 @@
     <name_ua><![CDATA[Ножиці садові CLASSIC 18 см (1000555)]]></name_ua>
     <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці садові CLASSIC 18 см 1000555</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501110305)</span> &mdash; компактний та універсальний ручний інструмент для точного різання та підрізання різноманітних матеріалів у саду, теплиці й домашньому господарстві. Завдяки класичній ергономічній формі та гострим лезам інструмент забезпечує акуратний зріз без пошкодження рослин.</p> <p><b data-index-in-node="318" data-path-to-node="0">Призначення:</b>&nbsp;призначені для обрізки квітів, збирання врожаю, зрізання зелені, трав, тонких пагонів, а також для побутових завдань &mdash; розрізання мотузок, паперу, плівки, картону та упаковки.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;короткі міцні леза із закругленими кінчиками гарантують безпеку та високу точність у роботі. Ергономічні кільця рукоятки розроблені з урахуванням природного положення пальців, що забезпечує надійний хват і повний контроль над кожним рухом.&nbsp;<b data-index-in-node="760" data-path-to-node="0">Матеріали:</b>леза виготовлені з якісної нержавіючої сталі високої твердості, стійкої до корозії та зношування. Рукоятки виконані з ударостійкого та гігієнічного пластику яскраво-оранжевого кольору.&nbsp;</p> <p><b data-index-in-node="956" data-path-to-node="0">Особливості:</b>&nbsp;леза тривалий час зберігають гостроту та легко очищуються від залишків рослинного соку. Яскрава фірмова рукоятка полегшує пошук інструмента серед трави чи іншого садового інвентарю. Ножиці підходять для використання як правою, так і лівою рукою.&nbsp;</p> <p><b data-index-in-node="1215" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці садові CLASSIC 18 см (1000555) &mdash; 1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1000813" group_id="29487" available="">
+    <url>https://fiskars-gratis.com.ua/nozhytsi-manikiurni-vyhnuti/</url>
+    <oldprice>1036</oldprice>
+    <price>499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-80284227185116_+5d48223f65.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-98640353625094_+2102b2bd66.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-33346696133632_+ed58d30383.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1000813</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name>
+    <description><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name_ua>
+    <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1015617" group_id="29460" available="">
     <url>https://fiskars-gratis.com.ua/sokyra-turystychna-xxs-x5/</url>
     <price>2699</price>
@@ -7768,28 +7759,6 @@
     <name_ua><![CDATA[Ножиці для хоббі 13см (1005154)]]></name_ua>
     <description_ua><![CDATA[<p data-end="377" data-start="20"><strong data-end="71" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці для хоббі 13см 1005154</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501989109)</span> &mdash; компактний інструмент для рукоділля, творчості та виконання точних ріжучих робіт із легкими матеріалами. Короткі безпечні леза зручні для невеликих розрізів, а ергономічні ручки забезпечують комфортне використання. Модель підходить як для правшів, так і для лівшів.&nbsp;</p> <p data-end="616" data-start="379"><strong data-end="395" data-start="379">Призначення:</strong>&nbsp;підходять для різання паперу, плівки, подарункової стрічки, обгорткового паперу та інших легких матеріалів. Зручні для рукоділля, творчих робіт і виконання невеликих точних розрізів.&nbsp;</p> <p data-end="831" data-start="618"><strong data-end="634" data-start="618">Конструкція:</strong>&nbsp;ножиці оснащені короткими лезами із закругленими кінцями, що робить їх зручними та безпечнішими під час роботи. Ергономічна ручка забезпечує надійне утримання та хороший контроль над інструментом.</p> <p data-end="1025" data-start="833"><strong data-end="847" data-start="833">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з ударостійкого матеріалу. Леза забезпечують тривалу гостроту та точне різання.&nbsp;</p> <p data-end="1263" data-start="1027"><strong data-end="1043" data-start="1027">Особливості:</strong>&nbsp;компактний розмір 13 см, коротке та безпечне лезо, ергономічна конструкція, можливість використання правою та лівою рукою. Ножиці виготовлені у Фінляндії та мають 25-річну гарантію.&nbsp;</p> <p data-end="1319" data-start="1265"><strong data-end="1282" data-start="1265">Комплектація:</strong>&nbsp;ножиці Fiskars Classic 13 см &mdash; 1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1072922" group_id="37487" available="">
-    <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-375-21-sm/</url>
-    <oldprice>1480</oldprice>
-    <price>999</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-52604055440987_+7b6c784840.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/43/nozhytsi-fiskars-375-21-sm-22832355475112_+6aef624f45.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1072922</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name>
-    <description><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Ножиці Фіскарс 375 21 см (1072922)]]></name_ua>
-    <description_ua><![CDATA[<p data-end="284" data-start="20"><strong data-end="58" data-start="20"></strong><strong><span style="font-size:18px;">Ножиці Фіскарс 375 21 см 1072922</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002018964)</span> &mdash; універсальні ножиці для точного та комфортного різання паперу, картону, тканини та інших матеріалів. Модель має гострі леза з нержавіючої сталі та ергономічні ручки, що забезпечують зручне утримання під час тривалої роботи.</p> <p data-end="399" data-start="286"><strong data-end="302" data-start="286">Призначення:</strong>&nbsp;підходять для використання вдома, в офісі, майстерні, під час шиття, рукоділля та творчих робіт.</p> <p data-end="577" data-start="401"><strong data-end="417" data-start="401">Конструкція:</strong>&nbsp;ножиці оснащені довгими гострими лезами для виконання рівного та точного різу. Ергономічна форма ручок забезпечує надійне захоплення та комфорт під час роботи.</p> <p data-end="673" data-start="579"><strong data-end="593" data-start="579">Матеріали:</strong>&nbsp;леза виготовлені з високоякісної нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="846" data-start="675"><strong data-end="691" data-start="675">Особливості:</strong>&nbsp;довжина 21 см, міцні сталеві леза, ергономічні ручки, універсальне застосування. Ножиці підходять для регулярного побутового та професійного використання.</p> <p data-end="892" data-start="848"><strong data-end="865" data-start="848">Комплектація:</strong>&nbsp;ножиці Fiskars 375 &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1080088" group_id="38487" available="">
     <url>https://fiskars-gratis.com.ua/nozhytsi-fiskars-moomin-21cm/</url>
     <oldprice>1170</oldprice>
@@ -7859,6 +7828,22 @@
     <name_ua><![CDATA[Набір подарунковий Fiskars Norden N12: сокира та точило (1052277)]]></name_ua>
     <description_ua><![CDATA[<p><strong>Набір подарунковий Fiskars Norden N12: сокира та точило</strong>   сокира у скандинавському стилі з точилом у подарунковій упаковці.</p><h3>Для чого</h3><p>Розколювання дров, роботи в саду, на дачі та в поході, догляд за лезом.</p><h3>Конструкція</h3><ul><li>Кована головка та дерев'яна рукоятка.</li><li>Шкіряний чохол захищає лезо.</li><li>Точило підтримує гостроту.</li></ul><h3>Матеріали</h3><p>Лезо   з кованої сталі, рукоятка   дерев'яна, чохол   шкіряний.</p><h3>Колекція</h3><p>Norden поєднує традиційне ковальське ремесло з сучасним дизайном. Набір у стильній подарунковій упаковці.</p><p><strong>Комплектація:</strong> сокира Fiskars Norden N12   1 шт., чохол   1 шт., точило   1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1052223" group_id="33485" available="">
+    <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-hard-face-26-sm-1052223/</url>
+    <price>3099</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1094</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/30/57404391578230_+ef57006c91.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/30/24361755381051_+56d8e63ee8.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/30/23066081823289_+41a99abcbd.jpg</picture>
+    <vendorCode>1052223</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Сковорода Fiskars Hard Face 26 см (1052223)]]></name>
+    <description><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong>   сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см   1 шт.</p>]]></description>
+    <name_ua><![CDATA[Сковорода Fiskars Hard Face 26 см (1052223)]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong>   сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см   1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1057160" group_id="23470" available="">
     <url>https://fiskars-gratis.com.ua/sekator-ploshchynnyi-fiskars-solid-p121-1057160/</url>
     <oldprice>877</oldprice>
@@ -7887,6 +7872,21 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description>
     <name_ua><![CDATA[Лопата автомобільна Fiskars X-series для прибирання снігу (1057393)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description_ua>
+   </offer>
+<offer id="1057187" group_id="54464" available="">
+    <url>https://fiskars-gratis.com.ua/lopata-teleskopichna-dlia-avtomobilia-fiskars-x-series-1057187/</url>
+    <price>2499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1200</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-64694129435074_+82bf89f1b5.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-86083837997687_+b2ce2f6024.jpg</picture>
+    <vendorCode>1057187</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
+    <name_ua><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1000601" group_id="1490" available="true">
     <url>https://fiskars-gratis.com.ua/tochylo-dlia-sokyr-ta-nozhiv-xsharp/</url>
@@ -8527,7 +8527,7 @@
     <price>1899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>196</quantity_in_stock>
+    <quantity_in_stock>195</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/40/multytul-gerber-armbar-cork-shimmer-gold-1052456-40506406008064_+3402bd7e26.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/40/multytul-gerber-armbar-cork-shimmer-gold-1052456-11421919249017_+3e9aec9eb5.jpg</picture>
     <dimensions>
@@ -8570,7 +8570,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>39</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -8866,7 +8866,7 @@
     <price>568</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>54</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-91647425061699_+efb38d53f1.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-73465714108127_+1ba4af3b5a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-35122456426225_+4bd9306169.jpg</picture>
@@ -8912,7 +8912,7 @@
     <price>499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>73</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/vydelka-fiskars-control-dlia-narizannia-1000788-56729349674686_+370c8c9851.jpg</picture>
     <dimensions>
      <weight unit="kg">0.5</weight>
@@ -8996,12 +8996,12 @@
     <description_ua><![CDATA[<p><span style="display: none;"></span></p><p><b></b><span style="display: none;"></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Набір ножів Fiskars Lifestyle, 3 штуки 1000776</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 5010624438306)</span> &mdash; комплект кухонних різальних інструментів для базових кулінарних операцій під час підготовки продуктів. Використовується для нарізання, чищення, шинкування та подрібнення овочів, фруктів, м&rsquo;яса та інших інгредієнтів різного розміру і текстури.</span></p> <p><span style="font-size:18px;"><b>Призначення:</b></span><span style="font-size:14px;"> підходить для щоденного використання в домашній кухні, де потрібні універсальні ножі для базових завдань: тонких надрізів, великого нарізання та обробки продуктів перед приготуванням.</span></p> <p><span style="font-size:18px;"><b>Конструкція:</b></span><span style="font-size:14px;"> набір складається з трьох ножів різної довжини лез, кожне з яких оптимізоване для конкретних завдань: філейного та загального різання, обробки продуктів малого і середнього розміру. Ергономічні руків&rsquo;я забезпечують зручний захват і контроль під час роботи з різними техніками різання.</span></p> <p><span style="font-size:18px;"><b>Матеріали:</b></span><span style="font-size:14px;"> ріжучі частини виготовлені з високоякісної сталі, що підтримує гостроту кромок і витривалість при регулярному використанні. Руків&rsquo;я виконані з матеріалу, стійкого до механічного зношування, забезпечують надійний і комфортний захват.</span></p> <p><span style="font-size:18px;"><b>Особливості:</b> </span><span style="font-size:14px;">набір належить до серії Lifestyle бренду Fiskars та призначений для широкого спектра кулінарних задач із контролем точності та ефективності різання продуктів.</span></p>]]></description_ua>
     <param name="Гарантия">12 мес.</param>
    </offer>
-<offer id="1001319" group_id="21493" available="">
+<offer id="1001319" group_id="21493" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-nozhiv-fiskars-control-2-sht-1001319/</url>
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-56203335779112_+b9f714d8a3.jpg</picture>
     <dimensions>
@@ -9070,7 +9070,7 @@
     <price>799</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>163</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-42051246428676_+d33cdbe56a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-97758557219523_+2578e4aa15.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-78863889484994_+89e8b4d4a5.jpg</picture>
@@ -9298,7 +9298,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1188</categoryId>
-    <quantity_in_stock>129</quantity_in_stock>
+    <quantity_in_stock>128</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/nizh-topirets-gerber-downwind-ulu-1059842-31084073354006_+dce6069d81.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/nizh-topirets-gerber-downwind-ulu-1059842-16907401448553_+e96935a3ce.jpg</picture>
     <dimensions>
@@ -9337,12 +9337,12 @@
     <description_ua><![CDATA[<p><span style="font-size:18px;"><b></b></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Ніж Spire AO G10 EB 1067368</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 13658165359)</span> &mdash; складаний ручний інструмент для щоденного використання та легких утилітарних задач. Використовується для різання пакувальних матеріалів, мотузок, паперу, картону та виконання повсякденних допоміжних робіт у місті чи на природі.</span></p> <p><span style="font-size:18px;"><b>Призначення:</b></span><span style="font-size:14px;"> підходить для EDC носіння, поїздок, кемпінгу, туризму та основних побутових задач, де потрібен надійний компактний ніж.</span></p> <p><span style="font-size:18px;"><b>Конструкція:</b></span><span style="font-size:14px;"> складаний механізм із фіксацією та можливістю відкриття однією рукою забезпечує простоту використання. Руків&rsquo;я з накладками з G10 забезпечує стійкий хват за різних умов.</span></p> <p><span style="font-size:18px;"><b>Матеріали:</b> </span><span style="font-size:14px;">клинок виготовлений із якісної нержавіючої сталі, що поєднує стійкість до корозії з тривалою гостротою ріжучої кромки. Руків&rsquo;я з G10 забезпечує міцність і надійне зчеплення під час роботи.</span></p> <p><span style="font-size:18px;"><b>Особливості:</b></span><span style="font-size:14px;"> модель належить до серії Spire бренду Gerber та орієнтована на практичні повсякденні завдання без складних технічних рішень.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
-<offer id="1024632" group_id="33493" available="">
+<offer id="1024632" group_id="33493" available="true">
     <url>https://fiskars-gratis.com.ua/nizh-paraframe-minivise/</url>
     <price>1899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/37/nizh-paraframe-minivise-40057652861407_+441a2b911e.jpg</picture>
     <dimensions>
      <weight unit="kg">0.3</weight>
@@ -9540,7 +9540,7 @@
     <price>779</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>26</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-dlia-nihtiv-dlia-tvaryn-fiskars-2-6-19l-1816537-56320074752080_+f28095bc32.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-dlia-nihtiv-dlia-tvaryn-fiskars-2-6-19l-1816537-92642854358221_+32aec2c9ea.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-dlia-nihtiv-dlia-tvaryn-fiskars-2-6-19l-1816537-60009927375491_+40112f27b8.jpg</picture>
@@ -9608,7 +9608,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nozhytsi-filiruvalni-blendinh-dlia-tvaryn-fiskars-2-6-19l-1816469-78361708951723_+5249067c85.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nozhytsi-filiruvalni-blendinh-dlia-tvaryn-fiskars-2-6-19l-1816469-34108446666732_+04c64bf6b4.jpg</picture>
     <dimensions>
@@ -10850,7 +10850,7 @@
     <price>399</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/piler-z-rukhomym-lezom-dlia-frukitv-34529575669857_+3ec7fd5089.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/piler-z-rukhomym-lezom-dlia-frukitv-69747042930679_+ad681d3adf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/piler-z-rukhomym-lezom-dlia-frukitv-28732971144843_+aca43a7424.png</picture>
@@ -10874,7 +10874,7 @@
     <price>849</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/pintset-dlia-ryby-94418296252353_+54442c3b5b.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/pintset-dlia-ryby-38659926579224_+d7028a0e46.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/33204739561134_+178ba007d4.png</picture>
@@ -11103,7 +11103,7 @@
     <price>585</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>54</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-dlia-koreneplodiv-essential-11-sm-33052145736965_+8f9864248c.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-dlia-koreneplodiv-essential-11-sm-99148180642835_+dca6dfc91b.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-dlia-koreneplodiv-essential-11-sm-93607688762175_+5d7e2b0e8b.png</picture>
@@ -11198,7 +11198,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>509</quantity_in_stock>
+    <quantity_in_stock>508</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -11360,7 +11360,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>376</quantity_in_stock>
+    <quantity_in_stock>375</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-95297631944767_+5cfef48f15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-54996011176490_+c6ee6f1754.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-83959021540328_+2ae795337d.png</picture>
@@ -11616,7 +11616,7 @@
     <price>779</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/39/28290747711451_+40ccd82ccd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/39/73432346927187_+05ef555af9.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/39/34509970070550_+f9f297669f.jpg</picture>
@@ -14020,7 +14020,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>92</quantity_in_stock>
+    <quantity_in_stock>91</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-40006791030374_+70af892265.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-53025286056687_+1951527688.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-18390958336987_+9af9d53221.jpg</picture>
@@ -14289,7 +14289,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>30</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-49813362121315_+5e3afd1c88.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-53068037879304_+4fb9f905fe.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nabr-fiskars-sokira-tesljarska-fiskars-solid-a10-u-podarunok-machete-gerber-compact-clearpath-40714339446950_+4ec4d813d4.jpg</picture>
@@ -14329,7 +14329,7 @@
     <price>2299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>32</quantity_in_stock>
+    <quantity_in_stock>31</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-98813696609886_+bcc7debb07.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-36316965543025_+ef947ffc3d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-95548040913480_+8959a11657.jpg</picture>
