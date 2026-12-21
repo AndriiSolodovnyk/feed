@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-20 23:12">
+<yml_catalog date="2026-12-21 04:40">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -717,7 +717,7 @@
     <price>1049</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/50/sekator-ploshchynnyi-fiskars-solid-m-p321-1057162-98393035338109_+022dbe4bcb.jpg</picture>
     <dimensions>
      <weight unit="kg">1.4</weight>
@@ -739,7 +739,7 @@
     <price>1777</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>204</quantity_in_stock>
+    <quantity_in_stock>203</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-69400811095303_+90e650892c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-48928306012836_+14ad4c1792.jpg</picture>
     <dimensions>
@@ -1886,7 +1886,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-45918477240956_+9c023ee19f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-64637580659607_+c9d384b787.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-98107994949241_+59af1d2273.jpeg</picture>
@@ -1914,7 +1914,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -3406,7 +3406,7 @@
     <price>3829</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-15329370515422_+82cb34b8ca.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-78490512956054_+0368de5cea.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-92676633369236_+58a6cd94f3.png</picture>
@@ -3943,7 +3943,7 @@
     <price>749</price>
     <currencyId>UAH</currencyId>
     <categoryId>1089</categoryId>
-    <quantity_in_stock>26</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/39/motyka-ergo-24999646370952_+081b7ba5a1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/39/motyka-ergo-11166873069109_+1358f6b6e4.png</picture>
     <dimensions>
@@ -4338,7 +4338,7 @@
     <price>2599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>141</quantity_in_stock>
+    <quantity_in_stock>140</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/sokyra-tesliarska-solid-a10hrabli-universalni-sadovi-solid-84273655246079_+3fca3c9436.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/sokyra-tesliarska-solid-a10hrabli-universalni-sadovi-solid-95745089578268_+b05e883c1e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/sokyra-tesliarska-solid-a10hrabli-universalni-sadovi-solid-93445579682769_+91332d5eb2.png</picture>
@@ -4424,7 +4424,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>94</quantity_in_stock>
+    <quantity_in_stock>93</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -4505,7 +4505,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>77</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -4524,7 +4524,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>78</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4650,7 +4650,7 @@
     <price>2699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>41</quantity_in_stock>
+    <quantity_in_stock>44</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-86430322305283_+df1dfc80d4.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-74397449416003_+bfe4bd4b0c.jpg</picture>
     <vendorCode>1062828</vendorCode>
@@ -6068,20 +6068,6 @@
     <name_ua><![CDATA[Лопата мала Fiskars Ergonomic (1066714)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата мала Fiskars Ergonomic</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p> <p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата мала Fiskars Ergonomic   1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1066718" group_id="40464" available="true">
-    <url>https://fiskars-gratis.com.ua/lopata-sovkova-fiskars-solid-1066718/</url>
-    <price>1499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1087</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-sovkova-fiskars-solid-1066718-80839702278730_+dff016b9f1.jpg</picture>
-    <vendorCode>1066718</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description>
-    <name_ua><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1066717" group_id="41464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-z-zakruhlenym-lezom-fiskars-solid-metal-1066717/</url>
     <price>1499</price>
@@ -6103,7 +6089,7 @@
     <price>1599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857-60827354044679_+76077d9761.png</picture>
     <vendorCode>1079857</vendorCode>
     <vendor>Fiskars</vendor>
@@ -7859,6 +7845,20 @@
     <name_ua><![CDATA[Секатор площинний Fiskars Solid P121 (1057160)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Секатор площинний Fiskars Solid P121</span></strong></p> <p>Секатор для обрізки саду від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;ним обрізають кущі, троянди, виноград, малину, молоді гілки плодових дерев, квіти на зріз і зелень. Інструмент розрахований на регулярний догляд за садом і квітником протягом усього сезону.</p> <p><strong>Конструкція:</strong>&nbsp;працює однією рукою: після кожного стискання пружина розкриває леза, а фіксатор під великим пальцем закриває їх для зберігання. Механізм площинний: леза ковзають одне повз одне, як у ножиць, і залишають рівний зріз без пошкодження живої тканини, тому підходить для зелених гілок.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Секатор площинний Fiskars Solid P121   1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1066718" group_id="40464" available="">
+    <url>https://fiskars-gratis.com.ua/lopata-sovkova-fiskars-solid-1066718/</url>
+    <price>1499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1087</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-sovkova-fiskars-solid-1066718-80839702278730_+dff016b9f1.jpg</picture>
+    <vendorCode>1066718</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description>
+    <name_ua><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1057393" group_id="53464" available="">
     <url>https://fiskars-gratis.com.ua/lopata-avtomobilna-fiskars-x-series-dlia-prybyrannia-snihu-1057393/</url>
     <price>2199</price>
@@ -9023,7 +9023,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>776</quantity_in_stock>
+    <quantity_in_stock>775</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -9160,7 +9160,7 @@
     <price>2769</price>
     <currencyId>UAH</currencyId>
     <categoryId>1109</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/29/nozh-fyleinyi-gerber-controller-10-box-1028479-75087543853389_+a260073fec.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/nozh-fyleinyi-gerber-controller-10-box-1028479-96383691643150_+aae153e58f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/nozh-fyleinyi-gerber-controller-10-box-1028479-74624419866901_+f97edc041a.jpg</picture>
@@ -9253,7 +9253,7 @@
     <price>1769</price>
     <currencyId>UAH</currencyId>
     <categoryId>1188</categoryId>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>63</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-37897111840433_+b12075c5d6.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nszh-gerber-straightlace-modern-folding-box-1050247-63818970916456_+e1ee7f1663.jpg</picture>
     <dimensions>
@@ -11198,7 +11198,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>503</quantity_in_stock>
+    <quantity_in_stock>502</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -11226,7 +11226,7 @@
     <price>399</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nizh-fiskars-lifestyle-92564604568039_+4c8abe6a92.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nizh-fiskars-lifestyle-72227222820687_+47810f17c2.png</picture>
     <dimensions>
@@ -13928,7 +13928,7 @@
     <price>2349</price>
     <currencyId>UAH</currencyId>
     <categoryId>1140</categoryId>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-98473617143241_+adc1b77b39.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-85838455205821_+55ea0216db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/shtka-skrebok-teleskopchna-povorotna-fiskars-x-series-1078492-22270793508142_+aa6b1ae1b6.jpg</picture>
