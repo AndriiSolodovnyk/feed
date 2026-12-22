@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-21 21:31</date>
+    <date>2026-12-22 03:06</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -3305,7 +3305,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-73080738649830_+19bbf0a3a8.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-50307699464811_+9ed620f073.jpg</image>
             <priceRUAH>4999</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1003470</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -10064,7 +10064,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/36/29840084959474_+f2915d22f3.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/36/56993432813546_+0a155ec9a3.jpg</image>
             <priceRUAH>549</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1000816</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -15010,7 +15010,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/21/rizak-dlia-paperu-fiskars-recycled-surecut-1004639-15854303925953_+361e83649f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/21/rizak-dlia-paperu-fiskars-recycled-surecut-1004639-67562292403354_+5ad05120aa.jpg</image>
             <priceRUAH>1962</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1004639</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
