@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 23:43">
+<yml_catalog date="2026-12-23 05:17">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -269,11 +269,11 @@
         <param name="Код УКТ ЗЕД">7323930000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Сковороди / Сковороди Fiskars All Steel</param>
       </offer>
-      <offer id="1065627" available="true">
+      <offer id="1065627" available="false">
         <url>https://fiskars-gratis.com.ua/skovoroda-all-steel-pure-24-sm-matova/</url>
         <price>5255</price>
         <price_old>5745</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/16/skovoroda-all-steel-pure-24-sm-matova-91385514098853_+2331d84044.png</picture>
@@ -319,7 +319,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-all-steel-pure-28-sm-matova/</url>
         <price>4700</price>
         <price_old>5140</price_old>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/skovoroda-all-steel-pure-28-sm-matova-58181003871289_+1bc4ebae2a.png</picture>
@@ -738,7 +738,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-hard-face-28-sm/</url>
         <price>4099</price>
         <price_old>4480</price_old>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-19059564593433_+7a13d328b1.png</picture>
@@ -2213,10 +2213,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1013971" available="false">
+      <offer id="1013971" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-paraframe-ii-se-bl-1013971/</url>
         <price>1999</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>20</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/49/nizh-skladnyi-gerber-paraframe-ii-se-bl-1013971-43296075139700_+806ffe6722.jpg</picture>
@@ -2261,7 +2261,7 @@
       <offer id="1055363" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladnyi-gerber-flatiron-d2-micarta-1055363/</url>
         <price>3849</price>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>19</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/1/nizh-skladnyi-gerber-flatiron-d2-micarta-1055363-18526840873285_+372744b11b.jpg</picture>
@@ -2285,7 +2285,7 @@
       <offer id="1055364" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-skladanyi-gerber-asada-1055364/</url>
         <price>2999</price>
-        <stock_quantity>356</stock_quantity>
+        <stock_quantity>377</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/2/nizh-skladanyi-gerber-asada-1055364-84082465979075_+efe81a2cc8.jpg</picture>
@@ -2440,10 +2440,10 @@
         <param name="Код УКТ ЗЕД">8211920000</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1065586" available="false">
+      <offer id="1065586" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-dlia-chyshchennia-z-rukhomym-lezom-fiskrs-essential-6-sm-1065586/</url>
         <price>387</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>24</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/9/nizh-dlia-chyshchennia-z-rukhomym-lezom-fiskrs-essential-6-sm-1065586-91206989650470_+49fc39037f.jpg</picture>
@@ -2534,7 +2534,7 @@
       <offer id="1001319" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-fiskars-control-2-sht-1001319/</url>
         <price>699</price>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>21</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
@@ -2556,7 +2556,7 @@
       <offer id="1000773" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773/</url>
         <price>3999</price>
-        <stock_quantity>773</stock_quantity>
+        <stock_quantity>808</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
@@ -2783,7 +2783,7 @@
       <offer id="1067368" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-spire-ao-g10-eb/</url>
         <price>3849</price>
-        <stock_quantity>150</stock_quantity>
+        <stock_quantity>167</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/nizh-spire-ao-g10-eb-33080681909341_+f684d50843.jpg</picture>
@@ -2805,7 +2805,7 @@
       <offer id="1024632" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-paraframe-minivise/</url>
         <price>1899</price>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/nizh-paraframe-minivise-40057652861407_+441a2b911e.jpg</picture>
@@ -2823,10 +2823,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1013968" available="false">
+      <offer id="1013968" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-paraframe-i-se-bl/</url>
         <price>1499</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>38</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/38/nizh-paraframe-i-se-bl-42235987492715_+defc6da846.jpeg</picture>
@@ -2845,10 +2845,10 @@
         <param name="Код УКТ ЗЕД">8211930000</param>
         <param name="Категорія Хорошоп">GERBER / Ножі Gerber / Складні ножі Gerber</param>
       </offer>
-      <offer id="1013954" available="false">
+      <offer id="1013954" available="true">
         <url>https://fiskars-gratis.com.ua/nizh-paraframe-gerber-mini-fe-bl/</url>
         <price>749</price>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>34</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1010</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/39/nizh-paraframe-gerber-mini-fe-bl-12616963264447_+f5fdd06e8c.jpg</picture>
@@ -2870,7 +2870,7 @@
       <offer id="1075839" available="true">
         <url>https://fiskars-gratis.com.ua/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839/</url>
         <price>3596</price>
-        <stock_quantity>604</stock_quantity>
+        <stock_quantity>620</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskars-1075839-45127284275523_+cbe8c8c20e.jpg</picture>
@@ -3593,7 +3593,7 @@
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht/</url>
         <price>699</price>
         <price_old>1226</price_old>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/36/nabir-nozhiv-dlia-steiku-6sht-38883339442184_+b8691bf326.png</picture>
@@ -3608,11 +3608,11 @@
         <param name="Стан товару">Новий</param>
         <param name="Категорія Хорошоп">FISKARS / Посуд та кухонний інвентар Fiskars / Кухонні ножі</param>
       </offer>
-      <offer id="1062002" available="false">
+      <offer id="1062002" available="true">
         <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht-chervoni/</url>
         <price>699</price>
         <price_old>1226</price_old>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1005</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/nabir-nozhiv-dlia-steiku-6sht-chervoni-48969342318790_+d1016a8732.png</picture>
@@ -5258,7 +5258,7 @@
       <offer id="1064441" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441/</url>
         <price>1239</price>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>81</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/33/multytul-brelok-vidkryvachka-gerber-shardxl-topo-4l-1064441-74352534279192_+fa1939e922.jpg</picture>
@@ -5346,7 +5346,7 @@
       <offer id="1059852" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-pry-onyx-1059852/</url>
         <price>2389</price>
-        <stock_quantity>1319</stock_quantity>
+        <stock_quantity>1317</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/37/90122392842790_+e10528a910.png</picture>
@@ -5416,7 +5416,7 @@
       <offer id="1064399" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-armbar-scout4lblsonyx3-12-1064399/</url>
         <price>2389</price>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>96</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/39/multytul-gerber-armbar-scout4lblsonyx3-12-1064399-12929657414260_+8063c37daf.jpg</picture>
@@ -5483,7 +5483,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>28</stock_quantity>
+        <stock_quantity>24</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
@@ -5637,7 +5637,7 @@
         <url>https://fiskars-gratis.com.ua/pyla-gerber-gator-exchange-a-blade-1014028/</url>
         <price>899</price>
         <price_old>1499</price_old>
-        <stock_quantity>21</stock_quantity>
+        <stock_quantity>32</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1008</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/8/pyla-gerber-gator-exchange-a-blade-1014028-11267224789152_+686a1638f5.jpg</picture>
@@ -5662,7 +5662,7 @@
         <url>https://fiskars-gratis.com.ua/nizh-machete-versafix-pro-chervonyi/</url>
         <price>1999</price>
         <price_old>2499</price_old>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1008</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-machete-versafix-pro-chervonyi-67277923268865_+725595a8a7.png</picture>
@@ -5731,7 +5731,7 @@
       <offer id="1000788" available="true">
         <url>https://fiskars-gratis.com.ua/vydelka-fiskars-control-dlia-narizannia-1000788/</url>
         <price>499</price>
-        <stock_quantity>73</stock_quantity>
+        <stock_quantity>82</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/17/vydelka-fiskars-control-dlia-narizannia-1000788-56729349674686_+370c8c9851.jpg</picture>
@@ -5753,7 +5753,7 @@
         <url>https://fiskars-gratis.com.ua/vydelka-turystychna-gerber-devour-1028483/</url>
         <price>799</price>
         <price_old>1299</price_old>
-        <stock_quantity>163</stock_quantity>
+        <stock_quantity>299</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1013</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-42051246428676_+d33cdbe56a.jpg</picture>
@@ -5847,7 +5847,7 @@
       <offer id="1066431" available="true">
         <url>https://fiskars-gratis.com.ua/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30sm-1066431/</url>
         <price>5750</price>
-        <stock_quantity>254</stock_quantity>
+        <stock_quantity>312</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/13/koshyk-dlia-pryhotuvannia-na-paru-fiskars-norden-grill-30sm-1066431-11480062848910_+77d5d7c5c4.jpg</picture>
@@ -6457,7 +6457,7 @@
       <offer id="1065590" available="true">
         <url>https://fiskars-gratis.com.ua/penzlyk-essential/</url>
         <price>555</price>
-        <stock_quantity>115</stock_quantity>
+        <stock_quantity>315</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/32/81237683239159_+d0c8074cf2.png</picture>
@@ -7479,7 +7479,7 @@
       <offer id="1065598" available="true">
         <url>https://fiskars-gratis.com.ua/tochylo-dlia-nozhiv-fiskars-essential-1065598/</url>
         <price>1090</price>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/35/tochilo-dlja-nozhv-fiskars-essential-1065598-82677918056069_+282b8c523a.jpg</picture>
