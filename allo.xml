@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-24 00:00</date>
+    <date>2026-12-24 07:08</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -440,7 +440,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/30/21300699254584_+4582d99142.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/30/40772403128965_+3581c7c662.jpg</image>
             <priceRUAH>2399</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <guarantee type="manufacturer">300</guarantee>
             <param name="Артикул">1015619</param>
             <param name="Бренд">Fiskars</param>
@@ -1793,7 +1793,7 @@
             <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
             <image>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</image>
             <priceRUAH>899</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <guarantee type="manufacturer">60</guarantee>
             <param name="Артикул">1014775</param>
             <param name="Бренд">Fiskars</param>
@@ -3271,7 +3271,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-62157834745424_+9fba1cf618.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-23794607492108_+48713953d6.jpg</image>
             <priceRUAH>2299</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1052526</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -3305,7 +3305,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-73080738649830_+19bbf0a3a8.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/15/skreper-dlja-sngu-fiskars-snowxpert-1003470-50307699464811_+9ed620f073.jpg</image>
             <priceRUAH>4999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1003470</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -9661,7 +9661,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-33346696133632_+ed58d30383.png</image>
             <priceRUAH>499</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1000813</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -12177,7 +12177,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-59773648676706_+2fb1d4a363.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-18670644062765_+637154204d.png</image>
             <priceRUAH>999</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1023492105983</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -12263,7 +12263,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/50/hrabli-velyki-dlia-lystia-m-pomaranchevilopata-sadova-klasychna-fiskars-fsc-57457478642295_+7143d938ca.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/50/hrabli-velyki-dlia-lystia-m-pomaranchevilopata-sadova-klasychna-fiskars-fsc-67974577226363_+4bac309486.png</image>
             <priceRUAH>1499</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1023492107192</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -20068,7 +20068,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/15/nizh-machete-versafix-pro-chervonyi-78220498340357_+990d1d8f34.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/15/nizh-machete-versafix-pro-chervonyi-89722054605527_+4aec571f35.png</image>
             <priceRUAH>1999</priceRUAH>
-            <stock>В наявності</stock>
+            <stock>Немає в наявності</stock>
             <param name="Артикул">1052025</param>
             <param name="Бренд">Gerber</param>
             <param name="Оригінальність">Оригінал</param>

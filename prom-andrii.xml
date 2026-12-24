@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 00:00">
+<yml_catalog date="2026-12-24 07:08">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -446,7 +446,7 @@
     <price>3599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>43</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/sokyra-kolun-solid-a18-32816859905940_+d9511c6405.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/41650360493183_+e16acac9d5.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/sokyra-kolun-solid-a18-32081552193963_+eed79a03b8.jpg</picture>
@@ -472,7 +472,7 @@
     <price>4499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>60</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/sokyra-kolun-m-kh17-63188316463397_+759234e14d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/93618919334182_+9ab6bdbbfa.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/65390895060692_+a2180c4aa5.jpg</picture>
@@ -561,12 +561,34 @@
     <description_ua><![CDATA[<p data-end="346" data-start="0"><span style="font-size:18px;"><strong data-end="54" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Ножиці для кущів Fiskars SingleStep HS22 1001433</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501147301)</span> &mdash; ручний садовий інструмент для обрізання й формування чагарників, живоплоту та декоративних рослин на присадибних ділянках. Використовуються для зрізання сухих і живих гілок малого та середнього діаметру, проріджування кущів, підтримки форми насаджень і догляду за садовими зеленими зонами.</span></p> <p data-end="528" data-start="348"><span style="font-size:18px;"><strong data-end="364" data-start="348">Призначення:</strong></span><span style="font-size:14px;"> підходять для регулярного догляду за кущовими рослинами, живоплотами, плодовими чагарниками та декоративними насадженнями, де потрібні точні і контрольовані зрізи.</span></p> <p data-end="729" data-start="530"><span style="font-size:18px;"><strong data-end="546" data-start="530">Конструкція:</strong> </span><span style="font-size:14px;">ножиці оснащені ріжучими лезами і ручками оптимальної довжини для ефективного захоплення гілок. Ергономічний дизайн руків&rsquo;я забезпечує комфорт під час тривалого ручного використання.</span></p> <p data-end="918" data-start="731"><span style="font-size:18px;"><strong data-end="745" data-start="731">Матеріали:</strong></span><span style="font-size:14px;"> ріжучі леза виготовлені зі сталі, стійкої до корозії та зношування, що підтримує якість зрізу при регулярних роботах. Руків&rsquo;я адаптоване для зручного утримання інструмента.</span></p> <p data-end="1089" data-is-last-node="" data-is-only-node="" data-start="920"><span style="font-size:18px;"><strong data-end="936" data-start="920">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії SingleStep бренду Fiskars та призначений для систематичного догляду за кущовими насадженнями.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
+<offer id="1014775" group_id="1464" available="true">
+    <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
+    <oldprice>1800</oldprice>
+    <price>899</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>2</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
+    <dimensions>
+     <weight unit="kg">2.1</weight>
+     <width unit="cm">25</width>
+     <height unit="cm">12</height>
+     <length unit="cm">130</length>
+    </dimensions>
+    <vendorCode>1014775</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name>
+    <description><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description>
+    <name_ua><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name_ua>
+    <description_ua><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description_ua>
+    <param name="Гарантия">60 мес.</param>
+   </offer>
 <offer id="1070715" group_id="1465" available="true">
     <url>https://fiskars-gratis.com.ua/vyla-sadovi-white/</url>
     <price>1899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>253</quantity_in_stock>
+    <quantity_in_stock>247</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/vyla-sadovi-white-62686653962191_+c46fc2327b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/vyla-sadovi-white-60988540014067_+db5cb4a77e.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/vyla-sadovi-white-66385483801039_+784208e76a.jpg</picture>
@@ -897,7 +919,7 @@
     <price>1949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>37</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nizh-skladanyi-fiskars-carbonmax-1061193-67692062142256_+1f8cb32340.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nizh-skladanyi-fiskars-carbonmax-1061193-89970678101857_+272ad4fb94.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nizh-skladanyi-fiskars-carbonmax-1061193-72791732924194_+c5498e5760.jpg</picture>
@@ -942,7 +964,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>152</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-38969493694733_+aa39636bec.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-zahalnoho-pryznachennia-k40-fiskars-1001622-47422005984420_+b641539286.jpg</picture>
     <dimensions>
@@ -1678,7 +1700,7 @@
     <price>2618</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>302</quantity_in_stock>
+    <quantity_in_stock>304</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/skovoroda-fiskars-375-anniversary-24cm-1075041-78701288961717_+2ec1bcddae.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/skovoroda-fiskars-375-anniversary-24cm-1075041-39386612873535_+461253fa59.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/skovoroda-fiskars-375-anniversary-24cm-1075041-36178488189768_+d73d30e555.jpg</picture>
@@ -1758,7 +1780,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>66</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/multytul-gerber-lockdown-slim16lbox-podarunok-nizh-skladanyi-asada-34372247253003_+ebdca2ede6.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/multytul-gerber-lockdown-slim16lbox-podarunok-nizh-skladanyi-asada-28905027618080_+ba64589e8d.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/multytul-gerber-lockdown-slim16lbox-podarunok-nizh-skladanyi-asada-16554531833629_+9ca454d4b2.jpeg</picture>
@@ -1828,7 +1850,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -1856,7 +1878,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>75</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-16028398386274_+568d7120db.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-12895555606171_+5bcd1c3abd.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/sokyra-tesliarskafiskars-solid-a10-podarunok-multytul-gerber-lockdown-slim16lbox-66553987141464_+d2c4756d63.jpeg</picture>
@@ -1884,7 +1906,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>64</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-44325887308020_+d71bbb92bb.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-88421065593005_+58bcdf33ca.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/pylka-sadova-ruchna-fiskars-solid-sw-16-podarunok-multytul-gerber-lockdown-slim16lbox-58814037023767_+fb062cce33.jpeg</picture>
@@ -1941,7 +1963,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>34</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -2212,7 +2234,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>77</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-53859063065044_+b45e38e5f1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-93548410822903_+accd02aa20.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/nozhytsi-dlia-kushchiv-fiskars-white-hs53-1026931-podarunok-nozhytsi-dlia-travy-fiskars-white-gs41-1026917-65393682270740_+57e1726ea8.png</picture>
@@ -2327,7 +2349,7 @@
     <price>1799</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>76</quantity_in_stock>
+    <quantity_in_stock>66</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/lopata-sovkova-z-derevianoiu-ruchkoiu-fiskars-solid-1066724-51685020203657_+77bbc8ded3.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/lopata-sovkova-z-derevianoiu-ruchkoiu-fiskars-solid-1066724-14252051296561_+a1cf4eb549.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/lopata-sovkova-z-derevianoiu-ruchkoiu-fiskars-solid-1066724-50697531899173_+b23ca83663.jpg</picture>
@@ -2418,7 +2440,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1125</categoryId>
-    <quantity_in_stock>71</quantity_in_stock>
+    <quantity_in_stock>68</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/sekator-fiskars-softgrip-m-1024711-33272296243147_+9fe0140605.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/sekator-fiskars-softgrip-m-1024711-13785399709375_+46b8962db4.jpg</picture>
     <dimensions>
@@ -2545,7 +2567,7 @@
     <price>2300</price>
     <currencyId>UAH</currencyId>
     <categoryId>1087</categoryId>
-    <quantity_in_stock>59</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/44/lopata-sadova-klasychna-fiskars-fsc-1071929-72768843280182_+68cf3ee8c9.jpg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -2565,7 +2587,7 @@
     <price>2300</price>
     <currencyId>UAH</currencyId>
     <categoryId>1087</categoryId>
-    <quantity_in_stock>120</quantity_in_stock>
+    <quantity_in_stock>112</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/lopata-chorna-sovkova-t-grip-fsc-fiskars-1073725-65375117345304_+ee1bc9d716.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/lopata-chorna-sovkova-t-grip-fsc-fiskars-1073725-63401609339578_+c76fb68f75.jpeg</picture>
     <dimensions>
@@ -2586,7 +2608,7 @@
     <price>1469</price>
     <currencyId>UAH</currencyId>
     <categoryId>1132</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/hrabli-sadovi-ergonomic-1004809-68529857771138_+ff8f5607ad.jpeg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -3024,7 +3046,7 @@
     <price>18700</price>
     <currencyId>UAH</currencyId>
     <categoryId>1120</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-43808043525920_+a58444696a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-51337791712519_+130a721fd2.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/tomahavk-25956959800794_+b697e02de1.png</picture>
@@ -3224,7 +3246,7 @@
     <price>5030</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-13664419520656_+3205aa32ac.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-92635799794901_+a559ce89dd.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/skovoroda-chavunna-folken-28-sm-59600106578551_+606f5d32ab.png</picture>
@@ -3411,7 +3433,7 @@
     <price>4099</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-19059564593433_+7a13d328b1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-74527986892270_+433ac5bc11.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-53417714881185_+ed2152bfa7.png</picture>
@@ -3805,6 +3827,30 @@
     <name_ua><![CDATA[Ножиці садові CLASSIC 18 см (1000555)]]></name_ua>
     <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці садові CLASSIC 18 см 1000555</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501110305)</span> &mdash; компактний та універсальний ручний інструмент для точного різання та підрізання різноманітних матеріалів у саду, теплиці й домашньому господарстві. Завдяки класичній ергономічній формі та гострим лезам інструмент забезпечує акуратний зріз без пошкодження рослин.</p> <p><b data-index-in-node="318" data-path-to-node="0">Призначення:</b>&nbsp;призначені для обрізки квітів, збирання врожаю, зрізання зелені, трав, тонких пагонів, а також для побутових завдань &mdash; розрізання мотузок, паперу, плівки, картону та упаковки.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;короткі міцні леза із закругленими кінчиками гарантують безпеку та високу точність у роботі. Ергономічні кільця рукоятки розроблені з урахуванням природного положення пальців, що забезпечує надійний хват і повний контроль над кожним рухом.&nbsp;<b data-index-in-node="760" data-path-to-node="0">Матеріали:</b>леза виготовлені з якісної нержавіючої сталі високої твердості, стійкої до корозії та зношування. Рукоятки виконані з ударостійкого та гігієнічного пластику яскраво-оранжевого кольору.&nbsp;</p> <p><b data-index-in-node="956" data-path-to-node="0">Особливості:</b>&nbsp;леза тривалий час зберігають гостроту та легко очищуються від залишків рослинного соку. Яскрава фірмова рукоятка полегшує пошук інструмента серед трави чи іншого садового інвентарю. Ножиці підходять для використання як правою, так і лівою рукою.&nbsp;</p> <p><b data-index-in-node="1215" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці садові CLASSIC 18 см (1000555) &mdash; 1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1000813" group_id="29487" available="true">
+    <url>https://fiskars-gratis.com.ua/nozhytsi-manikiurni-vyhnuti/</url>
+    <oldprice>1036</oldprice>
+    <price>499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>156333769</categoryId>
+    <quantity_in_stock>1</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-80284227185116_+5d48223f65.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-98640353625094_+2102b2bd66.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-33346696133632_+ed58d30383.png</picture>
+    <dimensions>
+     <weight unit="kg">0.6</weight>
+     <width unit="cm">15</width>
+     <height unit="cm">8</height>
+     <length unit="cm">30</length>
+    </dimensions>
+    <vendorCode>1000813</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name>
+    <description><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description>
+    <name_ua><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name_ua>
+    <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1002934" group_id="30487" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-klasychni-manikiurni-fiskars/</url>
     <oldprice>1036</oldprice>
@@ -3877,7 +3923,7 @@
     <price>1899</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/44961854277721_+95f6f3ec2d.png</picture>
     <dimensions>
      <weight unit="kg">0.4</weight>
@@ -4083,7 +4129,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>109</quantity_in_stock>
+    <quantity_in_stock>108</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-amerikanka-fiskars-prima-chorna-fsc-63892120625183_+8ec96e5b25.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-amerikanka-fiskars-prima-chorna-fsc-66619962410838_+07a8bec94b.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-amerikanka-fiskars-prima-chorna-fsc-61629008869605_+6c99f0914d.png</picture>
@@ -4109,7 +4155,7 @@
     <price>599</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>871</quantity_in_stock>
+    <quantity_in_stock>870</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-17131597943110_+167e84e65d.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-94903583528626_+4e4f781015.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/lopata-fiskars-sovkova-klasychna-fsc-81496573318508_+2bea131b87.png</picture>
@@ -4275,7 +4321,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>39</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-54600437581112_+6989279292.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-36793640419421_+e06a9430ef.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-98767789810734_+02ea94fc3a.png</picture>
@@ -4296,7 +4342,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-66856692547031_+f0de17be15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-52724028681852_+f6ef372b50.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-26853019685921_+84c62f42b9.png</picture>
@@ -4356,7 +4402,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>75</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-93811543123555_+dcc34866af.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-18806713970439_+f0faf0f462.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/sokyra-kolun-solid-a18-multytul-lockdown-slim16lbox-84903176269918_+dd17e2ea21.png</picture>
@@ -4379,7 +4425,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>54</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-34700090871095_+ab46608c96.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-15365417385023_+a0255b34ae.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/sokyra-kolun-solid-a18vyla-sadovi-white-51419633299471_+ec55a9ae11.png</picture>
@@ -4402,7 +4448,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>76</quantity_in_stock>
+    <quantity_in_stock>70</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -4424,7 +4470,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/sokyra-kolun-solid-a18lopata-sadova-klasychna-fiskars-fsc-29797010726143_+c191274e9a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/sokyra-kolun-solid-a18lopata-sadova-klasychna-fiskars-fsc-61809092785125_+b196cf6157.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/sokyra-kolun-solid-a18lopata-sadova-klasychna-fiskars-fsc-21812705429517_+7b1c884e43.png</picture>
@@ -4465,7 +4511,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-84247034469713_+a44b8ba605.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-37842163366507_+3cb25e370f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc-81674711878161_+559bebfbe0.png</picture>
@@ -4483,7 +4529,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>65</quantity_in_stock>
+    <quantity_in_stock>64</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -4502,7 +4548,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>76</quantity_in_stock>
+    <quantity_in_stock>73</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4628,7 +4674,7 @@
     <price>2699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>43</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-86430322305283_+df1dfc80d4.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-74397449416003_+bfe4bd4b0c.jpg</picture>
     <vendorCode>1062828</vendorCode>
@@ -4657,7 +4703,7 @@
     <price>2040</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nozhic-bagatofunkconaln-fiskars-cutsmore-1000809-62593587358853_+b0142ca725.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nozhic-bagatofunkconaln-fiskars-cutsmore-1000809-89598002546874_+e1fa99b300.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/nozhic-bagatofunkconaln-fiskars-cutsmore-1000809-64186325092715_+710fce1a2c.jpg</picture>
@@ -4865,7 +4911,7 @@
     <price>1477</price>
     <currencyId>UAH</currencyId>
     <categoryId>1090</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/49/31534919144248_+750d39b97f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/49/61509729754395_+7be3c6bd3d.jpg</picture>
     <vendorCode>1071305</vendorCode>
@@ -6192,21 +6238,6 @@
     <name_ua><![CDATA[Лопата для автомобіля полегшена Fiskars Snow Light (1000740)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для автомобіля полегшена Fiskars Snow Light</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для автомобіля полегшена Fiskars Snow Light &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
-<offer id="1052526" group_id="59464" available="true">
-    <url>https://fiskars-gratis.com.ua/skrebok-dlia-snihu-fiskars-solid-1052526/</url>
-    <price>2299</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-62157834745424_+9fba1cf618.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-23794607492108_+48713953d6.jpg</picture>
-    <vendorCode>1052526</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
 <offer id="1057178" group_id="58464" available="true">
     <url>https://fiskars-gratis.com.ua/skreper-dlia-snihu-fiskars-x-series-1057178/</url>
     <price>3299</price>
@@ -6258,7 +6289,7 @@
     <price>8699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/14/skreper-volokusha-dlja-pribirannja-sngu-fiskarsfessional-1001631-64706363296125_+f9088d1052.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/14/skreper-volokusha-dlja-pribirannja-sngu-fiskarsfessional-1001631-92653519406532_+a08adc1f89.jpg</picture>
     <vendorCode>1001631</vendorCode>
@@ -7347,28 +7378,6 @@
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Сокира-колун Fiskars L X21</span></strong></p> <p><span>&nbsp;призначена для ефективного розколювання деревини середнього та великого розміру під час заготівлі дров, господарських робіт або використання на природі. Інструмент допомагає швидко розколювати колоди, підготовлювати паливо для опалення та очищати деревину від сучків.</span></p> <p><span><strong>Призначення.</strong>&nbsp;Модель оптимально підходить для розколювання колод середнього діаметра та великих дерев&#39;яних заготовок. Геометрія леза забезпечує ефективне розділення волокон деревини, що сприяє продуктивній роботі.</span></p> <p><span><strong>Конструкція.</strong>&nbsp;Клиноподібне лезо легко входить у деревину та допомагає швидше розколювати колоди. Подовжене руків&#39;я забезпечує більшу силу замаху, а збалансована конструкція сприяє кращому контролю інструмента під час роботи.</span></p> <p><span><strong>Матеріали.</strong>&nbsp;Робоча частина виготовлена з міцної сталі, стійкої до ударних навантажень і зношування. Руків&#39;я забезпечує надійний хват і розраховане на регулярне використання. До комплекту входить пластиковий захисний чохол для безпечного зберігання та транспортування.</span></p> <p><span><strong>Особливості.</strong>&nbsp;Сокира-колун належить до серії L від Fiskars і призначена для регулярної заготівлі дров та розколювання деревини середнього діаметра.</span></p> <p><span><strong>Важливо.</strong>&nbsp;Ефективність роботи залежить від типу, вологості та структури деревини, а також від правильної техніки використання інструмента.</span></p>]]></description_ua>
     <param name="Гарантия">300 мес.</param>
    </offer>
-<offer id="1014775" group_id="1464" available="">
-    <url>https://fiskars-gratis.com.ua/lopata-shtykova-classicpro-chervona/</url>
-    <oldprice>1800</oldprice>
-    <price>899</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
-    <dimensions>
-     <weight unit="kg">2.1</weight>
-     <width unit="cm">25</width>
-     <height unit="cm">12</height>
-     <length unit="cm">130</length>
-    </dimensions>
-    <vendorCode>1014775</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name>
-    <description><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description>
-    <name_ua><![CDATA[Лопата штикова Fiskars ClassicPro червона (1014775)]]></name_ua>
-    <description_ua><![CDATA[<article data-scroll-anchor="true" data-testid="conversation-turn-2" data-turn="assistant" data-turn-id="77a91342-1b96-4d94-b8f7-f800d3095973" dir="auto" tabindex="-1"><p data-end="304" data-start="0"><span style="font-size:18px;"><strong data-end="55" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Лопата штикова Fiskars ClassicPro червона 1014775</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501327611)</span> &mdash; ручний інструмент для виконання земельних робіт із ґрунтом підвищеної щільності на присадибних ділянках та в господарських зонах. Використовується для перекопування землі, підготовки посадкових ям, зняття дерну, формування траншей і країв грядок.</span></p> <p data-end="469" data-start="306"><span style="font-size:18px;"><strong data-end="322" data-start="306">Призначення:</strong> </span><span style="font-size:14px;">підходить для обробки цілинного та ущільненого ґрунту, садово-городніх робіт, будівельних і ландшафтних задач, де потрібне точне заглиблення леза.</span></p> <p data-end="704" data-start="471"><span style="font-size:18px;"><strong data-end="487" data-start="471">Конструкція:</strong></span><span style="font-size:14px;"> штикова форма полотна з прямим ріжучим краєм забезпечує ефективне проникнення в ґрунт. Держак оптимальної довжини дозволяє працювати у стійкому вертикальному положенні. Конструкція розрахована на значні навантаження.</span></p> <p data-end="854" data-start="706"><span style="font-size:18px;"><strong data-end="720" data-start="706">Матеріали:</strong> </span><span style="font-size:14px;">робоча частина виготовлена з міцної сталі, стійкої до вигину та зношування. Держак пристосований для інтенсивної ручної експлуатації.</span></p> <p data-end="1044" data-is-last-node="" data-is-only-node="" data-start="856"><span style="font-size:18px;"><strong data-end="872" data-start="856">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії ClassicPro бренду Fiskars та призначений для систематичних земляних робіт у побутових і напівпрофесійних умовах.</span></p> </article>]]></description_ua>
-    <param name="Гарантия">60 мес.</param>
-   </offer>
 <offer id="1026680" group_id="1476" available="">
     <url>https://fiskars-gratis.com.ua/kotushka-zi-shlanhom-fiskars-waterwheel-s-1026680/</url>
     <oldprice>3499</oldprice>
@@ -7600,30 +7609,6 @@
     <description><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Вила садові Solid 1003458</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501334237)</span> &mdash; надійний і довговічний садово-городній інструмент, призначений для перекопування ґрунту, розпушування та переміщення органічних матеріалів. Ергономічна конструкція знижує навантаження на спину та плечі, роблячи тривалу роботу в саду більш комфортною.&nbsp;</p> <p><b data-index-in-node="296" data-path-to-node="0">Призначення:</b>використовуються для перекопування важкого та кам&rsquo;янистого ґрунту, аерації землі, збирання коренеплодів, а також для переміщення компосту, сіна, трави й бур&rsquo;янів на садових і присадибних ділянках.&nbsp;</p> <p><b data-index-in-node="506" data-path-to-node="0">Конструкція:</b>&nbsp;міцні загартовані зубці легко працюють з ґрунтом , не згинаючись під навантаженням. Держак розташований під оптимальним кутом до робочої частини для зменшення втоми м&#39;язів. D-подібна рукоятка забезпечує зручне захоплення як голою рукою, так і в рукавиці.&nbsp;</p> <p><b data-index-in-node="773" data-path-to-node="0">Матеріали:</b>&nbsp;робоча частина та держак виготовлені з якісної загартованої сталі із захисним антикорозійним покриттям. D-подібна ручка виконана з міцного пластику.</p> <p><b data-index-in-node="933" data-path-to-node="0">Особливості:</b>&nbsp;міцне зварне з&#39;єднання між лезом і сталевим держаком гарантує високу надійність при інтенсивній експлуатації. Гострі зубці полегшують роботу з щільним ґрунтом, а D-подібна рукоятка запобігає прокручуванню інструмента в руці.&nbsp;</p> <p><b data-index-in-node="1171" data-path-to-node="0">Комплектація:</b>&nbsp;вила садові Solid (1003458) &mdash; 1 шт.</p>]]></description>
     <name_ua><![CDATA[Вила садові Solid (1003458)]]></name_ua>
     <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Вила садові Solid 1003458</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501334237)</span> &mdash; надійний і довговічний садово-городній інструмент, призначений для перекопування ґрунту, розпушування та переміщення органічних матеріалів. Ергономічна конструкція знижує навантаження на спину та плечі, роблячи тривалу роботу в саду більш комфортною.&nbsp;</p> <p><b data-index-in-node="296" data-path-to-node="0">Призначення:</b>використовуються для перекопування важкого та кам&rsquo;янистого ґрунту, аерації землі, збирання коренеплодів, а також для переміщення компосту, сіна, трави й бур&rsquo;янів на садових і присадибних ділянках.&nbsp;</p> <p><b data-index-in-node="506" data-path-to-node="0">Конструкція:</b>&nbsp;міцні загартовані зубці легко працюють з ґрунтом , не згинаючись під навантаженням. Держак розташований під оптимальним кутом до робочої частини для зменшення втоми м&#39;язів. D-подібна рукоятка забезпечує зручне захоплення як голою рукою, так і в рукавиці.&nbsp;</p> <p><b data-index-in-node="773" data-path-to-node="0">Матеріали:</b>&nbsp;робоча частина та держак виготовлені з якісної загартованої сталі із захисним антикорозійним покриттям. D-подібна ручка виконана з міцного пластику.</p> <p><b data-index-in-node="933" data-path-to-node="0">Особливості:</b>&nbsp;міцне зварне з&#39;єднання між лезом і сталевим держаком гарантує високу надійність при інтенсивній експлуатації. Гострі зубці полегшують роботу з щільним ґрунтом, а D-подібна рукоятка запобігає прокручуванню інструмента в руці.&nbsp;</p> <p><b data-index-in-node="1171" data-path-to-node="0">Комплектація:</b>&nbsp;вила садові Solid (1003458) &mdash; 1 шт.</p>]]></description_ua>
-   </offer>
-<offer id="1000813" group_id="29487" available="">
-    <url>https://fiskars-gratis.com.ua/nozhytsi-manikiurni-vyhnuti/</url>
-    <oldprice>1036</oldprice>
-    <price>499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-80284227185116_+5d48223f65.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-98640353625094_+2102b2bd66.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-46190392568213_+47bceb5b7b.png</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-manikiurni-vyhnuti-33346696133632_+ed58d30383.png</picture>
-    <dimensions>
-     <weight unit="kg">0.6</weight>
-     <width unit="cm">15</width>
-     <height unit="cm">8</height>
-     <length unit="cm">30</length>
-    </dimensions>
-    <vendorCode>1000813</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name>
-    <description><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description>
-    <name_ua><![CDATA[Ножиці манікюрні вигнуті (1000813)]]></name_ua>
-    <description_ua><![CDATA[<p><b data-index-in-node="15" data-path-to-node="0"></b><strong><span style="font-size:18px;">Ножиці манікюрні вигнуті 1000813</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501980878)</span> &mdash; витончений та точний інструмент для акуратного догляду за нігтями й кутикулою. Завдяки класичному ергономічному дизайну та загнутим лезам інструмент забезпечує максимально точний, плавний і безпечний зріз за контуром нігтя.</p> <p><b data-index-in-node="298" data-path-to-node="0">Призначення:</b>&nbsp;використовуються для манікюру та педикюру, точного підрізання нігтів, видалення кутикули, заусенців, а також для дрібних косметологічних та гігієнічних процедур у домашніх умовах або в подорожах.&nbsp;</p> <p><b data-index-in-node="507" data-path-to-node="0">Конструкція:</b>&nbsp;загнуті тонесенькі леза повторюють природну форму нігтьової пластини, що запобігає розшаруванню та пошкодженню шкіри. Ергономічні кільця рукоятки розроблені для комфортного контролю рухів і надійної фіксації в пальцях.</p> <p><b data-index-in-node="739" data-path-to-node="0">Матеріали:</b>&nbsp;леза виготовлені з високоякісної нержавіючої сталі високої твердості (HRC 57), стійкої до корозії та зношування. Рукоятки виконані з ударостійкого, гігієнічного пластику фірмового оранжевого кольору.</p> <p><b data-index-in-node="950" data-path-to-node="0">Особливості:</b>&nbsp;прецизійне заточення лез гарантує довговічну гостроту та чистий зріз без заломлювання. Легкі та компактні ножиці зручні у догляді, підходять для стерилізації та дезінфекції, а також легко поміщаються в будь-яку косметичку.&nbsp;</p> <p><b data-index-in-node="1186" data-path-to-node="0">Комплектація:</b>&nbsp;ножиці манікюрні вигнуті Fiskars Classic 10 см (1000813) &mdash; 1 шт.</p>]]></description_ua>
    </offer>
 <offer id="1015617" group_id="29460" available="">
     <url>https://fiskars-gratis.com.ua/sokyra-turystychna-xxs-x5/</url>
@@ -7872,6 +7857,21 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу автомобільна Fiskars Fius</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу автомобільна Fiskars Fius &mdash; 1 шт.</p>  ]]></description>
     <name_ua><![CDATA[Лопата для снігу автомобільна Fiskars Fius (1079857)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата для снігу автомобільна Fiskars Fius</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата для снігу автомобільна Fiskars Fius &mdash; 1 шт.</p>  ]]></description_ua>
+   </offer>
+<offer id="1052526" group_id="59464" available="">
+    <url>https://fiskars-gratis.com.ua/skrebok-dlia-snihu-fiskars-solid-1052526/</url>
+    <price>2299</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1200</categoryId>
+    <quantity_in_stock>0</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-62157834745424_+9fba1cf618.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/10/skrebok-dlja-sngu-fiskars-solid-1052526-23794607492108_+48713953d6.jpg</picture>
+    <vendorCode>1052526</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description>
+    <name_ua><![CDATA[Скребок для снігу Fiskars Solid (1052526)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Скребок для снігу Fiskars Solid</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Скребок для снігу Fiskars Solid &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1000601" group_id="1490" available="true">
     <url>https://fiskars-gratis.com.ua/tochylo-dlia-sokyr-ta-nozhiv-xsharp/</url>
@@ -8555,7 +8555,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>72</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -8851,7 +8851,7 @@
     <price>568</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>55</quantity_in_stock>
+    <quantity_in_stock>53</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-91647425061699_+efb38d53f1.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-73465714108127_+1ba4af3b5a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/nizh-dlia-chyshchennia-z-poperechnym-lezom-fiskars-essential-1065599-35122456426225_+4bd9306169.jpg</picture>
@@ -8986,7 +8986,7 @@
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-80276608406322_+d89ee1affc.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/nabir-nozhiv-fiskars-control-2-sht-1001319-56203335779112_+b9f714d8a3.jpg</picture>
     <dimensions>
@@ -9661,7 +9661,7 @@
     <price>9999</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>26</quantity_in_stock>
+    <quantity_in_stock>28</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/sekator-akumuliatornyi-fiskars-epruner-m-bypassi-z-vbudovanym-akumuliatorom-8v-4-4ah-1082297-33665381691237_+f8640934ac.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/sekator-akumuliatornyi-fiskars-epruner-m-bypassi-z-vbudovanym-akumuliatorom-8v-4-4ah-1082297-71495293473480_+29081396f5.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/sekator-akumuliatornyi-fiskars-epruner-m-bypassi-z-vbudovanym-akumuliatorom-8v-4-4ah-1082297-84160697752622_+9ebb1b0aef.jpg</picture>
@@ -11183,7 +11183,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>510</quantity_in_stock>
+    <quantity_in_stock>509</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -11345,7 +11345,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>375</quantity_in_stock>
+    <quantity_in_stock>374</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-95297631944767_+5cfef48f15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-54996011176490_+c6ee6f1754.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-83959021540328_+2ae795337d.png</picture>
@@ -13989,7 +13989,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>74</quantity_in_stock>
+    <quantity_in_stock>68</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-40006791030374_+70af892265.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-53025286056687_+1951527688.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-18390958336987_+9af9d53221.jpg</picture>
@@ -14042,7 +14042,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>60</quantity_in_stock>
+    <quantity_in_stock>54</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/43486539543327_+ee3060134d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/44431144415286_+30b7e1e7bd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/30974332225551_+2e4fe313a3.jpg</picture>
@@ -14298,7 +14298,7 @@
     <price>2299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-98813696609886_+bcc7debb07.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-36316965543025_+ef947ffc3d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabr-fiskars-suchkorz-teleskopchniy-fiskars-solid-l13-u-podarunok-machete-gerber-compact-clearpath-95548040913480_+8959a11657.jpg</picture>
