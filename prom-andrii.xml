@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 02:14">
+<yml_catalog date="2026-12-25 09:59">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -544,7 +544,7 @@
     <price>2199</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-dlia-kushchiv-singlestep-hs22-91351692354029_+46d7768a8b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-dlia-kushchiv-singlestep-hs22-63454915878333_+eb5770e006.jpg</picture>
     <dimensions>
@@ -567,7 +567,7 @@
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/23/lopata-shtykova-classicpro-chervona-99454331482890_+9871f6dc32.jpeg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -634,7 +634,7 @@
     <price>1069</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-dlia-sina-ergocomfort-90489817686205_+145949ee90.png</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -811,7 +811,7 @@
     <price>1600</price>
     <currencyId>UAH</currencyId>
     <categoryId>1087</categoryId>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/lopata-zahostrena-fiskars-classicpro-chervona-fsc-1014776-62107306863773_+98e9bf6697.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/lopata-zahostrena-fiskars-classicpro-chervona-fsc-1014776-54242592592424_+40757a092e.jpeg</picture>
     <dimensions>
@@ -1156,7 +1156,7 @@
     <price>1699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/nabir-fiskars-mitla-dvorova-m-hrabli-solid-1056927-82433085609314_+55060e055c.jpg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -1516,7 +1516,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>45</quantity_in_stock>
+    <quantity_in_stock>44</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/sokyra-tesliarska-fiskars-solid-a10-nozhytsi-dlia-travy-white-gs41-88435114741861_+9c4c08ab23.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/sokyra-tesliarska-fiskars-solid-a10-nozhytsi-dlia-travy-white-gs41-44005167879463_+6a0bf1d6d9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/sokyra-tesliarska-fiskars-solid-a10-nozhytsi-dlia-travy-white-gs41-67149383609073_+5f5c33b4be.jpg</picture>
@@ -1656,7 +1656,7 @@
     <price>2300</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/skovoroda-fiskars-steel-28-sm-1059096-91628952092943_+c6ceebf7e4.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/skovoroda-fiskars-steel-28-sm-1059096-69073930909240_+b9cf4aff94.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/skovoroda-fiskars-steel-28-sm-1059096-23524419194146_+a22fd94b93.jpeg</picture>
@@ -1719,6 +1719,35 @@
     <description_ua><![CDATA[<p><span style="display: none;"></span><b></b><span style="display: none;"></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Сковорода Fiskars 375 Anniversary 24cm 1075041</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002019800)</span> &mdash; кухонний посуд для приготування страв методом смаження, тушкування та обсмажування на плиті. Використовується для обробки м&rsquo;яса, риби, овочів і інших продуктів із контрольованим розподілом тепла по поверхні.</span></p> <p><span style="font-size:18px;"><b>Призначення:</b></span><span style="font-size:14px;"> підходить для щоденного приготування гарячих страв, розігрівання і обсмажування порцій середнього розміру у домашніх умовах, де важлива рівномірна теплопередача та зручність у використанні.</span></p> <p><span style="font-size:18px;"><b>Конструкція:</b></span><span style="font-size:14px;"> діаметр 24 см забезпечує оптимальну площу для приготування невеликих і середніх порцій. Руків&rsquo;я адаптоване для комфортного захвату та контролю посуду під час перемішування, перенесення або подачі страв.</span></p> <p><span style="font-size:18px;"><b>Матеріали:</b> </span><span style="font-size:14px;">робоча частина виготовлена зі сталі, що рівномірно прогрівається та стійка до деформацій при регулярному використанні. Поверхня має покриття, що полегшує процес приготування і зменшує прилипання продуктів. Руків&rsquo;я забезпечує надійний захват під час роботи на плиті.</span></p> <p><span style="font-size:18px;"><b>Особливості:</b> </span><span style="font-size:14px;">сковорода випущена до ювілейної серії 375 Anniversary бренду Fiskars та призначена для систематичного приготування страв із рівномірним прогріванням і зручним контролем під час готування.</span></p>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
+<offer id="1001622106119" group_id="9489" available="true">
+    <url>https://fiskars-gratis.com.ua/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax/</url>
+    <oldprice>2398</oldprice>
+    <price>999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>37</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-87701059434987_+b592b5af76.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-67538755054716_+7517e050bd.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-81655851322283_+8082107f1d.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-60828956822308_+a31c450bdc.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-43015010535492_+c2d25ea942.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-25386092293846_+ea2423fb9e.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-65833975945833_+0f8c2d2fb0.jpeg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/40/nizh-zahalnoho-pryznachennia-k40-fiskars-podarunok-nizh-skladanyi-fiskars-carbonmax-40102398333876_+60290554be.jpeg</picture>
+    <dimensions>
+     <weight unit="kg">0.345</weight>
+     <width unit="cm">12</width>
+     <height unit="cm">5</height>
+     <length unit="cm">25</length>
+    </dimensions>
+    <vendorCode>1001622106119</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax</span></strong></p> <p><strong>Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax</strong>&nbsp;&mdash; комплект із двох ножів для повсякденного використання, активного відпочинку та виконання різноманітних господарських робіт. До набору входять універсальний ніж&nbsp;<strong>Fiskars K40</strong>&nbsp;із фіксованим клинком і складаний ніж&nbsp;<strong>CarbonMax</strong>, які доповнюють один одного та забезпечують широкий спектр можливостей для роботи вдома, у майстерні, на риболовлі чи в туристичних поїздках.</p> <p><strong>Комплектація набору</strong></p> <p>До комплекту входять два ножі, кожен із яких призначений для виконання різних типів робіт.</p> <p><strong>Ніж Fiskars K40</strong></p> <p>Універсальний ніж із фіксованим лезом для більш інтенсивних робіт. Підходить для обробки деревини, підготовки невеликих заготовок, різання щільних матеріалів, а також нарізання овочів, фруктів та інших продуктів. Лезо з нержавіючої сталі тривалий час зберігає гостроту та відзначається високою зносостійкістю.</p> <p><strong>Ніж складаний CarbonMax</strong></p> <p>Компактний складаний ніж для щоденного використання. Призначений для швидкого виконання дрібних робіт: різання картону, пакувальних матеріалів, мотузок, текстилю, пластикової плівки, харчових продуктів та інших матеріалів. Ергономічне руків&#39;я забезпечує комфортне та надійне утримання під час роботи.</p> <p><strong>Призначення</strong></p> <p>Набір призначений для виконання різноманітних побутових, господарських і туристичних завдань. Підходить для:</p> <ul> <li> <p>різання картону, паперу, пакувальних матеріалів і плівки;</p> </li> <li> <p>обрізання мотузок, шнурів, ременів і текстилю;</p> </li> <li> <p>роботи з деревиною та підготовки невеликих заготовок;</p> </li> <li> <p>нарізання продуктів під час відпочинку на природі;</p> </li> <li> <p>використання під час кемпінгу, риболовлі, подорожей і повсякденного носіння (EDC).</p> </li> </ul> <p><strong>Матеріали</strong></p> <p>Обидва ножі оснащені лезами з високоякісної нержавіючої сталі, що забезпечує стійкість до корозії, зношування та тривале збереження гостроти. Руків&#39;я виготовлені з міцних синтетичних матеріалів, які забезпечують надійний хват і комфорт під час використання.</p> <p><strong>Особливості</strong></p> <ul> <li> <p>універсальний комплект для побутових, туристичних і господарських робіт;</p> </li> <li> <p>поєднання ножа з фіксованим клинком і компактного складаного ножа;</p> </li> <li> <p>підходить для щоденного використання та активного відпочинку;</p> </li> <li> <p>компактність і зручність транспортування;</p> </li> <li> <p>міцні матеріали та висока якість виготовлення Fiskars;</p> </li> <li> <p>практичне рішення для дому, майстерні, кемпінгу та риболовлі.</p> </li> </ul> <p>&nbsp;</p>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax</span></strong></p> <p><strong>Набір Fiskars: ніж K40 + у подарунок складаний ніж CarbonMax</strong>&nbsp;&mdash; комплект із двох ножів для повсякденного використання, активного відпочинку та виконання різноманітних господарських робіт. До набору входять універсальний ніж&nbsp;<strong>Fiskars K40</strong>&nbsp;із фіксованим клинком і складаний ніж&nbsp;<strong>CarbonMax</strong>, які доповнюють один одного та забезпечують широкий спектр можливостей для роботи вдома, у майстерні, на риболовлі чи в туристичних поїздках.</p> <p><strong>Комплектація набору</strong></p> <p>До комплекту входять два ножі, кожен із яких призначений для виконання різних типів робіт.</p> <p><strong>Ніж Fiskars K40</strong></p> <p>Універсальний ніж із фіксованим лезом для більш інтенсивних робіт. Підходить для обробки деревини, підготовки невеликих заготовок, різання щільних матеріалів, а також нарізання овочів, фруктів та інших продуктів. Лезо з нержавіючої сталі тривалий час зберігає гостроту та відзначається високою зносостійкістю.</p> <p><strong>Ніж складаний CarbonMax</strong></p> <p>Компактний складаний ніж для щоденного використання. Призначений для швидкого виконання дрібних робіт: різання картону, пакувальних матеріалів, мотузок, текстилю, пластикової плівки, харчових продуктів та інших матеріалів. Ергономічне руків&#39;я забезпечує комфортне та надійне утримання під час роботи.</p> <p><strong>Призначення</strong></p> <p>Набір призначений для виконання різноманітних побутових, господарських і туристичних завдань. Підходить для:</p> <ul> <li> <p>різання картону, паперу, пакувальних матеріалів і плівки;</p> </li> <li> <p>обрізання мотузок, шнурів, ременів і текстилю;</p> </li> <li> <p>роботи з деревиною та підготовки невеликих заготовок;</p> </li> <li> <p>нарізання продуктів під час відпочинку на природі;</p> </li> <li> <p>використання під час кемпінгу, риболовлі, подорожей і повсякденного носіння (EDC).</p> </li> </ul> <p><strong>Матеріали</strong></p> <p>Обидва ножі оснащені лезами з високоякісної нержавіючої сталі, що забезпечує стійкість до корозії, зношування та тривале збереження гостроти. Руків&#39;я виготовлені з міцних синтетичних матеріалів, які забезпечують надійний хват і комфорт під час використання.</p> <p><strong>Особливості</strong></p> <ul> <li> <p>універсальний комплект для побутових, туристичних і господарських робіт;</p> </li> <li> <p>поєднання ножа з фіксованим клинком і компактного складаного ножа;</p> </li> <li> <p>підходить для щоденного використання та активного відпочинку;</p> </li> <li> <p>компактність і зручність транспортування;</p> </li> <li> <p>міцні матеріали та висока якість виготовлення Fiskars;</p> </li> <li> <p>практичне рішення для дому, майстерні, кемпінгу та риболовлі.</p> </li> </ul> <p>&nbsp;</p>]]></description_ua>
+    <param name="Гарантия">300 мес.</param>
+   </offer>
 <offer id="1026931102693" group_id="10489" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-kushchiv-fiskars-white-hs53-podarunok-hilkoriz-bilyi-white-l32/</url>
     <oldprice>4198</oldprice>
@@ -1753,7 +1782,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>32</quantity_in_stock>
+    <quantity_in_stock>31</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-32125989159834_+30647d96da.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-67637309688726_+5f686b7f1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-37978057592319_+5ced897da8.jpeg</picture>
@@ -1850,7 +1879,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -2186,7 +2215,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>143</quantity_in_stock>
+    <quantity_in_stock>142</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -2440,7 +2469,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1125</categoryId>
-    <quantity_in_stock>68</quantity_in_stock>
+    <quantity_in_stock>69</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/sekator-fiskars-softgrip-m-1024711-33272296243147_+9fe0140605.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/sekator-fiskars-softgrip-m-1024711-13785399709375_+46b8962db4.jpg</picture>
     <dimensions>
@@ -2521,6 +2550,27 @@
     <description><![CDATA[<p data-end="299" data-start="0"><span style="font-size:18px;"><strong data-end="30" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Культиватор Ergo 1027019</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501350732)</span> &mdash; ручний садовий інструмент для розпушування ґрунту, аерації та догляду за рослинами на грядках, клумбах і в теплицях. Використовується для підготовки землі до висаджування, видалення дрібних бур&rsquo;янів і покращення доступу повітря та вологи до кореневої системи рослин.</span></p> <p data-end="499" data-start="301"><span style="font-size:18px;"><strong data-end="317" data-start="301">Призначення:</strong></span><span style="font-size:14px;"> підходить для розпушування верхнього шару ґрунту, обробки міжрядь, перемішування добрив і компосту, а також для підтримання належної структури ґрунту під час сезонних садових робіт.</span></p> <p data-end="721" data-start="501"><span style="font-size:18px;"><strong data-end="517" data-start="501">Конструкція:</strong></span><span style="font-size:14px;"> оснащений міцними зубцями для ефективного проникнення в ґрунт і його розпушування. Ергономічна форма ручки забезпечує зручне утримання інструмента та точний контроль під час роботи на невеликих ділянках.</span></p> <p data-end="892" data-start="723"><span style="font-size:18px;"><strong data-end="737" data-start="723">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з якісного пластику , стійка&nbsp;до механічних навантажень і корозії. Рукоятка адаптована до регулярного використання в умовах саду та городу.</span></p> <p data-end="1111" data-is-last-node="" data-is-only-node="" data-start="894"><span style="font-size:18px;"><strong data-end="910" data-start="894">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії Ergo бренду Fiskars та призначена для регулярного догляду за ґрунтом, де потрібна точність роботи та ефективне розпушування землі навколо рослин.</span></p>]]></description>
     <name_ua><![CDATA[Культиватор Ergo (1027019)]]></name_ua>
     <description_ua><![CDATA[<p data-end="299" data-start="0"><span style="font-size:18px;"><strong data-end="30" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Культиватор Ergo 1027019</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501350732)</span> &mdash; ручний садовий інструмент для розпушування ґрунту, аерації та догляду за рослинами на грядках, клумбах і в теплицях. Використовується для підготовки землі до висаджування, видалення дрібних бур&rsquo;янів і покращення доступу повітря та вологи до кореневої системи рослин.</span></p> <p data-end="499" data-start="301"><span style="font-size:18px;"><strong data-end="317" data-start="301">Призначення:</strong></span><span style="font-size:14px;"> підходить для розпушування верхнього шару ґрунту, обробки міжрядь, перемішування добрив і компосту, а також для підтримання належної структури ґрунту під час сезонних садових робіт.</span></p> <p data-end="721" data-start="501"><span style="font-size:18px;"><strong data-end="517" data-start="501">Конструкція:</strong></span><span style="font-size:14px;"> оснащений міцними зубцями для ефективного проникнення в ґрунт і його розпушування. Ергономічна форма ручки забезпечує зручне утримання інструмента та точний контроль під час роботи на невеликих ділянках.</span></p> <p data-end="892" data-start="723"><span style="font-size:18px;"><strong data-end="737" data-start="723">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з якісного пластику , стійка&nbsp;до механічних навантажень і корозії. Рукоятка адаптована до регулярного використання в умовах саду та городу.</span></p> <p data-end="1111" data-is-last-node="" data-is-only-node="" data-start="894"><span style="font-size:18px;"><strong data-end="910" data-start="894">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії Ergo бренду Fiskars та призначена для регулярного догляду за ґрунтом, де потрібна точність роботи та ефективне розпушування землі навколо рослин.</span></p>]]></description_ua>
+   </offer>
+<offer id="1003466102349" group_id="40489" available="true">
+    <url>https://fiskars-gratis.com.ua/nabir-fiskars-hrabli-universaln-sadovi-solid-hrabli-velyki-dlia-lystia-m-pomaranchevi/</url>
+    <oldprice>4099</oldprice>
+    <price>1599</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>644</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/37/nabir-fiskars-hrabli-universaln-sadovi-solid-hrabli-velyki-dlia-lystia-m-pomaranchevi-58202733550330_+0cb49eabd7.png</picture>
+    <dimensions>
+     <weight unit="kg">0.805</weight>
+     <width unit="cm">42</width>
+     <height unit="cm">10</height>
+     <length unit="cm">160</length>
+    </dimensions>
+    <vendorCode>1003466102349</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Граблі універсальні садові Solid 1003466 + Граблі великі для листя М помаранчеві 1023492]]></name>
+    <description><![CDATA[<p data-end="136" data-start="0"><strong>Набір Fiskars: Граблі універсальні садові Solid + Граблі великі для листя М помаранчеві - (штрихкод 5907222066430)</strong> - <span><strong data-end="136" data-start="0">Набір Fiskars </strong></span><span><strong data-end="136" data-start="0"></strong></span><span><strong data-end="136" data-start="0"> для прибирання листя та догляду за садом. Практичне рішення для підтримання порядку на ділянці протягом усього сезону.</strong></span></p> <p><strong><span>Опис набору</span></strong></p> <p data-end="606" data-start="155"><span>Набір поєднує універсальні садові граблі Fiskars Solid та великі граблі для листя Fiskars M помаранчеві &mdash; зручне рішення для прибирання території та виконання щоденних садових робіт. Граблі для листя дозволяють швидко збирати опале листя та скошену траву, а універсальні граблі підходять для вирівнювання поверхні, прибирання дрібного сміття та догляду за грядками. Разом інструменти забезпечують ефективний догляд за садом і прибудинковою територією.</span></p> <p><strong><span>Що входить у комплект</span></strong></p> <p data-end="765" data-start="635"><span>Набір включає два інструменти для прибирання та догляду за садовою ділянкою. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p data-end="811" data-start="767"><a href="https://fiskars-gratis.com.ua/universalni-hrabli-fiskars-solid-1003466/"><span><strong data-end="811" data-start="767">Граблі універсальні садові Fiskars Solid</strong></span></a></p> <p data-end="1108" data-start="813"><span>Практичні граблі для вирівнювання ґрунту, збирання дрібного садового сміття, розподілення мульчі та догляду за грядками. Міцна конструкція забезпечує довговічність, а зручний держак дозволяє комфортно працювати протягом тривалого часу. Підходять для регулярного використання в саду та на городі.</span></p> <p data-end="1159" data-start="1110"><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><span><strong data-end="1159" data-start="1110">Граблі великі для листя Fiskars M помаранчеві</strong></span></a></p> <p data-end="1432" data-start="1161"><span>Широкі граблі для швидкого збирання опалого листя, скошеної трави та іншого садового сміття на великих площах. Легка конструкція сприяє комфортній роботі та зменшує навантаження під час прибирання. Підходять для використання в саду, на газонах і прибудинкових територіях.</span></p> <p><strong><span>Застосування</span></strong></p> <p data-end="1527" data-start="1452"><span>Набір використовується для виконання основних робіт із догляду за ділянкою.</span></p> <p><span>1 Збирання опалого листя та скошеної трави</span></p> <p><span>2 Прибирання садового сміття</span></p> <p><span>3 Вирівнювання поверхні ґрунту</span></p> <p><span>4 Догляд за грядками та клумбами</span></p> <p><span>5 Розподілення мульчі та компосту</span></p> <p><strong><span>Основні переваги набору</span></strong></p> <p><span>1 Повний комплект для прибирання та догляду за садом</span></p> <p><span>2 Поєднання двох типів грабель для різних завдань</span></p> <p><span>3 Зручність і комфорт під час використання</span></p> <p><span>4 Надійні матеріали та довговічність Fiskars</span></p> <p><span>5 Економія при покупці комплекту</span></p> <p data-end="2173" data-is-last-node="" data-is-only-node="" data-start="1962"><span>Набір Fiskars поєднує інструменти для сезонного прибирання та щоденного догляду за садовою ділянкою в одному практичному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</span></p>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Граблі універсальні садові Solid 1003466 + Граблі великі для листя М помаранчеві 1023492]]></name_ua>
+    <description_ua><![CDATA[<p data-end="136" data-start="0"><strong>Набір Fiskars: Граблі універсальні садові Solid + Граблі великі для листя М помаранчеві - (штрихкод 5907222066430)</strong> - <span><strong data-end="136" data-start="0">Набір Fiskars </strong></span><span><strong data-end="136" data-start="0"></strong></span><span><strong data-end="136" data-start="0"> для прибирання листя та догляду за садом. Практичне рішення для підтримання порядку на ділянці протягом усього сезону.</strong></span></p> <p><strong><span>Опис набору</span></strong></p> <p data-end="606" data-start="155"><span>Набір поєднує універсальні садові граблі Fiskars Solid та великі граблі для листя Fiskars M помаранчеві &mdash; зручне рішення для прибирання території та виконання щоденних садових робіт. Граблі для листя дозволяють швидко збирати опале листя та скошену траву, а універсальні граблі підходять для вирівнювання поверхні, прибирання дрібного сміття та догляду за грядками. Разом інструменти забезпечують ефективний догляд за садом і прибудинковою територією.</span></p> <p><strong><span>Що входить у комплект</span></strong></p> <p data-end="765" data-start="635"><span>Набір включає два інструменти для прибирання та догляду за садовою ділянкою. Кожен елемент виконує свою функцію та доповнює інший.</span></p> <p data-end="811" data-start="767"><a href="https://fiskars-gratis.com.ua/universalni-hrabli-fiskars-solid-1003466/"><span><strong data-end="811" data-start="767">Граблі універсальні садові Fiskars Solid</strong></span></a></p> <p data-end="1108" data-start="813"><span>Практичні граблі для вирівнювання ґрунту, збирання дрібного садового сміття, розподілення мульчі та догляду за грядками. Міцна конструкція забезпечує довговічність, а зручний держак дозволяє комфортно працювати протягом тривалого часу. Підходять для регулярного використання в саду та на городі.</span></p> <p data-end="1159" data-start="1110"><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><span><strong data-end="1159" data-start="1110">Граблі великі для листя Fiskars M помаранчеві</strong></span></a></p> <p data-end="1432" data-start="1161"><span>Широкі граблі для швидкого збирання опалого листя, скошеної трави та іншого садового сміття на великих площах. Легка конструкція сприяє комфортній роботі та зменшує навантаження під час прибирання. Підходять для використання в саду, на газонах і прибудинкових територіях.</span></p> <p><strong><span>Застосування</span></strong></p> <p data-end="1527" data-start="1452"><span>Набір використовується для виконання основних робіт із догляду за ділянкою.</span></p> <p><span>1 Збирання опалого листя та скошеної трави</span></p> <p><span>2 Прибирання садового сміття</span></p> <p><span>3 Вирівнювання поверхні ґрунту</span></p> <p><span>4 Догляд за грядками та клумбами</span></p> <p><span>5 Розподілення мульчі та компосту</span></p> <p><strong><span>Основні переваги набору</span></strong></p> <p><span>1 Повний комплект для прибирання та догляду за садом</span></p> <p><span>2 Поєднання двох типів грабель для різних завдань</span></p> <p><span>3 Зручність і комфорт під час використання</span></p> <p><span>4 Надійні матеріали та довговічність Fiskars</span></p> <p><span>5 Економія при покупці комплекту</span></p> <p data-end="2173" data-is-last-node="" data-is-only-node="" data-start="1962"><span>Набір Fiskars поєднує інструменти для сезонного прибирання та щоденного догляду за садовою ділянкою в одному практичному рішенні. Ви можете замовити його онлайн або звернутися до менеджера для уточнення деталей.</span></p>]]></description_ua>
    </offer>
 <offer id="1062473" group_id="20464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-ta-hrabli-myfirst-fiskars-essentials-1062473/</url>
@@ -2608,7 +2658,7 @@
     <price>1469</price>
     <currencyId>UAH</currencyId>
     <categoryId>1132</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/hrabli-sadovi-ergonomic-1004809-68529857771138_+ff8f5607ad.jpeg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -2799,6 +2849,28 @@
     <name_ua><![CDATA[Ножиці FF універсальні 24 см білі (1020414)]]></name_ua>
     <description_ua><![CDATA[<p data-end="170" data-start="0"><span style="font-size:16px;"><strong><span style="font-size:18px;">Ножиці FF універсальні 24 см білі 1020414</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002004899)</span> &mdash; ручний інструмент для різання паперу, картону, пакувальних матеріалів та інших побутових і офісних завдань.</span></p>    <p data-end="358" data-start="172"><span style="font-size:16px;"><strong data-end="188" data-start="172">Призначення:</strong>&nbsp;підходять для універсального використання вдома, в офісі та на кухні &mdash; розрізання паперу, пакування, етикеток, легких побутових матеріалів і дрібних господарських задач.</span></p>    <p data-end="535" data-start="360"><span style="font-size:16px;"><strong data-end="376" data-start="360">Конструкція:</strong>&nbsp;довгі леза забезпечують рівний і контрольований різ по всій довжині. Ергономічна форма руків&rsquo;я гарантує зручний хват і комфорт під час тривалого використання.</span></p>    <p data-end="702" data-start="537"><span style="font-size:16px;"><strong data-end="551" data-start="537">Матеріали:</strong>&nbsp;леза з нержавіючої сталі забезпечують гостроту, точність різу та довговічність. Руків&rsquo;я з міцного пластику забезпечує надійність і зручність у роботі.</span></p>    <p data-end="871" data-start="704"><span style="font-size:16px;"><strong data-end="720" data-start="704">Особливості:</strong>&nbsp;серія FF&nbsp;поєднує практичність і щоденну зручність. Ножиці легко очищуються та підходять для інтенсивного побутового використання.</span></p>  ]]></description_ua>
    </offer>
+<offer id="1062940106119" group_id="41489" available="true">
+    <url>https://fiskars-gratis.com.ua/nabir-lez-dlia-universalnykh-nozhiv-carbonmax-fiskars20-shtpodarunoknizh-skladanyi-fiskars-carbonmax/</url>
+    <oldprice>2440</oldprice>
+    <price>699</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>34</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/17/nabir-lez-dlia-universalnykh-nozhiv-carbonmax-fiskars20-shtpodarunoknizh-skladanyi-fiskars-carbonmax-88650502944038_+868c055bb7.png</picture>
+    <dimensions>
+     <weight unit="kg">0.345</weight>
+     <width unit="cm">10</width>
+     <height unit="cm">4</height>
+     <length unit="cm">22</length>
+    </dimensions>
+    <vendorCode>1062940106119</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Набір лез для універсальних ножів CarbonMax, 20 шт 1062940 + Ніж складаний CarbonMax 1061193]]></name>
+    <description><![CDATA[<p><strong>Набір лез для універсальних ножів CarbonMax Fiskars,20 шт+подарунокНіж складаний Fiskars CarbonMax - (штрихкод 5907222066447)</strong> - <span><strong>Набір лез </strong></span><span><strong> для універсальних ножів CarbonMax Fiskars,20 шт+подарунокНіж складаний Fiskars CarbonMax</strong></span></p> <p><span><strong>Опис набору</strong></span></p> <p><span>Набір поєднує 20 змінних лез Fiskars CarbonMax та складаний універсальний ніж Fiskars CarbonMax &mdash; практичне рішення для професійного та щоденного використання. Леза забезпечують тривалу гостроту й чистий різ, а складаний ніж дозволяє швидко виконувати різноманітні монтажні, ремонтні та будівельні роботи. Комплект стане у пригоді як майстрам, так і для домашнього використання.</span></p> <p><strong><span>Що входить у комплект</span></strong></p> <p data-end="687" data-start="518"><span>Набір включає змінні леза та універсальний складаний ніж. Кожен елемент доповнює інший і забезпечує комфортну роботу без необхідності окремо купувати витратні матеріали.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/nabir-lez-dlia-universalnykh-nozhiv-carbonmax-fiskars-20-sht/"><span>Набір лез для універсальних ножів CarbonMax, 20 шт (1062940)</span></a></strong></p> <p><span>Змінні леза CarbonMax виготовлені за спеціальною технологією, що дозволяє їм залишатися гострими значно довше порівняно зі стандартними лезами. Підходять для більшості універсальних ножів зі стандартним трапецієподібним лезом. Оптимальні для інтенсивної експлуатації.</span></p> <p><strong><span><a href="https://fiskars-gratis.com.ua/nizh-skladanyi-fiskars-carbonmax-1061193/">Складаний ніж Fiskars CarbonMax (1061193</a>)&nbsp;</span></strong></p> <p data-end="1422" data-start="1081"><span>Компактний складаний ніж із міцною конструкцією, призначений для щоденних робіт. Оснащений механізмом швидкої заміни леза, що дозволяє виконувати заміну без використання додаткових інструментів. Ергономічна рукоятка забезпечує надійний хват і комфорт під час роботи, а складна конструкція робить ніж безпечним та зручним для транспортування.</span></p> <p><strong><span>Застосування</span></strong></p> <p data-end="1530" data-start="1441"><span>Набір використовується для широкого спектра монтажних, будівельних і господарських робіт.</span></p> <ul data-end="1779" data-start="1532"> <li data-end="1583" data-section-id="16s2ixz" data-start="1532"><span>Різання картону, паперу та пакувальних матеріалів</span></li> <li data-end="1651" data-section-id="x3uy97" data-start="1584"><span>Робота з плівкою, утеплювачами та іншими будівельними матеріалами</span></li> <li data-end="1681" data-section-id="1y4lh7m" data-start="1652"><span>Монтажні та ремонтні роботи</span></li> <li data-end="1714" data-section-id="vmvfx" data-start="1682"><span>Виконання оздоблювальних робіт</span></li> <li data-end="1779" data-section-id="91ruid" data-start="1715"><span>Використання вдома, у майстерні або на будівельному майданчику</span></li> </ul> <p><strong><span>Основні переваги набору</span></strong></p> <ul data-end="2074" data-start="1809"> <li data-end="1865" data-section-id="1i0489h" data-start="1809"><span>Комплект із ножа та 20 змінних лез для тривалої роботи</span></li> <li data-end="1909" data-section-id="1ck2yoz" data-start="1866"><span>Леза CarbonMax довше залишаються гострими</span></li> <li data-end="1968" data-section-id="cywjm8" data-start="1910"><span>Швидка та проста заміна леза без додаткових інструментів</span></li> <li data-end="2021" data-section-id="1xc1p1r" data-start="1969"><span>Надійна конструкція та ергономічний дизайн Fiskars</span></li> <li data-end="2074" data-section-id="1lkbxdi" data-start="2022"><span>Вигідна покупка комплекту завдяки ножу в подарунок</span></li> </ul>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Набір лез для універсальних ножів CarbonMax, 20 шт 1062940 + Ніж складаний CarbonMax 1061193]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Набір лез для універсальних ножів CarbonMax Fiskars,20 шт+подарунокНіж складаний Fiskars CarbonMax - (штрихкод 5907222066447)</strong> - <span><strong>Набір лез </strong></span><span><strong> для універсальних ножів CarbonMax Fiskars,20 шт+подарунокНіж складаний Fiskars CarbonMax</strong></span></p> <p><span><strong>Опис набору</strong></span></p> <p><span>Набір поєднує 20 змінних лез Fiskars CarbonMax та складаний універсальний ніж Fiskars CarbonMax &mdash; практичне рішення для професійного та щоденного використання. Леза забезпечують тривалу гостроту й чистий різ, а складаний ніж дозволяє швидко виконувати різноманітні монтажні, ремонтні та будівельні роботи. Комплект стане у пригоді як майстрам, так і для домашнього використання.</span></p> <p><strong><span>Що входить у комплект</span></strong></p> <p data-end="687" data-start="518"><span>Набір включає змінні леза та універсальний складаний ніж. Кожен елемент доповнює інший і забезпечує комфортну роботу без необхідності окремо купувати витратні матеріали.</span></p> <p><strong><a href="https://fiskars-gratis.com.ua/nabir-lez-dlia-universalnykh-nozhiv-carbonmax-fiskars-20-sht/"><span>Набір лез для універсальних ножів CarbonMax, 20 шт (1062940)</span></a></strong></p> <p><span>Змінні леза CarbonMax виготовлені за спеціальною технологією, що дозволяє їм залишатися гострими значно довше порівняно зі стандартними лезами. Підходять для більшості універсальних ножів зі стандартним трапецієподібним лезом. Оптимальні для інтенсивної експлуатації.</span></p> <p><strong><span><a href="https://fiskars-gratis.com.ua/nizh-skladanyi-fiskars-carbonmax-1061193/">Складаний ніж Fiskars CarbonMax (1061193</a>)&nbsp;</span></strong></p> <p data-end="1422" data-start="1081"><span>Компактний складаний ніж із міцною конструкцією, призначений для щоденних робіт. Оснащений механізмом швидкої заміни леза, що дозволяє виконувати заміну без використання додаткових інструментів. Ергономічна рукоятка забезпечує надійний хват і комфорт під час роботи, а складна конструкція робить ніж безпечним та зручним для транспортування.</span></p> <p><strong><span>Застосування</span></strong></p> <p data-end="1530" data-start="1441"><span>Набір використовується для широкого спектра монтажних, будівельних і господарських робіт.</span></p> <ul data-end="1779" data-start="1532"> <li data-end="1583" data-section-id="16s2ixz" data-start="1532"><span>Різання картону, паперу та пакувальних матеріалів</span></li> <li data-end="1651" data-section-id="x3uy97" data-start="1584"><span>Робота з плівкою, утеплювачами та іншими будівельними матеріалами</span></li> <li data-end="1681" data-section-id="1y4lh7m" data-start="1652"><span>Монтажні та ремонтні роботи</span></li> <li data-end="1714" data-section-id="vmvfx" data-start="1682"><span>Виконання оздоблювальних робіт</span></li> <li data-end="1779" data-section-id="91ruid" data-start="1715"><span>Використання вдома, у майстерні або на будівельному майданчику</span></li> </ul> <p><strong><span>Основні переваги набору</span></strong></p> <ul data-end="2074" data-start="1809"> <li data-end="1865" data-section-id="1i0489h" data-start="1809"><span>Комплект із ножа та 20 змінних лез для тривалої роботи</span></li> <li data-end="1909" data-section-id="1ck2yoz" data-start="1866"><span>Леза CarbonMax довше залишаються гострими</span></li> <li data-end="1968" data-section-id="cywjm8" data-start="1910"><span>Швидка та проста заміна леза без додаткових інструментів</span></li> <li data-end="2021" data-section-id="1xc1p1r" data-start="1969"><span>Надійна конструкція та ергономічний дизайн Fiskars</span></li> <li data-end="2074" data-section-id="1lkbxdi" data-start="2022"><span>Вигідна покупка комплекту завдяки ножу в подарунок</span></li> </ul>]]></description_ua>
+    <param name="Гарантия">60 мес.</param>
+   </offer>
 <offer id="1062940" group_id="42489" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-lez-dlia-universalnykh-nozhiv-carbonmax-fiskars-20-sht/</url>
     <price>1360</price>
@@ -2956,7 +3028,7 @@
     <price>3399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/47/42074848884681_+99cabb47f0.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/79932580604830_+b2f21504fe.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/18901497264770_+f157e5f599.png</picture>
@@ -3433,7 +3505,7 @@
     <price>4099</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-19059564593433_+7a13d328b1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-74527986892270_+433ac5bc11.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/29/skovoroda-hard-face-28-sm-53417714881185_+ed2152bfa7.png</picture>
@@ -3459,7 +3531,7 @@
     <price>2925</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-25476939268314_+7c17d0d7d1.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-97393820668296_+90733e0307.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-57397928315304_+ede0dcea9c.png</picture>
@@ -4232,6 +4304,27 @@
     <name_ua><![CDATA[Набір Fiskars: Садовий совок SRP 1024706 + Пилка садова ручна Solid SW 16 1028376]]></name_ua>
     <description_ua><![CDATA[<p><strong>Садовий совок Fiskars SRP+Пилка садова ручна Solid SW 16 ТМ Fiskars - (штрихкод 6411501329943)</strong> - практичне поєднання інструментів для догляду за садом та роботи з рослинами. Садова пилка підходить для обрізання гілок і роботи з деревиною, а совок &mdash; для посадки, пересадки та обробки ґрунту.</p>    <p><strong>Опис набору Fiskars</strong></p>    <p>Набір поєднує ручну садову пилку Fiskars Solid SW16 та садовий совок Fiskars SRP. Інструменти доповнюють один одного та допомагають виконувати основні садові роботи &mdash; від обрізання гілок до роботи з ґрунтом під час посадки та пересадки рослин.</p>    <p><strong>Що входить у комплект</strong></p>    <p data-end="488" data-start="178"><a href="https://fiskars-gratis.com.ua/sadovyi-sovok-fiskars-srp/"><strong>Садовий совок&nbsp;Fiskars SRP (1024706)&nbsp;</strong></a>&mdash; це точний і надійний інструмент для посадки, пересадки та роботи з ґрунтом у клумбах, горщиках і грядках. Завдяки вузькому металевому лезу він легко входить навіть у щільний ґрунт і дозволяє акуратно формувати лунки без пошкодження кореневої системи рослин.</p>    <p><a href="https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376/"><strong>Пилка садова ручна Fiskars Solid SW 16 (1028376)</strong></a>&nbsp;&mdash; ручний інструмент для обрізання, розпилювання та догляду за деревними насадженнями на присадибних ділянках, у садах і ландшафтних зонах. Використовується для зрізання сухих і живих гілок, випилювання деревини середнього діаметру та формування крон дерев і кущів.</p>    <p data-end="488" data-start="178"><strong>Застосування</strong></p>    <ol data-spread="false" start="1">   <li>Обрізання гілок та роботи з деревиною.</li>   <li>Посадка та пересадка рослин.</li>   <li>Робота з ґрунтом.</li>   <li>Догляд за клумбами, грядками та садовими рослинами.</li>   <li>Використання вдома, на дачі та в саду.</li>  </ol>    <p><strong>Основні переваги набору</strong></p>    <ol data-spread="false" start="1">   <li>Практичне поєднання двох необхідних садових інструментів.</li>   <li>Підходить для різних видів робіт у саду.</li>   <li>Зручний комплект для догляду за рослинами.</li>   <li>Компактні інструменти, які легко зберігати та транспортувати.</li>  </ol>  ]]></description_ua>
    </offer>
+<offer id="1023492105983" group_id="60489" available="true">
+    <url>https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox/</url>
+    <oldprice>3398</oldprice>
+    <price>999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>48</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-38644895204824_+40910d1970.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-73497500431164_+94fe2d25cb.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-61973118586256_+ef7f1d8c89.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-41468766158985_+a1f448cc68.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-80247619507473_+548e39e81f.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-59773648676706_+2fb1d4a363.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/7/hrabli-velyki-dlia-lystia-m-pomaranchevimultytul-lockdown-slim16lbox-18670644062765_+637154204d.png</picture>
+    <vendorCode>1023492105983</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Мультитул Gerber Lockdown Slim 16L 1059836]]></name>
+    <description><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Мультитул Lockdown Slim,16L,BOX - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars + Gerber: граблі великі для листя M помаранчеві + мультитул Lockdown Slim (штрихкод 1</strong>6411501350282<strong>)</strong>&nbsp;&mdash; практичне поєднання садового інструменту та компактного багатофункціонального мультитула для роботи в саду, вдома, на дачі та під час виїздів на природу.</p> <p><strong>Опис набору</strong></p> <p>Набір поєднує великі віялові граблі Fiskars M та мультитул Gerber Lockdown Slim. Граблі призначені для швидкого прибирання опалого листя, скошеної трави та легкого садового сміття, а мультитул допомагає виконувати різноманітні побутові, технічні та польові задачі. Разом інструменти створюють універсальний комплект для господарських потреб.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M помаранчеві</strong></a></p> <p>Великі віялові граблі Fiskars призначені для прибирання листя, трави, гілочок та іншого легкого органічного сміття. Широка робоча частина дозволяє охоплювати значну площу за один прохід, тому інструмент зручний для догляду за газонами, клумбами, садовими ділянками та іншими відкритими поверхнями.</p> <p>Граблі оснащені 25 зубцями та алюмінієвим держаком довжиною 1750 мм. Робоча частина виготовлена з пластику, а легка конструкція вагою 565 г забезпечує комфортне використання під час тривалої роботи.</p> <p><a href="https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/"><strong>Мультитул Gerber Lockdown Slim, 16L, BOX</strong></a></p> <p>Gerber Lockdown Slim &mdash; компактний багатофункціональний інструмент для побутових, технічних і польових завдань. Складана конструкція дозволяє зручно зберігати та транспортувати мультитул, а кілька функціональних елементів допомагають обходитися без окремого набору інструментів.</p> <p>Клинок виготовлений із нержавіючої сталі, рукоятка &mdash; з анодованого алюмінію. Вага мультитула становить 110 г, що робить його зручним для щоденного носіння.</p> <p><strong>Що входить у комплект</strong></p> <ul data-spread="false"> <li>Граблі великі для листя Fiskars M помаранчеві &mdash; 1 шт.</li> <li>Мультитул Gerber Lockdown Slim, 16L, BOX &mdash; 1 шт.</li> </ul> <p><strong>Застосування</strong></p> <ol data-spread="false" start="1"> <li>Збирання опалого листя та скошеної трави.</li> <li>Прибирання садової ділянки та газону.</li> <li>Очищення території від легкого рослинного сміття.</li> <li>Виконання дрібних побутових і технічних робіт.</li> <li>Використання вдома, на дачі, у саду та під час відпочинку на природі.</li> </ol>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Мультитул Gerber Lockdown Slim 16L 1059836]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Мультитул Lockdown Slim,16L,BOX - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars + Gerber: граблі великі для листя M помаранчеві + мультитул Lockdown Slim (штрихкод 1</strong>6411501350282<strong>)</strong>&nbsp;&mdash; практичне поєднання садового інструменту та компактного багатофункціонального мультитула для роботи в саду, вдома, на дачі та під час виїздів на природу.</p> <p><strong>Опис набору</strong></p> <p>Набір поєднує великі віялові граблі Fiskars M та мультитул Gerber Lockdown Slim. Граблі призначені для швидкого прибирання опалого листя, скошеної трави та легкого садового сміття, а мультитул допомагає виконувати різноманітні побутові, технічні та польові задачі. Разом інструменти створюють універсальний комплект для господарських потреб.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M помаранчеві</strong></a></p> <p>Великі віялові граблі Fiskars призначені для прибирання листя, трави, гілочок та іншого легкого органічного сміття. Широка робоча частина дозволяє охоплювати значну площу за один прохід, тому інструмент зручний для догляду за газонами, клумбами, садовими ділянками та іншими відкритими поверхнями.</p> <p>Граблі оснащені 25 зубцями та алюмінієвим держаком довжиною 1750 мм. Робоча частина виготовлена з пластику, а легка конструкція вагою 565 г забезпечує комфортне використання під час тривалої роботи.</p> <p><a href="https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/"><strong>Мультитул Gerber Lockdown Slim, 16L, BOX</strong></a></p> <p>Gerber Lockdown Slim &mdash; компактний багатофункціональний інструмент для побутових, технічних і польових завдань. Складана конструкція дозволяє зручно зберігати та транспортувати мультитул, а кілька функціональних елементів допомагають обходитися без окремого набору інструментів.</p> <p>Клинок виготовлений із нержавіючої сталі, рукоятка &mdash; з анодованого алюмінію. Вага мультитула становить 110 г, що робить його зручним для щоденного носіння.</p> <p><strong>Що входить у комплект</strong></p> <ul data-spread="false"> <li>Граблі великі для листя Fiskars M помаранчеві &mdash; 1 шт.</li> <li>Мультитул Gerber Lockdown Slim, 16L, BOX &mdash; 1 шт.</li> </ul> <p><strong>Застосування</strong></p> <ol data-spread="false" start="1"> <li>Збирання опалого листя та скошеної трави.</li> <li>Прибирання садової ділянки та газону.</li> <li>Очищення території від легкого рослинного сміття.</li> <li>Виконання дрібних побутових і технічних робіт.</li> <li>Використання вдома, на дачі, у саду та під час відпочинку на природі.</li> </ol>]]></description_ua>
+   </offer>
 <offer id="1071929105983" group_id="62489" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-sadova-klasychna-fiskars-fscmultytul-lockdown-slim16lbox/</url>
     <oldprice>2698</oldprice>
@@ -4251,6 +4344,49 @@
     <description><![CDATA[<p><strong>Лопата садова класична фіскарс FSC+Мультитул Lockdown Slim,16L,BOX - (штрихкод 6411501600547)</strong> - <strong>Набір Fiskars + Gerber: лопата садова класична Fiskars FSC + мультитул Lockdown Slim, 16L, BOX</strong>&nbsp;&mdash; практичне поєднання садового інструмента та компактного мультитула для роботи в саду, на дачі, вдома та під час відпочинку на природі.</p> <p><strong>Опис набору</strong></p> <p>Набір поєднує класичну садову лопату Fiskars FSC та багатофункціональний мультитул Gerber Lockdown Slim. Лопата призначена для роботи з ґрунтом, перекопування, підготовки посадкових ям і догляду за рослинами. Мультитул допомагає виконувати дрібні побутові, технічні та господарські задачі. Разом вони створюють практичний комплект для різноманітних робіт.</p> <p><a href="https://fiskars-gratis.com.ua/lopata-sadova-klasychna-fiskars-fsc-1071929/"><strong>Лопата садова класична Fiskars FSC</strong></a></p> <p>Класична садова лопата Fiskars призначена для роботи з ґрунтом та виконання основних садових задач. Міцне полотно підходить для перекопування землі, підготовки ґрунту, викопування посадкових ям та інших робіт на присадибній ділянці. Ергономічна конструкція забезпечує зручність під час роботи та дозволяє ефективно використовувати інструмент у саду й на дачі.</p> <p><strong><a href="https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/">Мультитул Gerber Lockdown Slim, 16L, BOX</a></strong></p> <p>Gerber Lockdown Slim &mdash; компактний мультитул, який поєднує декілька функціональних інструментів в одному корпусі. Завдяки складаній конструкції його зручно зберігати та носити із собою. Мультитул стане у пригоді під час дрібного ремонту, побутових і технічних робіт, а також у поїздках та на природі.</p> <p><strong>Що входить у комплект</strong></p> <ul data-spread="false"> <li>Лопата садова класична Fiskars FSC &mdash; 1 шт.</li> <li>Мультитул Gerber Lockdown Slim, 16L, BOX &mdash; 1 шт.</li> </ul> <p><strong>Застосування</strong></p> <ol data-spread="false" start="1"> <li>Перекопування та розпушування ґрунту.</li> <li>Підготовка землі до посадки рослин.</li> <li>Викопування посадкових ям.</li> <li>Виконання дрібних побутових і технічних робіт.</li> <li>Використання в саду, на дачі, вдома та під час поїздок.</li> </ol>]]></description>
     <name_ua><![CDATA[Набір Fiskars: Лопата садова класична FSC 1071929 + Мультитул Gerber Lockdown Slim 16L 1059836]]></name_ua>
     <description_ua><![CDATA[<p><strong>Лопата садова класична фіскарс FSC+Мультитул Lockdown Slim,16L,BOX - (штрихкод 6411501600547)</strong> - <strong>Набір Fiskars + Gerber: лопата садова класична Fiskars FSC + мультитул Lockdown Slim, 16L, BOX</strong>&nbsp;&mdash; практичне поєднання садового інструмента та компактного мультитула для роботи в саду, на дачі, вдома та під час відпочинку на природі.</p> <p><strong>Опис набору</strong></p> <p>Набір поєднує класичну садову лопату Fiskars FSC та багатофункціональний мультитул Gerber Lockdown Slim. Лопата призначена для роботи з ґрунтом, перекопування, підготовки посадкових ям і догляду за рослинами. Мультитул допомагає виконувати дрібні побутові, технічні та господарські задачі. Разом вони створюють практичний комплект для різноманітних робіт.</p> <p><a href="https://fiskars-gratis.com.ua/lopata-sadova-klasychna-fiskars-fsc-1071929/"><strong>Лопата садова класична Fiskars FSC</strong></a></p> <p>Класична садова лопата Fiskars призначена для роботи з ґрунтом та виконання основних садових задач. Міцне полотно підходить для перекопування землі, підготовки ґрунту, викопування посадкових ям та інших робіт на присадибній ділянці. Ергономічна конструкція забезпечує зручність під час роботи та дозволяє ефективно використовувати інструмент у саду й на дачі.</p> <p><strong><a href="https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/">Мультитул Gerber Lockdown Slim, 16L, BOX</a></strong></p> <p>Gerber Lockdown Slim &mdash; компактний мультитул, який поєднує декілька функціональних інструментів в одному корпусі. Завдяки складаній конструкції його зручно зберігати та носити із собою. Мультитул стане у пригоді під час дрібного ремонту, побутових і технічних робіт, а також у поїздках та на природі.</p> <p><strong>Що входить у комплект</strong></p> <ul data-spread="false"> <li>Лопата садова класична Fiskars FSC &mdash; 1 шт.</li> <li>Мультитул Gerber Lockdown Slim, 16L, BOX &mdash; 1 шт.</li> </ul> <p><strong>Застосування</strong></p> <ol data-spread="false" start="1"> <li>Перекопування та розпушування ґрунту.</li> <li>Підготовка землі до посадки рослин.</li> <li>Викопування посадкових ям.</li> <li>Виконання дрібних побутових і технічних робіт.</li> <li>Використання в саду, на дачі, вдома та під час поїздок.</li> </ol>]]></description_ua>
+   </offer>
+<offer id="1023492100346" group_id="63489" available="true">
+    <url>https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars/</url>
+    <oldprice>4375</oldprice>
+    <price>1999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>257</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-33512893616603_+51463e480d.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-60487590035005_+6cc650d24d.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-99659829587933_+63215a1ca9.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-27180153588842_+49830d79f2.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-19020940593333_+a7d5fb1259.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-72480752257431_+540fa64a8a.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-43745308802415_+f007bf01aa.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/49/hrabli-velyki-dlia-lystia-m-pomaranchevihrabli-universaln-sadovi-solidpylka-sadova-ruchna-solid-sw-16-tm-fiskars-57016442161325_+7352466c64.png</picture>
+    <vendorCode>1023492100346</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Граблі універсальні садові Solid 1003466 + Пилка садова ручна Solid SW 16 1028376]]></name>
+    <description><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Граблі універсальн садові Solid+Пилка садова ручна Solid SW 16 ТМ Fiskars - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars</strong>&nbsp;для комплексного догляду за садом і ділянкою. Практичне рішення для прибирання листя, роботи з ґрунтом та обрізання деревини.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір включає великі граблі для листя M, універсальні садові граблі Solid та садову ручну пилку Solid SW 16. Граблі допомагають підтримувати порядок на ділянці та працювати з ґрунтом, а пилка призначена для обрізання гілок і роботи з деревиною. Інструменти доповнюють один одного та підходять для регулярного догляду за садом.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає три практичні інструменти для різних садових завдань.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та садового сміття. Широка робоча частина дозволяє швидко очищати газон і ділянку від рослинних залишків.</p> <p><a href="https://fiskars-gratis.com.ua/universalni-hrabli-fiskars-solid-1003466/"><strong>Граблі універсальні садові Fiskars Solid</strong></a></p> <p>Універсальні граблі для розпушування та вирівнювання ґрунту, підготовки грядок і виконання інших садових робіт. Підходять для регулярного використання на ділянці.</p> <p><a href="https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376/"><strong>Пилка садова ручна Fiskars Solid SW 16</strong></a></p> <p>Компактна ручна пилка для обрізання гілок та роботи з деревиною. Зручна для садових робіт, коли потрібен точний і контрольований різ.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання основних робіт із догляду за садом.</p> <ol> <li> <p>Збирання листя, трави та садового сміття.</p> </li> <li> <p>Розпушування та вирівнювання ґрунту.</p> </li> <li> <p>Підготовка грядок і догляд за ділянкою.</p> </li> <li> <p>Обрізання гілок та робота з деревиною.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Три практичні інструменти для комплексного догляду за садом.</p> </li> <li> <p>Підходить для газону, городу та садової ділянки.</p> </li> <li> <p>Великі граблі зручні для прибирання значних площ.</p> </li> <li> <p>Універсальні граблі допомагають працювати з ґрунтом.</p> </li> <li> <p>Ручна пилка підходить для обрізання гілок і деревини.</p> </li> </ol>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Граблі універсальні садові Solid 1003466 + Пилка садова ручна Solid SW 16 1028376]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Граблі універсальн садові Solid+Пилка садова ручна Solid SW 16 ТМ Fiskars - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars</strong>&nbsp;для комплексного догляду за садом і ділянкою. Практичне рішення для прибирання листя, роботи з ґрунтом та обрізання деревини.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір включає великі граблі для листя M, універсальні садові граблі Solid та садову ручну пилку Solid SW 16. Граблі допомагають підтримувати порядок на ділянці та працювати з ґрунтом, а пилка призначена для обрізання гілок і роботи з деревиною. Інструменти доповнюють один одного та підходять для регулярного догляду за садом.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає три практичні інструменти для різних садових завдань.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та садового сміття. Широка робоча частина дозволяє швидко очищати газон і ділянку від рослинних залишків.</p> <p><a href="https://fiskars-gratis.com.ua/universalni-hrabli-fiskars-solid-1003466/"><strong>Граблі універсальні садові Fiskars Solid</strong></a></p> <p>Універсальні граблі для розпушування та вирівнювання ґрунту, підготовки грядок і виконання інших садових робіт. Підходять для регулярного використання на ділянці.</p> <p><a href="https://fiskars-gratis.com.ua/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376/"><strong>Пилка садова ручна Fiskars Solid SW 16</strong></a></p> <p>Компактна ручна пилка для обрізання гілок та роботи з деревиною. Зручна для садових робіт, коли потрібен точний і контрольований різ.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання основних робіт із догляду за садом.</p> <ol> <li> <p>Збирання листя, трави та садового сміття.</p> </li> <li> <p>Розпушування та вирівнювання ґрунту.</p> </li> <li> <p>Підготовка грядок і догляд за ділянкою.</p> </li> <li> <p>Обрізання гілок та робота з деревиною.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Три практичні інструменти для комплексного догляду за садом.</p> </li> <li> <p>Підходить для газону, городу та садової ділянки.</p> </li> <li> <p>Великі граблі зручні для прибирання значних площ.</p> </li> <li> <p>Універсальні граблі допомагають працювати з ґрунтом.</p> </li> <li> <p>Ручна пилка підходить для обрізання гілок і деревини.</p> </li> </ol>]]></description_ua>
+   </offer>
+<offer id="1023492105204" group_id="65489" available="true">
+    <url>https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18/</url>
+    <oldprice>4398</oldprice>
+    <price>2999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>70</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-68825027967585_+02c668ef12.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-83756400918725_+e678e0def8.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-12622172661488_+937825116e.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-26264702213912_+2ef6085e2f.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-77234154566525_+0515f0cfbe.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-62545845017552_+fdf84fbdc5.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/1/hrabli-velyki-dlia-lystia-m-pomaranchevisokyra-kolun-solid-a18-94316404074074_+bd21e07a68.png</picture>
+    <vendorCode>1023492105204</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Сокира-колун Solid A18 1052045]]></name>
+    <description><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Сокира-колун Solid A18 - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars</strong>&nbsp;для догляду за садом та роботи з деревиною. Практичне рішення для прибирання ділянки, заготівлі дров і виконання основних господарських завдань.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір включає великі граблі для листя M та сокиру-колун Solid A18. Граблі призначені для збирання листя, трави та садового сміття, а сокира &mdash; для розколювання деревини та заготівлі дров. Інструменти доповнюють один одного та підходять для використання в саду, на дачі й біля приватного будинку.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для різних видів садових і господарських робіт.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та іншого садового сміття. Широка робоча частина допомагає швидко очищати газон і ділянку від рослинних залишків.</p> <p><a href="https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/"><strong>Сокира-колун Fiskars Solid A18</strong></a></p> <p>Сокира-колун для розколювання колод і полін та заготівлі дров. Спеціальна форма леза допомагає ефективно розділяти деревину, а міцна конструкція підходить для регулярного використання.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання садових і господарських робіт.</p> <ol> <li> <p>Збирання листя, трави та садового сміття.</p> </li> <li> <p>Очищення газону та садової ділянки.</p> </li> <li> <p>Розколювання деревини та заготівля дров.</p> </li> <li> <p>Робота з колодами та полінами.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання граблів і сокири-колуна.</p> </li> <li> <p>Підходить для саду, дачі та приватної ділянки.</p> </li> <li> <p>Широкі граблі дозволяють швидко прибирати листя.</p> </li> <li> <p>Сокира ефективна для розколювання деревини.</p> </li> <li> <p>Універсальний набір для садових і господарських завдань.</p> </li> </ol>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Граблі великі для листя М помаранчеві 1023492 + Сокира-колун Solid A18 1052045]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Граблі великі для листя М помаранчеві+Сокира-колун Solid A18 - (штрихкод 6411501350282)</strong> - <strong>Набір Fiskars</strong>&nbsp;для догляду за садом та роботи з деревиною. Практичне рішення для прибирання ділянки, заготівлі дров і виконання основних господарських завдань.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір включає великі граблі для листя M та сокиру-колун Solid A18. Граблі призначені для збирання листя, трави та садового сміття, а сокира &mdash; для розколювання деревини та заготівлі дров. Інструменти доповнюють один одного та підходять для використання в саду, на дачі й біля приватного будинку.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для різних видів садових і господарських робіт.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та іншого садового сміття. Широка робоча частина допомагає швидко очищати газон і ділянку від рослинних залишків.</p> <p><a href="https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/"><strong>Сокира-колун Fiskars Solid A18</strong></a></p> <p>Сокира-колун для розколювання колод і полін та заготівлі дров. Спеціальна форма леза допомагає ефективно розділяти деревину, а міцна конструкція підходить для регулярного використання.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання садових і господарських робіт.</p> <ol> <li> <p>Збирання листя, трави та садового сміття.</p> </li> <li> <p>Очищення газону та садової ділянки.</p> </li> <li> <p>Розколювання деревини та заготівля дров.</p> </li> <li> <p>Робота з колодами та полінами.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання граблів і сокири-колуна.</p> </li> <li> <p>Підходить для саду, дачі та приватної ділянки.</p> </li> <li> <p>Широкі граблі дозволяють швидко прибирати листя.</p> </li> <li> <p>Сокира ефективна для розколювання деревини.</p> </li> <li> <p>Універсальний набір для садових і господарських завдань.</p> </li> </ol>]]></description_ua>
    </offer>
 <offer id="1000956107192" group_id="67489" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-zhyvoplotu-powergear-hs72lopata-sadova-klasychna-fiskars-fsc/</url>
@@ -4321,7 +4457,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>39</quantity_in_stock>
+    <quantity_in_stock>40</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-54600437581112_+6989279292.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-36793640419421_+e06a9430ef.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-98767789810734_+02ea94fc3a.png</picture>
@@ -4342,7 +4478,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-66856692547031_+f0de17be15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-52724028681852_+f6ef372b50.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-26853019685921_+84c62f42b9.png</picture>
@@ -4381,7 +4517,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>39</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-86642605311000_+ca12383c19.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-89409643592159_+6bfe4ec5df.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/sokyra-kolun-solid-a18-machete-compact-clearpath-64265084868992_+0a3e982128.png</picture>
@@ -4505,6 +4641,25 @@
     <name_ua><![CDATA[Набір Fiskars: Сокира-колун Solid A18 1052045 + Ніж філейний Gerber Ceviche 9" 1063145]]></name_ua>
     <description_ua><![CDATA[<p><strong>Сокира-колун Solid A18+Ніж Ceviche 9",E,Box,GRN,BLK - (штрихкод 6411501310835)</strong> - <strong>Сокира-колун Solid A18+Ніж Ceviche 9",E,Box,GRN,BLK</strong> -набір Fiskars та Gerbe<strong>r</strong>&nbsp;для роботи з деревиною та виконання господарських завдань. Практичне поєднання сокири-колуна для заготівлі дров і компактного ножа для повсякденного використання.</p> <p><strong>Опис набору</strong></p> <p>Набір включає сокиру-колун Fiskars Solid A18 та ніж Gerber Ceviche 9". Сокира призначена для розколювання деревини та заготівлі дров, а ніж підходить для різноманітних побутових, туристичних і господарських завдань. Інструменти доповнюють один одного та стануть у пригоді вдома, на дачі чи під час виїздів на природу.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для різних завдань. Кожен елемент має своє призначення та може використовуватися окремо.</p> <p><a href="https://fiskars-gratis.com.ua/sokyra-kolun-solid-a18/"><strong>Сокира-колун Fiskars Solid A18</strong></a></p> <p>Сокира-колун для розколювання колод і полін та заготівлі дров. Спеціальна форма леза спрямована на ефективне розколювання деревини, а міцна конструкція підходить для регулярного використання.</p> <p><a href="https://fiskars-gratis.com.ua/nizh-gerber-ceviche-9eboxgrnblk-1063145/"><strong>Ніж Gerber Ceviche 9", E, Box, GRN, BLK</strong></a></p> <p>Практичний ніж Gerber Ceviche для повсякденних і господарських завдань. Компактний формат робить його зручним для використання вдома, на природі та під час різних робіт, де потрібен надійний ріжучий інструмент.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання різноманітних господарських і побутових завдань.</p> <ol> <li> <p>Розколювання деревини та заготівля дров.</p> </li> <li> <p>Робота з колодами та полінами.</p> </li> <li> <p>Виконання побутових і господарських робіт ножем.</p> </li> <li> <p>Використання під час відпочинку на природі та виїздів за місто.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання сокири-колуна та ножа.</p> </li> <li> <p>Підходить для дому, дачі та відпочинку на природі.</p> </li> <li> <p>Сокира ефективна для розколювання деревини.</p> </li> <li> <p>Ніж зручний для повсякденних завдань.</p> </li> <li> <p>Два універсальні інструменти в одному наборі.</p> </li> </ol>]]></description_ua>
    </offer>
+<offer id="1027528102349" group_id="79489" available="true">
+    <url>https://fiskars-gratis.com.ua/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi/</url>
+    <oldprice>3699</oldprice>
+    <price>1499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>75</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-70860386536432_+d153e7aa15.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-96260386852426_+8bc07edb90.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-79179470127551_+08e280bb6b.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-18467658791252_+e7f1b34905.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-97122179690787_+ab7744cd18.png</picture>
+    <vendorCode>1027528102349</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Гілкоріз площинний телескопічний Solid L13 1027528 + Граблі великі для листя М помаранчеві 1023492]]></name>
+    <description><![CDATA[<p><strong>Сучкоріз площинний телескопічний Solid L13+Граблі великі для листя М помаранчеві - (штрихкод 6411501310835)</strong> - набір Fiskars&nbsp;для догляду за садом та підтримання чистоти на ділянці. Практичне рішення для обрізання гілок і прибирання листя та садового сміття.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір Fiskars включає сучкоріз площинний телескопічний Solid L13 та великі граблі для листя M. Сучкоріз призначений для обрізання гілок дерев і кущів, а граблі &mdash; для збирання опалого листя, трави та іншого садового сміття. Інструменти доповнюють один одного та підходять для регулярного догляду за ділянкою.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для садових робіт. Кожен елемент виконує свою функцію та допомагає підтримувати порядок на ділянці.</p> <p><a href="https://fiskars-gratis.com.ua/hilkoriz-ploshchynnyi-teleskopichnyi-fiskars-solid-l13/"><strong>Сучкоріз площинний телескопічний Fiskars Solid L13</strong></a></p> <p>Телескопічний сучкоріз для обрізання гілок дерев і кущів. Площинний тип різання забезпечує точний зріз, а телескопічна конструкція дозволяє працювати з гілками на висоті та у важкодоступних місцях.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та садового сміття. Широка робоча частина допомагає охоплювати більшу площу під час прибирання, що робить інструмент зручним для догляду за газоном і садом.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання основних робіт із догляду за садом.</p> <ol> <li> <p>Обрізання гілок дерев і кущів.</p> </li> <li> <p>Збирання опалого листя та трави.</p> </li> <li> <p>Очищення газону й садової ділянки.</p> </li> <li> <p>Підтримання порядку на території протягом сезону.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання сучкоріза та граблів.</p> </li> <li> <p>Підходить для саду, газону та дачної ділянки.</p> </li> <li> <p>Телескопічний сучкоріз зручний для роботи з гілками на висоті.</p> </li> <li> <p>Широкі граблі дозволяють швидко прибирати листя з великої площі.</p> </li> <li> <p>Універсальний набір для регулярного догляду за територією.</p> </li> </ol>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Гілкоріз площинний телескопічний Solid L13 1027528 + Граблі великі для листя М помаранчеві 1023492]]></name_ua>
+    <description_ua><![CDATA[<p><strong>Сучкоріз площинний телескопічний Solid L13+Граблі великі для листя М помаранчеві - (штрихкод 6411501310835)</strong> - набір Fiskars&nbsp;для догляду за садом та підтримання чистоти на ділянці. Практичне рішення для обрізання гілок і прибирання листя та садового сміття.</p> <p><strong>Опис набору Fiskars</strong></p> <p>Набір Fiskars включає сучкоріз площинний телескопічний Solid L13 та великі граблі для листя M. Сучкоріз призначений для обрізання гілок дерев і кущів, а граблі &mdash; для збирання опалого листя, трави та іншого садового сміття. Інструменти доповнюють один одного та підходять для регулярного догляду за ділянкою.</p> <p><strong>Що входить у комплект</strong></p> <p>Набір включає два практичні інструменти для садових робіт. Кожен елемент виконує свою функцію та допомагає підтримувати порядок на ділянці.</p> <p><a href="https://fiskars-gratis.com.ua/hilkoriz-ploshchynnyi-teleskopichnyi-fiskars-solid-l13/"><strong>Сучкоріз площинний телескопічний Fiskars Solid L13</strong></a></p> <p>Телескопічний сучкоріз для обрізання гілок дерев і кущів. Площинний тип різання забезпечує точний зріз, а телескопічна конструкція дозволяє працювати з гілками на висоті та у важкодоступних місцях.</p> <p><a href="https://fiskars-gratis.com.ua/hrabli-velyki-dlia-lystia-fiskars-m-pomaranchevi-1023492/"><strong>Граблі великі для листя Fiskars M</strong></a></p> <p>Великі граблі для збирання опалого листя, трави та садового сміття. Широка робоча частина допомагає охоплювати більшу площу під час прибирання, що робить інструмент зручним для догляду за газоном і садом.</p> <p><strong>Застосування</strong></p> <p>Набір використовується для виконання основних робіт із догляду за садом.</p> <ol> <li> <p>Обрізання гілок дерев і кущів.</p> </li> <li> <p>Збирання опалого листя та трави.</p> </li> <li> <p>Очищення газону й садової ділянки.</p> </li> <li> <p>Підтримання порядку на території протягом сезону.</p> </li> </ol> <p><strong>Основні переваги набору</strong></p> <ol> <li> <p>Практичне поєднання сучкоріза та граблів.</p> </li> <li> <p>Підходить для саду, газону та дачної ділянки.</p> </li> <li> <p>Телескопічний сучкоріз зручний для роботи з гілками на висоті.</p> </li> <li> <p>Широкі граблі дозволяють швидко прибирати листя з великої площі.</p> </li> <li> <p>Універсальний набір для регулярного догляду за територією.</p> </li> </ol>]]></description_ua>
+   </offer>
 <offer id="1027528107192" group_id="80489" available="true">
     <url>https://fiskars-gratis.com.ua/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13lopata-sadova-klasychna-fiskars-fsc/</url>
     <oldprice>2999</oldprice>
@@ -4529,7 +4684,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>61</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-82063784673484_+f66232f806.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-55987521617138_+ce5df357b5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/17/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-tesliarska-solid-a10-52927516409095_+b8dc6e7163.png</picture>
@@ -4548,7 +4703,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>74</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-68712988809834_+0b31b52540.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-46234444984194_+df1d982d30.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13sokyra-kolun-solid-a18-66343082443110_+89bfe7cbf2.png</picture>
@@ -4674,7 +4829,7 @@
     <price>2699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>44</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-86430322305283_+df1dfc80d4.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/skreper-dlja-sngu-fiskars-snowxpert-1062828-74397449416003_+bfe4bd4b0c.jpg</picture>
     <vendorCode>1062828</vendorCode>
@@ -6243,7 +6398,7 @@
     <price>3299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1200</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-83273511758279_+0a367f3a84.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-48600025396737_+8390e02e1b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/11/skreper-dlja-sngu-fiskars-x-series-1057178-54813182968000_+31aa695f5a.jpg</picture>
@@ -8464,7 +8619,7 @@
     <price>1669</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>245</quantity_in_stock>
+    <quantity_in_stock>244</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/38/multytul-gerber-armbar-slim-cut-1059830-68716007779025_+7f63368520.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/multytul-gerber-armbar-slim-cut-1059830-80372071397484_+b1565a5d22.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/38/multytul-gerber-armbar-slim-cut-1059830-17334816565323_+4f2a6a5f43.jpg</picture>
@@ -9008,7 +9163,7 @@
     <price>3999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>808</quantity_in_stock>
+    <quantity_in_stock>807</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-63780900637716_+75525b7782.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-1000773-98312023505074_+813f2acc62.png</picture>
     <dimensions>
@@ -9055,7 +9210,7 @@
     <price>799</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>299</quantity_in_stock>
+    <quantity_in_stock>178</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-42051246428676_+d33cdbe56a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-97758557219523_+2578e4aa15.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/25/vydelka-turystychna-gerber-devour-1028483-78863889484994_+89e8b4d4a5.jpg</picture>
@@ -9327,7 +9482,7 @@
     <price>1899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/37/nizh-paraframe-minivise-40057652861407_+441a2b911e.jpg</picture>
     <dimensions>
      <weight unit="kg">0.3</weight>
@@ -9392,7 +9547,7 @@
     <price>1199</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/shchitka-sylikonova-dlia-tvaryn-fiskars-2-6-19l-1816520-19949308723507_+ef08531431.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/shchitka-sylikonova-dlia-tvaryn-fiskars-2-6-19l-1816520-14896186801593_+11eb0c30f6.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/shchitka-sylikonova-dlia-tvaryn-fiskars-2-6-19l-1816520-41587634878457_+dbfc746b32.jpg</picture>
@@ -9415,7 +9570,7 @@
     <price>1199</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/4/zasib-dlia-rozplutuvannia-rozplutuvach-dlia-tvaryn-fiskars-2-6-19l-1816506-29339940044536_+86d4a5677e.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/4/zasib-dlia-rozplutuvannia-rozplutuvach-dlia-tvaryn-fiskars-2-6-19l-1816506-34032061364411_+dd836bc0c0.jpg</picture>
     <dimensions>
@@ -9459,7 +9614,7 @@
     <price>1199</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sumka-dlia-zberihannia-instrumentiv-dlia-hruminhu-fiskars-2-6-19l-1816544-55397096399844_+7974f3c32c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sumka-dlia-zberihannia-instrumentiv-dlia-hruminhu-fiskars-2-6-19l-1816544-47667126360409_+2662186932.jpg</picture>
     <dimensions>
@@ -9481,7 +9636,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/8/kusachky-velyki-dlia-kihtiv-tvaryn-fiskars-2-6-19l-1816483-21980176405223_+61b33ae7cd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/8/kusachky-velyki-dlia-kihtiv-tvaryn-fiskars-2-6-19l-1816483-11302373923839_+51e6451da7.jpg</picture>
     <dimensions>
@@ -9498,12 +9653,12 @@
     <description_ua><![CDATA[<article data-scroll-anchor="false" data-testid="conversation-turn-17" data-turn="user" data-turn-id="3f36e1f7-214d-4254-b13f-8799e9026099" dir="auto" tabindex="-1"></article><article data-scroll-anchor="true" data-testid="conversation-turn-18" data-turn="assistant" data-turn-id="request-69b34cbf-a33c-8331-8c2a-2d7e0ab1d4ae-5" dir="auto" tabindex="-1"><p data-end="295" data-start="0"><span style="font-size:18px;"><strong data-end="54" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Кусачки великі для кігтів тварин Fiskars , 2/6, 19L 2009132</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 0046561816483)</span> &mdash; ручний інструмент для підстригання кігтів у домашніх тварин під час регулярного догляду. Використовуються для акуратного вкорочення кігтів у собак, котів та інших домашніх тварин у побутових умовах або під час базових процедур грумінгу.</span></p> <p data-end="523" data-start="297"><span style="font-size:18px;"><strong data-end="313" data-start="297">Призначення:</strong></span><span style="font-size:14px;"> підходять для підстригання відрослих кігтів, підтримання їх оптимальної довжини та запобігання надмірному стиранню або деформації під час руху тварини. Застосовуються у процесі регулярного догляду за лапами.</span></p> <p data-end="746" data-start="525"><span style="font-size:18px;"><strong data-end="541" data-start="525">Конструкція:</strong></span><span style="font-size:14px;"> інструмент оснащений ріжучим механізмом кусачкового типу, що забезпечує контрольоване стискання лез під час обрізання кігтя. Форма ріжучої частини дозволяє точно позиціонувати інструмент під час роботи.</span></p> <p data-end="931" data-start="748"><span style="font-size:18px;"><strong data-end="762" data-start="748">Матеріали:</strong> </span><span style="font-size:14px;">леза виготовлені зі сталі, стійкої до регулярного використання. Руків&rsquo;я адаптовані для стабільного утримання інструмента та контрольованого зусилля під час обрізання.</span></p> <p data-end="1094" data-is-last-node="" data-is-only-node="" data-start="933"><span style="font-size:18px;"><strong data-end="949" data-start="933">Особливості:</strong></span><span style="font-size:14px;"> інструмент призначений для систематичного догляду за домашніми тваринами та використовується як частина базового набору аксесуарів для грумінгу.</span></p> </article>]]></description_ua>
     <param name="Гарантия">24 мес.</param>
    </offer>
-<offer id="2009130" group_id="7504" available="">
+<offer id="2009130" group_id="7504" available="true">
     <url>https://fiskars-gratis.com.ua/kusachky-dlia-kihtiv-tvaryn-fiskars-2-6-19l-1816476/</url>
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/9/kusachky-dlia-kihtiv-tvaryn-fiskars-2-6-19l-1816476-86760677284993_+4c79a29113.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/9/kusachky-dlia-kihtiv-tvaryn-fiskars-2-6-19l-1816476-98965090991984_+e21c68fefc.jpg</picture>
     <dimensions>
@@ -9571,7 +9726,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1194</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/nozhytsi-priami-dlia-tvaryn-fiskars-2-6-19l-1816452-71856194063740_+b99da2d1ee.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/nozhytsi-priami-dlia-tvaryn-fiskars-2-6-19l-1816452-81481929345795_+48d5b18bc4.jpg</picture>
     <dimensions>
@@ -10104,7 +10259,7 @@
     <price>630</price>
     <currencyId>UAH</currencyId>
     <categoryId>1144</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-ff-dlia-miakoho-syru-29859177223056_+70b2739ef2.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/nizh-ff-dlia-miakoho-syru-44013081673304_+c45e5441ba.png</picture>
     <dimensions>
@@ -10215,7 +10370,7 @@
     <price>3865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>412</quantity_in_stock>
+    <quantity_in_stock>419</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-33434838095190_+9f34370262.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-60186051108908_+6f09f7c9f8.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/shchyptsi-dlia-hrylia-norden-grill-33631942862025_+9ee1c696dc.png</picture>
@@ -11183,7 +11338,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>509</quantity_in_stock>
+    <quantity_in_stock>504</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -11385,13 +11540,13 @@
     <name_ua><![CDATA[Набір ножів для стейку 6шт (1062000)]]></name_ua>
     <description_ua><![CDATA[<p data-end="280" data-start="20"><strong data-end="70" data-start="20">Набір ножів для стейку Fiskars 6 шт. (1062000)</strong>&nbsp;&mdash; практичний комплект із шести однакових столових ножів для нарізання та сервірування стейків, м&#39;ясних і інших страв. Ножі мають гострі зубчасті леза, які легко розрізають м&#39;ясо, не пошкоджуючи його структуру.</p> <p data-end="389" data-start="282"><strong data-end="298" data-start="282">Призначення:</strong>&nbsp;для нарізання та сервірування стейків, м&#39;яса, птиці, ковбасних виробів та інших продуктів.</p> <p data-end="555" data-start="391"><strong data-end="407" data-start="391">Конструкція:</strong>&nbsp;ножі оснащені зубчастими лезами, які забезпечують ефективне нарізання м&#39;ясних страв. Ергономічні ручки забезпечують комфортне та надійне утримання.</p> <p data-end="637" data-start="557"><strong data-end="571" data-start="557">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p> <p data-end="764" data-start="639"><strong data-end="655" data-start="639">Особливості:</strong>&nbsp;6 однакових ножів у комплекті, зубчасте лезо, ергономічна форма ручки та зручність у щоденному використанні.</p> <p data-end="810" data-start="766"><strong data-end="783" data-start="766">Комплектація:</strong>&nbsp;ніж для стейку &mdash;&nbsp;<strong data-end="810" data-start="801">6 шт.</strong></p>]]></description_ua>
    </offer>
-<offer id="1062002" group_id="72493" available="true">
+<offer id="1062002" group_id="72493" available="">
     <url>https://fiskars-gratis.com.ua/nabir-nozhiv-dlia-steiku-6sht-chervoni/</url>
     <oldprice>1226</oldprice>
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/37/nabir-nozhiv-dlia-steiku-6sht-chervoni-48969342318790_+d1016a8732.png</picture>
     <dimensions>
      <weight unit="kg">0.5</weight>
@@ -13181,12 +13336,12 @@
     <name_ua><![CDATA[Ножиці для важких робіт із зазубреним лезом Fiskars Amplify 21 см (1020224)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Ножиці для важких робіт із зазубреним лезом Fiskars Amplify 21 см</span></strong></p> <p>Ножиці для щільних матеріалів від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходять для різання бляхи, сітки, кабелю, дроту, пластику, картону та інших твердих матеріалів у ремонті, будівництві й монтажі.</p> <p><strong>Конструкція:</strong>&nbsp;важіль у конструкції підсилює зусилля руки, а ручки дають надійний хват. Фіксатор тримає ножиці закритими при зберіганні. Краї металу після різу гострі, тому краще працювати в рукавицях і окулярах.</p> <p><strong>Матеріали:</strong>&nbsp;леза з нержавіючої сталі, ручки з армованого пластику з м'якими накладками.</p> <p><strong>Особливості:</strong>&nbsp;ці ножиці Fiskars розраховані на щільні матеріали, які звичайні ножиці не беруть: форма лез концентрує зусилля в точці різу.</p> <p><strong>Комплектація:</strong>&nbsp;Ножиці для важких робіт із зазубреним лезом Fiskars Amplify 21 см   1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1027206" group_id="146489" available="true">
+<offer id="1027206" group_id="146489" available="">
     <url>https://fiskars-gratis.com.ua/nozhytsi-dlia-skladnykh-zavdan-fiskars-powerarc-1027206/</url>
     <price>1599</price>
     <currencyId>UAH</currencyId>
     <categoryId>1177</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/27/nozhic-dlja-skladnix-zavdan-fiskars-powerarc-1027206-18681998895257_+a74ffc9e19.jpg</picture>
     <vendorCode>1027206</vendorCode>
     <vendor>Fiskars</vendor>
@@ -13989,7 +14144,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>68</quantity_in_stock>
+    <quantity_in_stock>69</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-40006791030374_+70af892265.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-53025286056687_+1951527688.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/13/nabr-fiskars-lopata-klasichna-drenazhna-u-podarunok-sokira-kolun-solid-a18-18390958336987_+9af9d53221.jpg</picture>
@@ -14072,6 +14227,43 @@
     <description><![CDATA[<p><strong>Набір Fiskars: граблі для листя ERGO + у подарунок сокира теслярська Solid A10</strong> &mdash; комплект для сезонного прибирання двору та дрібних робіт з деревиною.</p>    <p><strong>Опис набору</strong></p>    <p>Граблями збирають листя, траву й гілки з газону, доріжок і клумб. Теслярською сокирою обрубують сучки, обтісують кілки й жердини, колють тріску для розпалювання. Набір зручно мати на дачі, у приватному будинку чи брати з собою на відпочинок.</p>    <p><strong>Що входить у комплект</strong></p>    <p><strong>Граблі для листя Fiskars ERGO (1002177)</strong></p>    <p>Віялові граблі з пружними зубцями та широким захопленням. Зубці не пошкоджують газон, а вигнутий держак дозволяє працювати рівніше, з меншим навантаженням на спину.</p>    <p><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></p>    <p>Компактна сокира для точної роботи з деревиною. Загострене лезо підходить для обтісування та рубання невеликих гілок, вкорочений держак зручний в обмеженому просторі. Для безпечного зберігання на лезо вдягають чохол.</p>    <p><strong>Кому підійде</strong></p>    <p>Власникам ділянок, які самі прибирають двір і виконують дрібні столярні роботи, а також тим, хто відпочиває на природі.</p>    <p><strong>Комплектація</strong></p>    <ul>   <li>Граблі для листя Fiskars ERGO (1002177) &mdash; 1 шт.</li>   <li>Сокира теслярська Fiskars Solid A10 (1051085) &mdash; 1 шт., у подарунок</li>  </ul>  ]]></description>
     <name_ua><![CDATA[Набір Fiskars: граблі для листя ERGO + у подарунок сокира теслярська Solid A10]]></name_ua>
     <description_ua><![CDATA[<p><strong>Набір Fiskars: граблі для листя ERGO + у подарунок сокира теслярська Solid A10</strong> &mdash; комплект для сезонного прибирання двору та дрібних робіт з деревиною.</p>    <p><strong>Опис набору</strong></p>    <p>Граблями збирають листя, траву й гілки з газону, доріжок і клумб. Теслярською сокирою обрубують сучки, обтісують кілки й жердини, колють тріску для розпалювання. Набір зручно мати на дачі, у приватному будинку чи брати з собою на відпочинок.</p>    <p><strong>Що входить у комплект</strong></p>    <p><strong>Граблі для листя Fiskars ERGO (1002177)</strong></p>    <p>Віялові граблі з пружними зубцями та широким захопленням. Зубці не пошкоджують газон, а вигнутий держак дозволяє працювати рівніше, з меншим навантаженням на спину.</p>    <p><strong>Сокира теслярська Fiskars Solid A10 (1051085)</strong></p>    <p>Компактна сокира для точної роботи з деревиною. Загострене лезо підходить для обтісування та рубання невеликих гілок, вкорочений держак зручний в обмеженому просторі. Для безпечного зберігання на лезо вдягають чохол.</p>    <p><strong>Кому підійде</strong></p>    <p>Власникам ділянок, які самі прибирають двір і виконують дрібні столярні роботи, а також тим, хто відпочиває на природі.</p>    <p><strong>Комплектація</strong></p>    <ul>   <li>Граблі для листя Fiskars ERGO (1002177) &mdash; 1 шт.</li>   <li>Сокира теслярська Fiskars Solid A10 (1051085) &mdash; 1 шт., у подарунок</li>  </ul>  ]]></description_ua>
+   </offer>
+<offer id="1024458100131" group_id="163489" available="true">
+    <url>https://fiskars-gratis.com.ua/nabir-fiskars-skovoroda-handy-28-sm-u-podarunok-nabir-nozhiv-control-2-sht/</url>
+    <oldprice>2599</oldprice>
+    <price>1900</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>11</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-29746377810170_+980792ae57.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-58840608683572_+bd8dc7bec0.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-46738663098638_+536992a7f2.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/18/nabr-fiskars-skovoroda-handy-28-sm-u-podarunok-nabr-nozhv-control-2-sht-36823682506263_+0ac8ed71c1.jpg</picture>
+    <vendorCode>1024458100131</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; сковорода з антипригарним покриттям і два ножі Control   щоб одразу почати готувати.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars Handy 28 см</strong></p> <p>Сковорода на 28 см з антипригарним покриттям для смаження, тушкування й розігріву; легко миється.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач   один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>смаження й тушкування;</p></li><li><p>нарізання овочів, м яса, сиру;</p></li><li><p>чищення продуктів;</p></li><li><p>приготування на кожен день.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>посуд і ножі Fiskars;</p></li><li><p>ножі   у подарунок;</p></li><li><p>подарунок для першої кухні.</p></li></ul>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</span></strong></p> <p><strong>Набір Fiskars: Сковорода Handy 28 см + у подарунок набір ножів Control, 2 шт</strong>&nbsp;&mdash; сковорода з антипригарним покриттям і два ножі Control   щоб одразу почати готувати.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Сковорода Fiskars Handy 28 см</strong></p> <p>Сковорода на 28 см з антипригарним покриттям для смаження, тушкування й розігріву; легко миється.</p> <p><strong>Ножі Fiskars Control, 2 шт</strong></p> <p>Два кухонні ножі для щоденних задач   один для нарізання, інший для чищення та дрібної роботи.</p> <p><strong>Для чого</strong></p><ul><li><p>смаження й тушкування;</p></li><li><p>нарізання овочів, м яса, сиру;</p></li><li><p>чищення продуктів;</p></li><li><p>приготування на кожен день.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>посуд і ножі Fiskars;</p></li><li><p>ножі   у подарунок;</p></li><li><p>подарунок для першої кухні.</p></li></ul>]]></description_ua>
+   </offer>
+<offer id="1000773102352" group_id="164489" available="true">
+    <url>https://fiskars-gratis.com.ua/nabir-fiskars-5-nozhiv-i-nozhytsi-kitchen-devils-u-derevyanomu-blotsi-u-podarunok-nabir-stolovykh-lozhok-dinamik-6-sht/</url>
+    <oldprice>4998</oldprice>
+    <price>3999</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1192</categoryId>
+    <quantity_in_stock>13</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-41346931380701_+8e26d9606c.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-28801491062649_+f22654980c.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-67015793602699_+b2b71bd8ea.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-58465360611644_+f804aed148.png</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/19/nabr-fiskars-5-nozhv-nozhic-kitchen-devils-u-derevjanomu-bloc-u-podarunok-nabr-stolovix-lozhok-dinamik-6-sht-12338092904339_+f8a7e2e1eb.png</picture>
+    <vendorCode>1000773102352</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев'яному блоці + у подарунок набір столових ложок Dinamik, 6 шт]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</span></strong></p> <p><strong>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</strong>&nbsp;&mdash; ножі з ножицями в дерев яному блоці та шість столових ложок   набір для кухні й столу.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ножі Fiskars Kitchen Devils у дерев&#x27;яному блоці (5 ножів + ножиці)</strong></p> <p>Базовий кухонний комплект: п ять ножів під різні продукти та ножиці. Блок із дерева тримає їх на столі в порядку й береже леза.</p> <p><strong>Столові ложки Dinamik, 6 шт</strong></p> <p>Шість ложок із чорними ручками для щоденного столу.</p> <p><strong>Для чого</strong></p><ul><li><p>нарізання продуктів;</p></li><li><p>різання зелені й упаковок;</p></li><li><p>сервірування на кожен день;</p></li><li><p>облаштування кухні з нуля.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>ножі, ножиці й підставка разом;</p></li><li><p>ложки   у подарунок;</p></li><li><p>подарунок на новосілля чи свята.</p></li></ul>]]></description>
+    <name_ua><![CDATA[Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев'яному блоці + у подарунок набір столових ложок Dinamik, 6 шт]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</span></strong></p> <p><strong>Набір Fiskars: 5 ножів і ножиці Kitchen Devils у дерев&#x27;яному блоці + у подарунок набір столових ложок Dinamik, 6 шт</strong>&nbsp;&mdash; ножі з ножицями в дерев яному блоці та шість столових ложок   набір для кухні й столу.</p> <p><strong>Що входить у набір</strong></p> <p><strong>Ножі Fiskars Kitchen Devils у дерев&#x27;яному блоці (5 ножів + ножиці)</strong></p> <p>Базовий кухонний комплект: п ять ножів під різні продукти та ножиці. Блок із дерева тримає їх на столі в порядку й береже леза.</p> <p><strong>Столові ложки Dinamik, 6 шт</strong></p> <p>Шість ложок із чорними ручками для щоденного столу.</p> <p><strong>Для чого</strong></p><ul><li><p>нарізання продуктів;</p></li><li><p>різання зелені й упаковок;</p></li><li><p>сервірування на кожен день;</p></li><li><p>облаштування кухні з нуля.</p></li></ul> <p><strong>Переваги</strong></p><ul><li><p>ножі, ножиці й підставка разом;</p></li><li><p>ложки   у подарунок;</p></li><li><p>подарунок на новосілля чи свята.</p></li></ul>]]></description_ua>
    </offer>
 <offer id="1057760102102" group_id="165489" available="true">
     <url>https://fiskars-gratis.com.ua/nabir-fiskars-hilkoriz-i-sekator-singlestep-u-podarunok-vylka-dlia-posadky-white-i-sadovyi-sovok-srp/</url>
