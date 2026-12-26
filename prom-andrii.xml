@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 22:35">
+<yml_catalog date="2026-12-26 02:47">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -544,7 +544,7 @@
     <price>2199</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-dlia-kushchiv-singlestep-hs22-91351692354029_+46d7768a8b.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/22/nozhytsi-dlia-kushchiv-singlestep-hs22-63454915878333_+eb5770e006.jpg</picture>
     <dimensions>
@@ -746,7 +746,7 @@
     <price>1777</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>203</quantity_in_stock>
+    <quantity_in_stock>204</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-69400811095303_+90e650892c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/1/sekator-ploshchynnyi-fiskars-smartfit-p541-1057169-48928306012836_+14ad4c1792.jpg</picture>
     <dimensions>
@@ -898,7 +898,7 @@
     <price>2099</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/pyla-sadova-ruchna-fiskars-sw37-1028374-77726564668057_+8552072805.jpg</picture>
     <dimensions>
      <weight unit="kg">0.6</weight>
@@ -1198,7 +1198,7 @@
     <price>1480</price>
     <currencyId>UAH</currencyId>
     <categoryId>1089</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/97691778748947_+1c9b651bde.png</picture>
     <dimensions>
      <weight unit="kg">0.6</weight>
@@ -1782,7 +1782,7 @@
     <price>2999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-32125989159834_+30647d96da.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-67637309688726_+5f686b7f1a.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/nabir-nozhiv-v-derevianomu-blotsi-fiskars-kitchen-devil-podarunok-skovoroda-steel-28-sm-37978057592319_+5ced897da8.jpeg</picture>
@@ -1879,7 +1879,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-30544758468568_+f62d0c22e8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-62443548234430_+4479095865.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/18/hilkoriz-ploshchynnyi-z-nozhytsiamy-na-kintsi-fiskars-powergear-m-l76-podarunok-nizh-skladanyi-gerber-asada-55290915676111_+f24892b7af.jpeg</picture>
@@ -2215,7 +2215,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>142</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -2658,7 +2658,7 @@
     <price>1469</price>
     <currencyId>UAH</currencyId>
     <categoryId>1132</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/hrabli-sadovi-ergonomic-1004809-68529857771138_+ff8f5607ad.jpeg</picture>
     <dimensions>
      <weight unit="kg">2.1</weight>
@@ -3478,7 +3478,7 @@
     <price>3829</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-15329370515422_+82cb34b8ca.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-78490512956054_+0368de5cea.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/skovoroda-hard-face-26-sm-92676633369236_+58a6cd94f3.png</picture>
@@ -3776,7 +3776,7 @@
     <price>2189</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/nozhytsi-form-dlia-ptytsi-z-ruchkamy-softouch-45527116533676_+c69d1af98b.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/60099665377462_+8e7424da52.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/20501150148320_+2d46dff7cd.png</picture>
@@ -4270,7 +4270,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-66822550593995_+6a92c49465.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-67903323560117_+97b42a89cf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-94299321922368_+72f76e14e0.png</picture>
@@ -4478,7 +4478,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-66856692547031_+f0de17be15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-52724028681852_+f6ef372b50.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/sekator-fiskars-softgrip-mpylka-sadova-ruchna-solid-sw-16-tm-fiskars-26853019685921_+84c62f42b9.png</picture>
@@ -4584,7 +4584,7 @@
     <price>3499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>70</quantity_in_stock>
+    <quantity_in_stock>72</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-28568877624496_+051bc719db.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-38119201586292_+87d4d88b48.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/12/sokyra-kolun-solid-a18hrabli-universaln-sadovi-solid-50017954335258_+65dcc6bba5.png</picture>
@@ -5541,7 +5541,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1132</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/34/grabl-dlja-listja-fiskars-solid-l-1003465-58201387569383_+0657e00c66.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/34/grabl-dlja-listja-fiskars-solid-l-1003465-74870032371681_+b1e899e947.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/34/grabl-dlja-listja-fiskars-solid-l-1003465-52584854125136_+a2164d8f88.jpg</picture>
@@ -6258,6 +6258,20 @@
     <name_ua><![CDATA[Лопата мала Fiskars Ergonomic (1066714)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата мала Fiskars Ergonomic</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p> <p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата мала Fiskars Ergonomic   1 шт.</p>]]></description_ua>
    </offer>
+<offer id="1066718" group_id="40464" available="true">
+    <url>https://fiskars-gratis.com.ua/lopata-sovkova-fiskars-solid-1066718/</url>
+    <price>1499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1087</categoryId>
+    <quantity_in_stock>1</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-sovkova-fiskars-solid-1066718-80839702278730_+dff016b9f1.jpg</picture>
+    <vendorCode>1066718</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description>
+    <name_ua><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description_ua>
+   </offer>
 <offer id="1066717" group_id="41464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-z-zakruhlenym-lezom-fiskars-solid-metal-1066717/</url>
     <price>1499</price>
@@ -6273,6 +6287,21 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата з закругленим лезом Fiskars Solid Metal</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;цільнометалева конструкція: і робоча частина, і держак зі сталі.</p> <p><strong>Особливості:</strong>&nbsp;solid Metal розрахований на важкий ґрунт і великі навантаження, де дерев'яний держак міг би не витримати.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата з закругленим лезом Fiskars Solid Metal   1 шт.</p>]]></description>
     <name_ua><![CDATA[Лопата з закругленим лезом Fiskars Solid Metal (1066717)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата з закругленим лезом Fiskars Solid Metal</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням.</p> <p><strong>Матеріали:</strong>&nbsp;цільнометалева конструкція: і робоча частина, і держак зі сталі.</p> <p><strong>Особливості:</strong>&nbsp;solid Metal розрахований на важкий ґрунт і великі навантаження, де дерев'яний держак міг би не витримати.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата з закругленим лезом Fiskars Solid Metal   1 шт.</p>]]></description_ua>
+   </offer>
+<offer id="1057187" group_id="54464" available="true">
+    <url>https://fiskars-gratis.com.ua/lopata-teleskopichna-dlia-avtomobilia-fiskars-x-series-1057187/</url>
+    <price>2499</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>1200</categoryId>
+    <quantity_in_stock>1</quantity_in_stock>
+    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-64694129435074_+82bf89f1b5.jpg</picture>
+    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-86083837997687_+b2ce2f6024.jpg</picture>
+    <vendorCode>1057187</vendorCode>
+    <vendor>Fiskars</vendor>
+    <name><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name>
+    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
+    <name_ua><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name_ua>
+    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1001574" group_id="51464" available="true">
     <url>https://fiskars-gratis.com.ua/lopata-dlia-avtomobilia-ta-kempinhu-fiskars-1001574/</url>
@@ -7956,20 +7985,6 @@
     <name_ua><![CDATA[Сковорода Fiskars Hard Face 26 см (1052223)]]></name_ua>
     <description_ua><![CDATA[<p><strong>Сковорода Fiskars Hard Face 26 см</strong>   сковорода з особливо міцним антипригарним покриттям.</p><h3>Для чого</h3><p>Повсякденне смаження м'яса, риби, овочів і яєць.</p><h3>Конструкція</h3><ul><li>Товсте дно рівномірно розподіляє тепло.</li><li>Ергономічна ручка.</li></ul><h3>Матеріали</h3><p>Алюмінієвий корпус з антипригарним покриттям Hard Face.</p><h3>Переваги</h3><p>Покриття стійке до подряпин і зносу, сковорода легко очищується.</p><p><strong>Комплектація:</strong> сковорода Fiskars Hard Face 26 см   1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1066718" group_id="40464" available="">
-    <url>https://fiskars-gratis.com.ua/lopata-sovkova-fiskars-solid-1066718/</url>
-    <price>1499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1087</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/47/lopata-sovkova-fiskars-solid-1066718-80839702278730_+dff016b9f1.jpg</picture>
-    <vendorCode>1066718</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description>
-    <name_ua><![CDATA[Лопата совкова Fiskars Solid (1066718)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата совкова Fiskars Solid</span></strong></p> <p>Садова лопата від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;підходить для перекопування городу, викопування ям під саджанці, посадки дерев і кущів, перенесення ґрунту, піску, компосту та інших сипких матеріалів. Вид полотна підказує задачу: штикове для копання, совкове для перекидання, пряме для рівних стінок траншеї.</p> <p><strong>Конструкція:</strong>&nbsp;на верхньому краю полотна є площадка під ногу, що полегшує заглиблення у твердий ґрунт. Держак з'єднаний з полотном жорстко, тому лопата не люфтить під навантаженням. Совкове полотно з бортиками не дає сипкому матеріалу зісипатися.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid   базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Лопата совкова Fiskars Solid   1 шт.</p>]]></description_ua>
-   </offer>
 <offer id="1057393" group_id="53464" available="">
     <url>https://fiskars-gratis.com.ua/lopata-avtomobilna-fiskars-x-series-dlia-prybyrannia-snihu-1057393/</url>
     <price>2199</price>
@@ -7983,21 +7998,6 @@
     <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description>
     <name_ua><![CDATA[Лопата автомобільна Fiskars X-series для прибирання снігу (1057393)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата автомобільна Fiskars X-series для прибирання снігу</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата автомобільна Fiskars X-series для прибирання снігу &mdash; 1 шт.</p>  ]]></description_ua>
-   </offer>
-<offer id="1057187" group_id="54464" available="">
-    <url>https://fiskars-gratis.com.ua/lopata-teleskopichna-dlia-avtomobilia-fiskars-x-series-1057187/</url>
-    <price>2499</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>1200</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-64694129435074_+82bf89f1b5.jpg</picture>
-    <picture>https://fiskars-gratis.com.ua/content/images/50/lopata-teleskopchna-dlja-avtomoblja-fiskars-x-series-1057187-86083837997687_+b2ce2f6024.jpg</picture>
-    <vendorCode>1057187</vendorCode>
-    <vendor>Fiskars</vendor>
-    <name><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name>
-    <description><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description>
-    <name_ua><![CDATA[Лопата телескопічна для автомобіля Fiskars X-series (1057187)]]></name_ua>
-    <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Лопата телескопічна для автомобіля Fiskars X-series</span></strong></p>    <p>Інструмент для розчищення снігу від фінського бренду Fiskars.</p>    <p><strong>Призначення:</strong>&nbsp;знадобиться взимку для прибирання снігу біля будинку, на доріжках, ганку, біля гаража, а також для очищення авто від снігу та льоду.</p>    <p><strong>Конструкція:</strong>&nbsp;профіль полотна дозволяє і зсувати сніг, і набирати його для перекидання. Кромка захищена від стирання, а матеріали розраховані на мороз. Довжина ручки регулюється під зріст і задачу. Невеликий розмір дозволяє тримати її в багажнику на випадок заметів.</p>    <p><strong>Матеріали:</strong>&nbsp;полотно з морозостійкого пластику з укріпленим краєм, держак з легкого алюмінію чи композиту.</p>    <p><strong>Особливості:</strong>&nbsp;зимовий інструмент Fiskars зроблений з матеріалів, які на морозі не стають крихкими, а невелика вага дозволяє довше прибирати сніг без утоми.</p>    <p><strong>Комплектація:</strong>&nbsp;Лопата телескопічна для автомобіля Fiskars X-series &mdash; 1 шт.</p>  ]]></description_ua>
    </offer>
 <offer id="1079857" group_id="50464" available="">
     <url>https://fiskars-gratis.com.ua/lopata-dlia-snihu-avtomobilna-fiskars-fius-1079857/</url>
@@ -9983,7 +9983,7 @@
     <price>1600</price>
     <currencyId>UAH</currencyId>
     <categoryId>1185</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/rozpryskuvach-vodozberihaiuchyi-fiskars-1023659-87663347206152_+f3b3c11ecc.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/rozpryskuvach-vodozberihaiuchyi-fiskars-1023659-58493377216220_+8d99ca1b87.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/rozpryskuvach-vodozberihaiuchyi-fiskars-1023659-41186296730888_+ab5780bc67.jpg</picture>
@@ -11039,7 +11039,7 @@
     <price>479</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopatka-kukhona-53631507946541_+581fa85e23.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopatka-kukhona-52964438541598_+6bbd426fe0.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/47/lopatka-kukhona-80305467182757_+57872acb8c.png</picture>
@@ -11338,7 +11338,7 @@
     <price>999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>504</quantity_in_stock>
+    <quantity_in_stock>505</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-73482050415767_+7f9d9f3c0a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-62165238128662_+7b4f17dcbf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/19/nabir-fiskars-singlestep-hilkoriz-ploshchynnyi-sl28-sekator-ploshchynnyi-p26-85298417820742_+e0b770c847.png</picture>
@@ -13874,7 +13874,7 @@
     <price>1090</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/tochilo-dlja-nozhv-fiskars-essential-1065598-82677918056069_+282b8c523a.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/tochilo-dlja-nozhv-fiskars-essential-1065598-80104106468650_+c724fce0fd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/35/tochilo-dlja-nozhv-fiskars-essential-1065598-83615272835097_+3019197082.jpg</picture>
