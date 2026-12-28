@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-27 23:32">
+<yml_catalog date="2026-12-28 05:20">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -5482,7 +5482,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>72</stock_quantity>
+        <stock_quantity>88</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
@@ -5839,8 +5839,44 @@
         <article>1071626</article>
         <name>Набір столових приладів Fiskars All Steel, 24 предмети (1071626)</name>
         <name_ua>Набір столових приладів Fiskars All Steel, 24 предмети (1071626)</name_ua>
-        <description><![CDATA[<p><strong>Набір столових приладів Fiskars All Steel, 24 предмети</strong> — повний комплект на 6 персон у сучасному скандинавському дизайні.</p><h3>Для чого</h3><p>Щоденна сервіровка та святкові застілля.</p><h3>Що в наборі</h3><p>Столові ножі, виделки, ложки та чайні ложки — по 6 штук кожного виду. Прилади збалансовані та зручно лежать у руці.</p><h3>Матеріали</h3><p>Нержавіюча сталь.</p><h3>Переваги</h3><p>Лаконічний дизайн серії All Steel, стійкість до корозії. Можна мити в посудомийній машині.</p><p><strong>Комплектація:</strong> ножі — 6 шт., виделки — 6 шт., ложки — 6 шт., чайні ложки — 6 шт.</p>]]></description>
-        <description_ua><![CDATA[<p><strong>Набір столових приладів Fiskars All Steel, 24 предмети</strong> — повний комплект на 6 персон у сучасному скандинавському дизайні.</p><h3>Для чого</h3><p>Щоденна сервіровка та святкові застілля.</p><h3>Що в наборі</h3><p>Столові ножі, виделки, ложки та чайні ложки — по 6 штук кожного виду. Прилади збалансовані та зручно лежать у руці.</p><h3>Матеріали</h3><p>Нержавіюча сталь.</p><h3>Переваги</h3><p>Лаконічний дизайн серії All Steel, стійкість до корозії. Можна мити в посудомийній машині.</p><p><strong>Комплектація:</strong> ножі — 6 шт., виделки — 6 шт., ложки — 6 шт., чайні ложки — 6 шт.</p>]]></description_ua>
+        <description><![CDATA[<p><strong>Набір столових приладів Fiskars All Steel, 24 предмети</strong> &mdash; повний комплект на 6 персон у сучасному скандинавському дизайні.</p>
+
+<h3>Для чого</h3>
+
+<p>Щоденна сервіровка та святкові застілля.</p>
+
+<h3>Що в наборі</h3>
+
+<p>Столові ножі, виделки, ложки та чайні ложки &mdash; по 6 штук кожного виду. Прилади збалансовані та зручно лежать у руці.</p>
+
+<h3>Матеріали</h3>
+
+<p>Нержавіюча сталь.</p>
+
+<h3>Переваги</h3>
+
+<p>Лаконічний дизайн серії All Steel, стійкість до корозії. Можна мити в посудомийній машині.</p>
+
+<p><strong>Комплектація:</strong> ножі &mdash; 6 шт., виделки &mdash; 6 шт., ложки &mdash; 6 шт., чайні ложки &mdash; 6 шт.</p>]]></description>
+        <description_ua><![CDATA[<p><strong>Набір столових приладів Fiskars All Steel, 24 предмети</strong> &mdash; повний комплект на 6 персон у сучасному скандинавському дизайні.</p>
+
+<h3>Для чого</h3>
+
+<p>Щоденна сервіровка та святкові застілля.</p>
+
+<h3>Що в наборі</h3>
+
+<p>Столові ножі, виделки, ложки та чайні ложки &mdash; по 6 штук кожного виду. Прилади збалансовані та зручно лежать у руці.</p>
+
+<h3>Матеріали</h3>
+
+<p>Нержавіюча сталь.</p>
+
+<h3>Переваги</h3>
+
+<p>Лаконічний дизайн серії All Steel, стійкість до корозії. Можна мити в посудомийній машині.</p>
+
+<p><strong>Комплектація:</strong> ножі &mdash; 6 шт., виделки &mdash; 6 шт., ложки &mdash; 6 шт., чайні ложки &mdash; 6 шт.</p>]]></description_ua>
         <param name="Артикул">1071626</param>
         <param name="Штрихкод">6424002018667</param>
         <param name="Бренд">Fiskars</param>
@@ -6051,8 +6087,32 @@
         <article>1002948</article>
         <name>Набір ложок для салату Fiskars Functional Form, 2 шт. (1002948)</name>
         <name_ua>Набір ложок для салату Fiskars Functional Form, 2 шт. (1002948)</name_ua>
-        <description><![CDATA[<p><strong><span style="font-size:20px;">Набір ложок для салату Fiskars Functional Form, 2 шт.</span></strong></p> <p>Приладдя для кухні від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;допомагає під час готування й подачі страв удома.</p> <p><strong>Конструкція:</strong>&nbsp;форма продумана для зручної роботи та легкого миття. Вироби однієї колекції Fiskars виглядають як комплект, тож їх легко підібрати для всієї кухні.</p> <p><strong>Матеріали:</strong>&nbsp;нержавіюча сталь або силікон у робочій частині, ручки з міцного пластику з м'якими вставками.</p> <p><strong>Особливості:</strong>&nbsp;functional Form — кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p> <p><strong>Комплектація:</strong>&nbsp;Набір ложок для салату Fiskars Functional Form, 2 шт. — 2 шт.</p>]]></description>
-        <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір ложок для салату Fiskars Functional Form, 2 шт.</span></strong></p> <p>Приладдя для кухні від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;допомагає під час готування й подачі страв удома.</p> <p><strong>Конструкція:</strong>&nbsp;форма продумана для зручної роботи та легкого миття. Вироби однієї колекції Fiskars виглядають як комплект, тож їх легко підібрати для всієї кухні.</p> <p><strong>Матеріали:</strong>&nbsp;нержавіюча сталь або силікон у робочій частині, ручки з міцного пластику з м'якими вставками.</p> <p><strong>Особливості:</strong>&nbsp;functional Form — кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p> <p><strong>Комплектація:</strong>&nbsp;Набір ложок для салату Fiskars Functional Form, 2 шт. — 2 шт.</p>]]></description_ua>
+        <description><![CDATA[<p><strong><span style="font-size:20px;">Набір ложок для салату Fiskars Functional Form, 2 шт.</span></strong></p>
+
+<p>Приладдя для кухні від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;допомагає під час готування й подачі страв удома.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;форма продумана для зручної роботи та легкого миття. Вироби однієї колекції Fiskars виглядають як комплект, тож їх легко підібрати для всієї кухні.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;нержавіюча сталь або силікон у робочій частині, ручки з міцного пластику з м&#39;якими вставками.</p>
+
+<p><strong>Особливості:</strong>&nbsp;functional Form &mdash; кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Набір ложок для салату Fiskars Functional Form, 2 шт. &mdash; 2 шт.</p>]]></description>
+        <description_ua><![CDATA[<p><strong><span style="font-size:20px;">Набір ложок для салату Fiskars Functional Form, 2 шт.</span></strong></p>
+
+<p>Приладдя для кухні від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;допомагає під час готування й подачі страв удома.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;форма продумана для зручної роботи та легкого миття. Вироби однієї колекції Fiskars виглядають як комплект, тож їх легко підібрати для всієї кухні.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;нержавіюча сталь або силікон у робочій частині, ручки з міцного пластику з м&#39;якими вставками.</p>
+
+<p><strong>Особливості:</strong>&nbsp;functional Form &mdash; кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Набір ложок для салату Fiskars Functional Form, 2 шт. &mdash; 2 шт.</p>]]></description_ua>
         <param name="Артикул">1002948</param>
         <param name="Штрихкод">5702268561228</param>
         <param name="Бренд">Fiskars</param>
@@ -6143,7 +6203,7 @@
         <url>https://fiskars-gratis.com.ua/piler-y-obraznyi-dlia-zhulienu/</url>
         <price>399</price>
         <price_old>483</price_old>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1003</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/43/piler-y-obraznyi-dlia-zhulienu-35829975326178_+e650c3f0d4.png</picture>
