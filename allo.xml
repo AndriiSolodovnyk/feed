@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <price>
-    <date>2026-12-29 22:36</date>
+    <date>2026-12-30 03:18</date>
     <firmName>Fiskars Gratis</firmName>
     <categories>
         <category>
@@ -151,7 +151,7 @@
         <category>
             <id>31</id>
             <parentId>28</parentId>
-            <name>Терки</name>
+            <name>Тертки</name>
         </category>
         <category>
             <id>32</id>
@@ -5432,7 +5432,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-51927500764996_+3019633fe4.jpeg</image>
             <image>https://fiskars-gratis.com.ua/content/images/20/sokyra-kolun-fiskars-l-kh21podarunok-multytul-gerber-lockdown-slim16lbox-11851983022386_+1e1dcbbc93.jpeg</image>
             <priceRUAH>3599</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <guarantee type="manufacturer">300</guarantee>
             <param name="Артикул">1015642105983</param>
             <param name="Бренд">Fiskars</param>
@@ -10255,7 +10255,7 @@
             <code>1057186</code>
             <barcode>6411501410351</barcode>
             <vendor>Fiskars</vendor>
-            <name>Скрепер для снігу вигнутий X-series</name>
+            <name>Скрепер для снігу вигнутий Fiskars X-series (1057186)</name>
             <description><![CDATA[<p><strong>Скрепер для снігу вигнутий Fiskars X-series 1057186</strong> (штрихкод - 6411501410351) &mdash; широкий скрепер для швидкого розчищення снігу та сльоти з великих площ: під&#39;їздів до будинку, доріжок, тротуарів, подвір&#39;я та паркувальних місць. Вигнутий держак дозволяє працювати з рівною спиною, а ківш шириною 53 см за один прохід зсуває великий об&#39;єм снігу.</p>
 
 <h3>Призначення</h3>
@@ -12496,7 +12496,7 @@
             <image>https://fiskars-gratis.com.ua/content/images/20/27931596532270_+8d4796886b.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/20/51343991420236_+ce7339e43a.jpg</image>
             <priceRUAH>799</priceRUAH>
-            <stock>Немає в наявності</stock>
+            <stock>В наявності</stock>
             <param name="Артикул">1001535</param>
             <param name="Бренд">Fiskars</param>
             <param name="Оригінальність">Оригінал</param>
@@ -13442,7 +13442,15 @@
             <barcode>7317796551702</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Prima FSC (1011611)</name>
-            <description><![CDATA[<p data-end="317" data-start="0"><span style="font-size:18px;"><strong data-end="48" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars Prima FSC 1011611</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 7317796551702)</span> &mdash; ручний садовий інструмент для прибирання опалого листя, трав&rsquo;яних обрізків і легкого рослинного сміття на присадибних ділянках, газонах і міжряддях. Використовуються для очищення поверхні ґрунту від листя та підготовки ділянок до сезонних робіт із садом або газоном.</span></p> <p data-end="508" data-start="319"><span style="font-size:18px;"><strong data-end="335" data-start="319">Призначення:</strong> </span><span style="font-size:14px;">підходять для збору сухого та вологого листя, трав&rsquo;яних залишків і дрібного органічного сміття у садових і паркових зонах, де потрібне регулярне прибирання поверхні ґрунту.</span></p> <p data-end="763" data-start="510"><span style="font-size:18px;"><strong data-end="526" data-start="510">Конструкція:</strong></span><span style="font-size:14px;"> широке робоче полотно з гнучкими зубцями забезпечує великий захват матеріалу за один прохід. Руків&rsquo;я оптимальної довжини дозволяє працювати у зручному вертикальному положенні, а форма руків&rsquo;я сприяє контролю рухів під час ручної роботи.</span></p> <p data-end="1020" data-start="765"><span style="font-size:18px;"><strong data-end="779" data-start="765">Матеріали:</strong></span><span style="font-size:14px;"> робочі елементи виготовлені з міцних матеріалів, стійких до механічного зношування при роботі з листям та рослинними залишками. Руків&rsquo;я виготовлене з сертифікованої деревини FSC, що підтверджує відповідальне використання природних ресурсів.</span></p> <p data-end="1216" data-is-last-node="" data-is-only-node="" data-start="1022"><span style="font-size:18px;"><strong data-end="1038" data-start="1022">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Prima бренду Fiskars та призначений для систематичного прибирання листя й органічних залишків на присадибних ділянках.</span></p>]]></description>
+            <description><![CDATA[<p data-end="317" data-start="0"><span style="font-size:14px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars Prima FSC 1011611</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 7317796551702)</span> &mdash; ручний садовий інструмент для прибирання опалого листя, трав&rsquo;яних обрізків і легкого рослинного сміття на присадибних ділянках, газонах і міжряддях. Використовуються для очищення поверхні ґрунту від листя та підготовки ділянок до сезонних робіт із садом або газоном.</span></p>
+
+<p data-end="508" data-start="319"><span style="font-size:18px;"><strong data-end="335" data-start="319">Призначення:</strong> </span><span style="font-size:14px;">підходять для збору сухого та вологого листя, трав&rsquo;яних залишків і дрібного органічного сміття у садових і паркових зонах, де потрібне регулярне прибирання поверхні ґрунту.</span></p>
+
+<p data-end="763" data-start="510"><span style="font-size:18px;"><strong data-end="526" data-start="510">Конструкція:</strong></span><span style="font-size:14px;"> широке робоче полотно з гнучкими зубцями забезпечує великий захват матеріалу за один прохід. Руків&rsquo;я оптимальної довжини дозволяє працювати у зручному вертикальному положенні, а форма руків&rsquo;я сприяє контролю рухів під час ручної роботи.</span></p>
+
+<p data-end="1020" data-start="765"><span style="font-size:18px;"><strong data-end="779" data-start="765">Матеріали:</strong></span><span style="font-size:14px;"> робочі елементи виготовлені з міцних матеріалів, стійких до механічного зношування при роботі з листям та рослинними залишками. Руків&rsquo;я виготовлене з сертифікованої деревини FSC, що підтверджує відповідальне використання природних ресурсів.</span></p>
+
+<p data-end="1216" data-is-last-node="" data-is-only-node="" data-start="1022"><span style="font-size:18px;"><strong data-end="1038" data-start="1022">Особливості:</strong></span><span style="font-size:14px;"> інструмент належить до серії Prima бренду Fiskars та призначений для систематичного прибирання листя й органічних залишків на присадибних ділянках.</span></p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-prima-fsc-1011611/</url>
             <image>https://fiskars-gratis.com.ua/content/images/33/hrabli-dlia-lystia-fiskars-prima-fsc-1011611-71858912883553_+7120b776c5.jpeg</image>
             <priceRUAH>1600</priceRUAH>
@@ -13566,7 +13574,15 @@
             <barcode>6411501350220</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Solid FSC (1014812)</name>
-            <description><![CDATA[<p data-end="280" data-start="0"><span style="font-size:18px;"><strong data-end="48" data-start="0"></strong></span><span style="font-size:14px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars Solid FSC 1014812</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501350220)</span> &mdash; ручний садовий інструмент для збирання листя, сухої трави та інших рослинних залишків на присадибних ділянках, у садах і на газонах. Використовуються для сезонного прибирання території та підтримання охайного стану зелених зон.</span></p> <p data-end="480" data-start="282"><span style="font-size:18px;"><strong data-end="298" data-start="282">Призначення:</strong></span><span style="font-size:14px;"> підходять для збирання опалого листя, сухої трави, дрібних гілок і рослинних залишків, а також для очищення газонів, квітників, садових доріжок і територій навколо дерев та кущів.</span></p> <p data-end="843" data-start="482"><span style="font-size:18px;"><strong data-end="498" data-start="482">Конструкція:</strong></span><span style="font-size:14px;"> широка віялоподібна робоча частина оснащена гнучкими зубцями, які дозволяють охоплювати значну площу поверхні за один прохід і делікатно збирати легкі органічні матеріали без пошкодження газонного покриття. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє зменшенню навантаження на спину під час тривалого використання.</span></p> <p data-end="1076" data-start="845"><span style="font-size:18px;"><strong data-end="859" data-start="845">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з міцного полімерного матеріалу, стійкого до вологи, ультрафіолетового випромінювання та регулярних навантажень. Держак має надійну конструкцію, адаптовану до систематичного використання.</span></p> <p data-end="1255" data-is-last-node="" data-is-only-node="" data-start="1078"><span style="font-size:18px;"><strong data-end="1094" data-start="1078">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії Solid FSC бренду Fiskars і призначена для регулярного виконання сезонних робіт із догляду за садом, газоном і прибудинковою територією.</span></p>]]></description>
+            <description><![CDATA[<p data-end="280" data-start="0"><span style="font-size:14px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars Solid FSC 1014812</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501350220)</span> &mdash; ручний садовий інструмент для збирання листя, сухої трави та інших рослинних залишків на присадибних ділянках, у садах і на газонах. Використовуються для сезонного прибирання території та підтримання охайного стану зелених зон.</span></p>
+
+<p data-end="480" data-start="282"><span style="font-size:18px;"><strong data-end="298" data-start="282">Призначення:</strong></span><span style="font-size:14px;"> підходять для збирання опалого листя, сухої трави, дрібних гілок і рослинних залишків, а також для очищення газонів, квітників, садових доріжок і територій навколо дерев та кущів.</span></p>
+
+<p data-end="843" data-start="482"><span style="font-size:18px;"><strong data-end="498" data-start="482">Конструкція:</strong></span><span style="font-size:14px;"> широка віялоподібна робоча частина оснащена гнучкими зубцями, які дозволяють охоплювати значну площу поверхні за один прохід і делікатно збирати легкі органічні матеріали без пошкодження газонного покриття. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє зменшенню навантаження на спину під час тривалого використання.</span></p>
+
+<p data-end="1076" data-start="845"><span style="font-size:18px;"><strong data-end="859" data-start="845">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з міцного полімерного матеріалу, стійкого до вологи, ультрафіолетового випромінювання та регулярних навантажень. Держак має надійну конструкцію, адаптовану до систематичного використання.</span></p>
+
+<p data-end="1255" data-is-last-node="" data-is-only-node="" data-start="1078"><span style="font-size:18px;"><strong data-end="1094" data-start="1078">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії Solid FSC бренду Fiskars і призначена для регулярного виконання сезонних робіт із догляду за садом, газоном і прибудинковою територією.</span></p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-solid-fsc-1014812/</url>
             <image>https://fiskars-gratis.com.ua/content/images/47/hrabli-dlia-lystia-fiskars-solid-fsc-1014812-90276819867918_+99fc1b9524.jpeg</image>
             <priceRUAH>1469</priceRUAH>
@@ -13613,8 +13629,16 @@
             <barcode>6411501310361</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі класичні для листя XL FSC (1025578)</name>
-            <description><![CDATA[<section data-testid="conversation-turn-55" data-turn="user" data-turn-id="62cba976-c263-41cb-8d10-5629e9c791e4" data-turn-id-container="62cba976-c263-41cb-8d10-5629e9c791e4" dir="auto"><span style="font-size: 18px;"><strong data-end="54" data-start="0"></strong></span><span style="font-size: 14px;"><strong><span style="font-size:18px;">Граблі класичні для листя XL FSC 1025578</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310361)</span> &mdash; ручний садовий інструмент для збирання листя, сухої трави та інших рослинних залишків на великих відкритих ділянках. Використовуються для сезонного прибирання саду, газону та прибудинкової території, де необхідно швидко очищати значні площі поверхні.</span></section> <section data-testid="conversation-turn-56" data-turn="assistant" data-turn-id="request-69b34cbf-a33c-8331-8c2a-2d7e0ab1d4ae-13" data-turn-id-container="request-69b34cbf-a33c-8331-8c2a-2d7e0ab1d4ae-13" dir="auto">
-<p data-end="512" data-start="311"><span style="font-size:18px;"><strong data-end="327" data-start="311">Призначення:</strong></span><span style="font-size:14px;"> підходять для збирання опалого листя, скошеної трави, дрібних гілок і сухих рослинних залишків, а також для очищення газонів, садових доріжок, квітників і зон навколо дерев та кущів.</span></p> <p data-end="884" data-start="514"><span style="font-size:18px;"><strong data-end="530" data-start="514">Конструкція:</strong> </span><span style="font-size:14px;">збільшена віялоподібна робоча частина формату XL оснащена гнучкими зубцями, які дозволяють охоплювати широку площу за один прохід і делікатно збирати легкі органічні матеріали без пошкодження газонного покриття. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє рівномірному розподілу навантаження під час тривалого використання.</span></p> <p data-end="1135" data-start="886"><span style="font-size:18px;"><strong data-end="900" data-start="886">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з міцного полімерного матеріалу, стійкого до вологи, ультрафіолетового випромінювання та регулярних навантажень. Держак має надійну конструкцію, розраховану на систематичне використання у зовнішніх умовах.</span></p> <p data-end="1314" data-is-last-node="" data-is-only-node="" data-start="1137"><span style="font-size:18px;"><strong data-end="1153" data-start="1137">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії FSC бренду Fiskars і призначена для регулярного виконання сезонних робіт із догляду за великими садовими та прибудинковими територіями.</span></p>
+            <description><![CDATA[<section data-testid="conversation-turn-55" data-turn="user" data-turn-id="62cba976-c263-41cb-8d10-5629e9c791e4" data-turn-id-container="62cba976-c263-41cb-8d10-5629e9c791e4" dir="auto"><span style="font-size: 14px;"><strong><span style="font-size:18px;">Граблі класичні для листя XL FSC 1025578</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6411501310361)</span> &mdash; ручний садовий інструмент для збирання листя, сухої трави та інших рослинних залишків на великих відкритих ділянках. Використовуються для сезонного прибирання саду, газону та прибудинкової території, де необхідно швидко очищати значні площі поверхні.</span></section>
+
+<section data-testid="conversation-turn-56" data-turn="assistant" data-turn-id="request-69b34cbf-a33c-8331-8c2a-2d7e0ab1d4ae-13" data-turn-id-container="request-69b34cbf-a33c-8331-8c2a-2d7e0ab1d4ae-13" dir="auto">
+<p data-end="512" data-start="311"><span style="font-size:18px;"><strong data-end="327" data-start="311">Призначення:</strong></span><span style="font-size:14px;"> підходять для збирання опалого листя, скошеної трави, дрібних гілок і сухих рослинних залишків, а також для очищення газонів, садових доріжок, квітників і зон навколо дерев та кущів.</span></p>
+
+<p data-end="884" data-start="514"><span style="font-size:18px;"><strong data-end="530" data-start="514">Конструкція:</strong> </span><span style="font-size:14px;">збільшена віялоподібна робоча частина формату XL оснащена гнучкими зубцями, які дозволяють охоплювати широку площу за один прохід і делікатно збирати легкі органічні матеріали без пошкодження газонного покриття. Подовжений держак забезпечує роботу у вертикальному положенні та сприяє рівномірному розподілу навантаження під час тривалого використання.</span></p>
+
+<p data-end="1135" data-start="886"><span style="font-size:18px;"><strong data-end="900" data-start="886">Матеріали:</strong></span><span style="font-size:14px;"> робоча частина виготовлена з міцного полімерного матеріалу, стійкого до вологи, ультрафіолетового випромінювання та регулярних навантажень. Держак має надійну конструкцію, розраховану на систематичне використання у зовнішніх умовах.</span></p>
+
+<p data-end="1314" data-is-last-node="" data-is-only-node="" data-start="1137"><span style="font-size:18px;"><strong data-end="1153" data-start="1137">Особливості:</strong></span><span style="font-size:14px;"> модель належить до серії FSC бренду Fiskars і призначена для регулярного виконання сезонних робіт із догляду за великими садовими та прибудинковими територіями.</span></p>
 </section>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-klasychni-dlia-lystia-xl-fsc-1025578/</url>
             <image>https://fiskars-gratis.com.ua/content/images/49/hrabli-klasychni-dlia-lystia-xl-fsc-1025578-86208153535294_+842a0f52ba.png</image>
@@ -13636,7 +13660,21 @@
             <barcode>5702261114070</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars ERGO (1002177)</name>
-            <description><![CDATA[<p data-end="419" data-start="91"><span style="font-size:16px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars ERGO 1002177</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 5702261114070)</span> &mdash; це ергономічний садовий інструмент, створений для швидкого та комфортного прибирання листя, трави, дрібних гілок та садового сміття. Завдяки широкій робочій частині та гнучким зубцям вони дозволяють ефективно збирати великі об&rsquo;єми матеріалу за один прохід, економлячи час і зусилля.</span></p> <p data-end="686" data-start="421"><span style="font-size:16px;">Особливість серії <strong data-end="447" data-start="439">ERGO</strong> &mdash; це продумана ергономіка: вигнута форма ручки та оптимальний кут нахилу зменшують навантаження на спину та плечі, що особливо важливо при тривалій роботі в саду. М&rsquo;яке антиковзке покриття забезпечує надійний хват навіть у вологих умовах.</span></p> <p data-end="839" data-start="688"><span style="font-size:16px;">Гнучкі зубці головки адаптуються до поверхні газону, не пошкоджуючи траву, але при цьому ефективно збираючи листя навіть з нерівних ділянок та доріжок.</span></p> <h3 data-end="858" data-section-id="1ytkeui" data-start="841"><span style="font-size:16px;"><strong data-end="858" data-start="845">Переваги:</strong></span></h3> <ul data-end="1118" data-start="859"> <li data-end="906" data-section-id="1lpf10l" data-start="859"><span style="font-size:16px;">Широка робоча частина для швидкого прибирання</span></li> <li data-end="962" data-section-id="heostp" data-start="907"><span style="font-size:16px;">Ергономічна форма для зменшення навантаження на спину</span></li> <li data-end="1016" data-section-id="efytbr" data-start="963"><span style="font-size:16px;">Гнучкі, міцні зубці &mdash; не ламаються при навантаженні</span></li> <li data-end="1056" data-section-id="t0fowk" data-start="1017"><span style="font-size:16px;">Підходять для газону, доріжок і клумб</span></li> <li data-end="1080" data-section-id="fqyguz" data-start="1057"><span style="font-size:16px;">Зручна нековзка ручка</span></li> <li data-end="1118" data-section-id="1lls9vs" data-start="1081"><span style="font-size:16px;">Легка вага та простота використання</span></li>
+            <description><![CDATA[<p data-end="419" data-start="91"><span style="font-size:16px;"><strong><span style="font-size:18px;">Граблі для листя Fiskars ERGO 1002177</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 5702261114070)</span> &mdash; це ергономічний садовий інструмент, створений для швидкого та комфортного прибирання листя, трави, дрібних гілок та садового сміття. Завдяки широкій робочій частині та гнучким зубцям вони дозволяють ефективно збирати великі об&rsquo;єми матеріалу за один прохід, економлячи час і зусилля.</span></p>
+
+<p data-end="686" data-start="421"><span style="font-size:16px;">Особливість серії <strong data-end="447" data-start="439">ERGO</strong> &mdash; це продумана ергономіка: вигнута форма ручки та оптимальний кут нахилу зменшують навантаження на спину та плечі, що особливо важливо при тривалій роботі в саду. М&rsquo;яке антиковзке покриття забезпечує надійний хват навіть у вологих умовах.</span></p>
+
+<p data-end="839" data-start="688"><span style="font-size:16px;">Гнучкі зубці головки адаптуються до поверхні газону, не пошкоджуючи траву, але при цьому ефективно збираючи листя навіть з нерівних ділянок та доріжок.</span></p>
+
+<h3 data-end="858" data-section-id="1ytkeui" data-start="841"><span style="font-size:16px;"><strong data-end="858" data-start="845">Переваги:</strong></span></h3>
+
+<ul data-end="1118" data-start="859">
+	<li data-end="906" data-section-id="1lpf10l" data-start="859"><span style="font-size:16px;">Широка робоча частина для швидкого прибирання</span></li>
+	<li data-end="962" data-section-id="heostp" data-start="907"><span style="font-size:16px;">Ергономічна форма для зменшення навантаження на спину</span></li>
+	<li data-end="1016" data-section-id="efytbr" data-start="963"><span style="font-size:16px;">Гнучкі, міцні зубці &mdash; не ламаються при навантаженні</span></li>
+	<li data-end="1056" data-section-id="t0fowk" data-start="1017"><span style="font-size:16px;">Підходять для газону, доріжок і клумб</span></li>
+	<li data-end="1080" data-section-id="fqyguz" data-start="1057"><span style="font-size:16px;">Зручна нековзка ручка</span></li>
+	<li data-end="1118" data-section-id="1lls9vs" data-start="1081"><span style="font-size:16px;">Легка вага та простота використання</span></li>
 </ul>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-ergo/</url>
             <image>https://fiskars-gratis.com.ua/content/images/48/hrabli-dlia-lystia-fiskars-ergo-94868965266400_+21ce684b0d.png</image>
@@ -13682,7 +13720,19 @@
             <barcode>6411501350824</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Xact L 540 мм (1027037)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Xact L 540 мм</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;міцна сталь з порошковим покриттям у робочій частині, легкі держаки й ручки з м'якими зонами хвату.</p> <p><strong>Особливості:</strong>&nbsp;xact — серія Fiskars для регулярної роботи на ділянці з продуманою ергономікою: форма ручок зменшує навантаження на зап'ястя.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Xact L 540 мм — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Xact L 540 мм</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;міцна сталь з порошковим покриттям у робочій частині, легкі держаки й ручки з м&#39;якими зонами хвату.</p>
+
+<p><strong>Особливості:</strong>&nbsp;xact &mdash; серія Fiskars для регулярної роботи на ділянці з продуманою ергономікою: форма ручок зменшує навантаження на зап&#39;ястя.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Xact L 540 мм &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-xact-l-540-mm-1027037/</url>
             <image>https://fiskars-gratis.com.ua/content/images/21/grabl-dlja-listja-fiskars-xact-l-540-mm-1027037-88685172114428_+55722b689f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/21/grabl-dlja-listja-fiskars-xact-l-540-mm-1027037-72305941368597_+95ef95cde9.jpg</image>
@@ -13704,7 +13754,19 @@
             <barcode>6411501350817</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Xact XXL 615 мм (1027036)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Xact XXL 615 мм</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;міцна сталь з порошковим покриттям у робочій частині, легкі держаки й ручки з м'якими зонами хвату.</p> <p><strong>Особливості:</strong>&nbsp;xact — серія Fiskars для регулярної роботи на ділянці з продуманою ергономікою: форма ручок зменшує навантаження на зап'ястя.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Xact XXL 615 мм — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Xact XXL 615 мм</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;міцна сталь з порошковим покриттям у робочій частині, легкі держаки й ручки з м&#39;якими зонами хвату.</p>
+
+<p><strong>Особливості:</strong>&nbsp;xact &mdash; серія Fiskars для регулярної роботи на ділянці з продуманою ергономікою: форма ручок зменшує навантаження на зап&#39;ястя.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Xact XXL 615 мм &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-xact-xxl-615-mm-1027036/</url>
             <image>https://fiskars-gratis.com.ua/content/images/22/grabl-dlja-listja-fiskars-xact-xxl-615-mm-1027036-65344083450726_+55500fb308.jpg</image>
             <priceRUAH>2599</priceRUAH>
@@ -13725,7 +13787,19 @@
             <barcode>6411501707055</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі віялові металеві Fiskars Ergonomic (1076977)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі віялові металеві Fiskars Ergonomic</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу.</p> <p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p> <p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі віялові металеві Fiskars Ergonomic — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі віялові металеві Fiskars Ergonomic</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p>
+
+<p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі віялові металеві Fiskars Ergonomic &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-viialovi-metalevi-fiskars-ergonomic-1076977/</url>
             <image>https://fiskars-gratis.com.ua/content/images/23/grabl-vjalov-metalev-fiskars-ergonomic-1076977-36186865890821_+528999e555.jpg</image>
             <priceRUAH>1999</priceRUAH>
@@ -13746,7 +13820,19 @@
             <barcode>6411501707048</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Ergonomic (1076976)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Ergonomic</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p> <p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Ergonomic — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Ergonomic</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;сталь у робочій частині, держак з матеріалу, армованого склопластиком: легший за дерево і не боїться вологи.</p>
+
+<p><strong>Особливості:</strong>&nbsp;лінійка Ergonomic створена з думкою про поставу: форма держака й рукоятки дозволяє працювати, менше навантажуючи спину й руки.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Ergonomic &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-ergonomic-1076976/</url>
             <image>https://fiskars-gratis.com.ua/content/images/24/grabl-dlja-listja-fiskars-ergonomic-1076976-79245960180251_+5ecfced68f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/24/grabl-dlja-listja-fiskars-ergonomic-1076976-84888223926583_+4cab7776d1.jpg</image>
@@ -13790,7 +13876,19 @@
             <barcode>6411501350909</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars XL Solid (1015645)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars XL Solid</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars XL Solid — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars XL Solid</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p>
+
+<p><strong>Особливості:</strong>&nbsp;solid &mdash; базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars XL Solid &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-xl-solid-1015645/</url>
             <image>https://fiskars-gratis.com.ua/content/images/29/grabl-dlja-listja-fiskars-xl-solid-1015645-47944821576405_+7dfb68d5a0.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/29/grabl-dlja-listja-fiskars-xl-solid-1015645-73243819788428_+793ede8bcf.jpg</image>
@@ -13833,7 +13931,19 @@
             <barcode>6411501350169</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Solid L (1003465)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Solid L</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Solid L — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Solid L</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p>
+
+<p><strong>Особливості:</strong>&nbsp;solid &mdash; базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Solid L &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-solid-l-1003465/</url>
             <image>https://fiskars-gratis.com.ua/content/images/34/grabl-dlja-listja-fiskars-solid-l-1003465-58201387569383_+0657e00c66.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/34/grabl-dlja-listja-fiskars-solid-l-1003465-74870032371681_+b1e899e947.jpg</image>
@@ -13856,7 +13966,19 @@
             <barcode>6411501704351</barcode>
             <vendor>Fiskars</vendor>
             <name>Граблі для листя Fiskars Solid M (1063090)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Solid M</span></strong></p> <p>Садові граблі від фінського бренду Fiskars.</p> <p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p> <p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p> <p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p> <p><strong>Особливості:</strong>&nbsp;solid — базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p> <p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Solid M — 1 шт.</p>]]></description>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Граблі для листя Fiskars Solid M</span></strong></p>
+
+<p>Садові граблі від фінського бренду Fiskars.</p>
+
+<p><strong>Призначення:</strong>&nbsp;знадобляться для прибирання листя, скошеної трави й гілочок, розрівнювання ґрунту, підготовки грядок і ділянки під газон. Від ширини та жорсткості зубців залежить, з яким матеріалом граблі працюють найкраще.</p>
+
+<p><strong>Конструкція:</strong>&nbsp;зубці розташовані так, щоб захоплювати матеріал рівномірно і не забиватися. Держак дозволяє працювати без зайвого нахилу. Широке віяло зубців збирає листя й траву, не дряпаючи газон.</p>
+
+<p><strong>Матеріали:</strong>&nbsp;сталева робоча частина, легкі ручки з пластику чи алюмінію, які не бояться вологи.</p>
+
+<p><strong>Особливості:</strong>&nbsp;solid &mdash; базова лінійка Fiskars для щоденних робіт на ділянці з простою зрозумілою конструкцією.</p>
+
+<p><strong>Комплектація:</strong>&nbsp;Граблі для листя Fiskars Solid M &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/hrabli-dlia-lystia-fiskars-solid-m-1063090/</url>
             <image>https://fiskars-gratis.com.ua/content/images/35/grabl-dlja-listja-fiskars-solid-m-1063090-14041468676918_+bc3811ee0f.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/35/grabl-dlja-listja-fiskars-solid-m-1063090-51259560458190_+0186715ac3.jpg</image>
@@ -16200,16 +16322,16 @@
             <code>1014412</code>
             <barcode>6424002000891</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка FF маленька для цедри лимону, імбиру, шоколаду 1014412</name>
-            <description><![CDATA[<p data-end="205" data-start="0"><span style="font-size:16px;"><strong><span style="font-size:18px;">Терка FF маленька для цедри лимону, імбиру, шоколаду 1014412</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002000891)</span> &mdash; ручний кухонний інструмент для дрібного та акуратного натирання продуктів під час приготування страв і напоїв.</span></p>
+            <name>Тертка Fiskars FF маленька для цедри лимону, імбиру, шоколаду (1014412)</name>
+            <description><![CDATA[<p data-end="205" data-start="0"><span style="font-size:16px;"><strong><span style="font-size:18px;">Тертка FF маленька для цедри лимону, імбиру, шоколаду 1014412</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002000891)</span> &mdash; ручний кухонний інструмент для дрібного та акуратного натирання продуктів під час приготування страв і напоїв.</span></p>
 
 <p data-end="383" data-start="207"><span style="font-size:16px;"><strong data-end="223" data-start="207">Призначення:</strong>&nbsp;підходить для натирання цедри цитрусових, імбиру, шоколаду, часнику та інших твердих або щільних продуктів у невеликих кількостях для кулінарного використання.</span></p>
 
-<p data-end="606" data-start="385"><span style="font-size:16px;"><strong data-end="401" data-start="385">Конструкція:</strong>&nbsp;робоча поверхня з дрібними гострими отворами забезпечує тонке та рівномірне натирання. Компактний формат дозволяє зручно використовувати терку як у процесі приготування, так і для фінального декору страв.</span></p>
+<p data-end="606" data-start="385"><span style="font-size:16px;"><strong data-end="401" data-start="385">Конструкція:</strong>&nbsp;робоча поверхня з дрібними гострими отворами забезпечує тонке та рівномірне натирання. Компактний формат дозволяє зручно використовувати тертку як у процесі приготування, так і для фінального декору страв.</span></p>
 
 <p data-end="787" data-start="608"><span style="font-size:16px;"><strong data-end="622" data-start="608">Матеріали:</strong>&nbsp;ріжуча частина з нержавіючої сталі забезпечує ефективне натирання та довговічність. Руків&rsquo;я з міцного пластику ергономічної форми гарантує зручний і безпечний хват.</span></p>
 
-<p data-end="955" data-is-last-node="" data-is-only-node="" data-start="789"><span style="font-size:16px;"><strong data-end="805" data-start="789">Особливості:</strong>&nbsp;серія&nbsp;поєднує практичність і простоту використання. Терка легко очищується та підходить для щоденного кухонного застосування.</span></p>]]></description>
+<p data-end="955" data-is-last-node="" data-is-only-node="" data-start="789"><span style="font-size:16px;"><strong data-end="805" data-start="789">Особливості:</strong>&nbsp;серія&nbsp;поєднує практичність і простоту використання. Тертка легко очищується та підходить для щоденного кухонного застосування.</span></p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-ff-malenka-dlia-tsedry-lymonu-imbyru-shokoladu/</url>
             <image>https://fiskars-gratis.com.ua/content/images/2/terka-ff-malenka-dlia-tsedry-lymonu-imbyru-shokoladu-77192424262448_+d7792c6dad.jpeg</image>
             <priceRUAH>1515</priceRUAH>
@@ -16222,7 +16344,7 @@
             <param name="Гарантійний строк, міс.">24</param>
             <param name="Штрихкод">6424002000891</param>
             <param name="Код УКТ ЗЕД">8215991000</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16231,18 +16353,18 @@
             <code>1079966</code>
             <barcode>6424002021360</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка Extra дрібна 1079966</name>
-            <description><![CDATA[<p><strong><span style="font-size:18px;">Терка Extra дрібна 1079966</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021360)</span> &mdash; компактний кухонний інструмент із надтонкою ріжучою поверхнею для точного натирання продуктів. Підходить для цедри лимона, імбиру, твердих сирів, трюфеля, шоколаду та інших продуктів, які потребують дуже дрібного подрібнення.</p>
+            <name>Тертка Fiskars Functional Form Extra дрібна (1079966)</name>
+            <description><![CDATA[<p><strong><span style="font-size:18px;">Тертка Extra дрібна 1079966</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021360)</span> &mdash; компактний кухонний інструмент із надтонкою ріжучою поверхнею для точного натирання продуктів. Підходить для цедри лимона, імбиру, твердих сирів, трюфеля, шоколаду та інших продуктів, які потребують дуже дрібного подрібнення.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для отримання дуже дрібної стружки з цедри цитрусових, імбиру, часнику, твердого сиру, шоколаду, спецій та інших продуктів. Екстра дрібна поверхня дозволяє рівномірно подрібнювати інгредієнти та підкреслювати їхній аромат і смак.</p>
 
-<p><strong>Конструкція:</strong>&nbsp;терка має тонку робочу поверхню з гострими дрібними отворами та ергономічну ручку для комфортного утримання. Пластиковий край у нижній частині забезпечує стабільне положення терки на робочій поверхні. У комплекті передбачений захисний кожух для безпечного зберігання.</p>
+<p><strong>Конструкція:</strong>&nbsp;тертка має тонку робочу поверхню з гострими дрібними отворами та ергономічну ручку для комфортного утримання. Пластиковий край у нижній частині забезпечує стабільне положення тертки на робочій поверхні. У комплекті передбачений захисний кожух для безпечного зберігання.</p>
 
 <p><strong>Матеріали:</strong>&nbsp;робоча поверхня виготовлена з міцної нержавіючої сталі, ручка та нижній край &mdash; із пластику. Матеріали стійкі до щоденного використання та корозії.</p>
 
-<p><strong>Особливості:</strong>&nbsp;терка належить до серії Functional Form та розрахована на щоденне використання. Довжина виробу &mdash; 24,2 см, ширина &mdash; 5,8 см. Терку можна мити в посудомийній машині.</p>
+<p><strong>Особливості:</strong>&nbsp;тертка належить до серії Functional Form та розрахована на щоденне використання. Довжина виробу &mdash; 24,2 см, ширина &mdash; 5,8 см. Тертку можна мити в посудомийній машині.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;терка Fiskars Functional Form екстра дрібна &mdash; 1 шт., захисний кожух для робочої поверхні.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;тертка Fiskars Functional Form екстра дрібна &mdash; 1 шт., захисний кожух для робочої поверхні.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-extra-dribna/</url>
             <image>https://fiskars-gratis.com.ua/content/images/49/terka-extra-dribna-84761715530791_+494e7224de.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/49/terka-extra-dribna-59490792768746_+1493797d44.png</image>
@@ -16258,7 +16380,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002021360</param>
             <param name="Код УКТ ЗЕД">8205510000</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16267,18 +16389,18 @@
             <code>1079967</code>
             <barcode>6424002021377</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка дрібна 1079967</name>
-            <description><![CDATA[<p><strong><span style="font-size:18px;">Терка дрібна 1079967</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021377)</span> &mdash; компактний кухонний інструмент із дрібними отворами для точного та рівномірного натирання продуктів. Підходить для подрібнення твердого сиру, цитрусової цедри, імбиру, часнику, шоколаду, овочів та інших продуктів.</p>
+            <name>Тертка Fiskars Functional Form дрібна (1079967)</name>
+            <description><![CDATA[<p><strong><span style="font-size:18px;">Тертка дрібна 1079967</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021377)</span> &mdash; компактний кухонний інструмент із дрібними отворами для точного та рівномірного натирання продуктів. Підходить для подрібнення твердого сиру, цитрусової цедри, імбиру, часнику, шоколаду, овочів та інших продуктів.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для дрібного натирання сиру, овочів, імбиру, часнику, шоколаду та цитрусової цедри. Дрібні отвори дозволяють отримувати тонку й рівномірну стружку, що зручно для приготування соусів, салатів, випічки та інших страв.</p>
 
-<p><strong>Конструкція:</strong>&nbsp;терка має вузьку робочу поверхню з дрібними ріжучими отворами та ергономічну ручку для зручного утримання. Отвір у ручці дозволяє підвішувати терку для компактного зберігання.</p>
+<p><strong>Конструкція:</strong>&nbsp;тертка має вузьку робочу поверхню з дрібними ріжучими отворами та ергономічну ручку для зручного утримання. Отвір у ручці дозволяє підвішувати тертку для компактного зберігання.</p>
 
 <p><strong>Матеріали:</strong>&nbsp;робоча поверхня виготовлена з нержавіючої сталі, ручка &mdash; із міцного пластику. Поєднання матеріалів забезпечує стійкість до щоденного використання та простий догляд.</p>
 
-<p><strong>Особливості:</strong>&nbsp;терка належить до серії Functional Form та розрахована на щоденне використання. Компактні розміри &mdash; приблизно 24,2 &times; 5,8 см, вага &mdash; близько 100 г. Підходить для миття в посудомийній машині.</p>
+<p><strong>Особливості:</strong>&nbsp;тертка належить до серії Functional Form та розрахована на щоденне використання. Компактні розміри &mdash; приблизно 24,2 &times; 5,8 см, вага &mdash; близько 100 г. Підходить для миття в посудомийній машині.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;терка Fiskars Functional Form з дрібними отворами &mdash; 1 шт.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;тертка Fiskars Functional Form з дрібними отворами &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-dribna/</url>
             <image>https://fiskars-gratis.com.ua/content/images/50/terka-dribna-65848826509679_+2a92cc5169.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/50/terka-dribna-29794105435244_+0546fc4560.png</image>
@@ -16295,7 +16417,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002021377</param>
             <param name="Код УКТ ЗЕД">8205510000</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16304,18 +16426,18 @@
             <code>1079968</code>
             <barcode>6424002021384</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка крупна 1079968</name>
-            <description><![CDATA[<p><strong><span style="font-size:18px;">Терка крупна 1079968</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021384)</span> &mdash; практичний кухонний інструмент із великими отворами для швидкого та рівномірного натирання продуктів. Підходить для твердих і напівтвердих сирів, овочів, моркви та інших продуктів. Лезо виготовлене з міцної нержавіючої сталі, а для безпечного зберігання передбачений захисний кожух.</p>
+            <name>Тертка Fiskars Functional Form крупна (1079968)</name>
+            <description><![CDATA[<p><strong><span style="font-size:18px;">Тертка крупна 1079968</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002021384)</span> &mdash; практичний кухонний інструмент із великими отворами для швидкого та рівномірного натирання продуктів. Підходить для твердих і напівтвердих сирів, овочів, моркви та інших продуктів. Лезо виготовлене з міцної нержавіючої сталі, а для безпечного зберігання передбачений захисний кожух.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для натирання сиру, овочів, моркви, кабачків, шоколаду та інших продуктів, коли потрібна крупна стружка. Великі отвори забезпечують швидке натирання та виражену текстуру продукту.</p>
 
-<p><strong>Конструкція:</strong>&nbsp;терка має робочу поверхню з великими отворами та ергономічну ручку для зручного утримання під час роботи. Передбачений захисний кожух із функцією скребка, який закриває ріжучу поверхню під час зберігання. Компактна конструкція також має отвір для підвішування.</p>
+<p><strong>Конструкція:</strong>&nbsp;тертка має робочу поверхню з великими отворами та ергономічну ручку для зручного утримання під час роботи. Передбачений захисний кожух із функцією скребка, який закриває ріжучу поверхню під час зберігання. Компактна конструкція також має отвір для підвішування.</p>
 
 <p><strong>Матеріали:</strong>&nbsp;робоча поверхня виготовлена з міцної нержавіючої сталі. Ручка виконана з міцного матеріалу та має ергономічну форму для стабільного утримання.</p>
 
-<p><strong>Особливості:</strong>&nbsp;терка належить до серії Functional Form та розрахована на щоденне використання. Її можна мити в посудомийній машині. Розміри виробу &mdash; приблизно 30,8 &times; 8 &times; 1,6 см, вага &mdash; 170 г.</p>
+<p><strong>Особливості:</strong>&nbsp;тертка належить до серії Functional Form та розрахована на щоденне використання. Її можна мити в посудомийній машині. Розміри виробу &mdash; приблизно 30,8 &times; 8 &times; 1,6 см, вага &mdash; 170 г.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;терка Fiskars Functional Form з великими отворами, захисний кожух для леза &mdash; 1 комплект.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;тертка Fiskars Functional Form з великими отворами, захисний кожух для леза &mdash; 1 комплект.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-krupna/</url>
             <image>https://fiskars-gratis.com.ua/content/images/1/terka-krupna-40423825409622_+1c6ba5b291.png</image>
             <image>https://fiskars-gratis.com.ua/content/images/1/terka-krupna-42721052908239_+7c430669c4.png</image>
@@ -16332,7 +16454,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002021384</param>
             <param name="Код УКТ ЗЕД">8205510000</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16341,8 +16463,8 @@
             <code>1065245</code>
             <barcode>6424002015352</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка Fiskars Norden дрібна (1065245)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Терка Fiskars Norden дрібна</span></strong></p>
+            <name>Тертка Fiskars Norden дрібна (1065245)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Тертка Fiskars Norden дрібна</span></strong></p>
 
 <p>Приладдя для кухні від фінського бренду Fiskars.</p>
 
@@ -16354,7 +16476,7 @@
 
 <p><strong>Особливості:</strong>&nbsp;norden &mdash; скандинавська кухонна колекція Fiskars з дерев&#39;яними деталями з берези.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;Терка Fiskars Norden дрібна &mdash; 1 шт.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;Тертка Fiskars Norden дрібна &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-fiskars-norden-dribna-1065245/</url>
             <image>https://fiskars-gratis.com.ua/content/images/15/terka-fiskars-norden-drbna-1065245-34336291777875_+2f6d0d9966.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/15/terka-fiskars-norden-drbna-1065245-58630700600228_+fa530b604f.jpg</image>
@@ -16368,7 +16490,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002015352</param>
             <param name="Код УКТ ЗЕД">8205 51 00 00</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16377,8 +16499,8 @@
             <code>1019530</code>
             <barcode>6424002004288</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка Fiskars FF з контейнером біла (1019530)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Терка Fiskars FF з контейнером біла</span></strong></p>
+            <name>Тертка Fiskars FF з контейнером біла (1019530)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Тертка Fiskars FF з контейнером біла</span></strong></p>
 
 <p>Приладдя для кухні від фінського бренду Fiskars.</p>
 
@@ -16390,7 +16512,7 @@
 
 <p><strong>Особливості:</strong>&nbsp;functional Form &mdash; кухонна колекція Fiskars з анатомічними ручками для щоденного користування.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;Терка Fiskars FF з контейнером біла &mdash; 1 шт.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;Тертка Fiskars FF з контейнером біла &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-fiskars-ff-z-konteinerom-bila-1019530/</url>
             <image>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-78857202946470_+26a3b11446.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-73475770293295_+0c0bea9098.jpg</image>
@@ -16403,7 +16525,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002004288</param>
             <param name="Код УКТ ЗЕД">8205 51 00 00</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16412,8 +16534,8 @@
             <code>1065244</code>
             <barcode>6424002015345</barcode>
             <vendor>Fiskars</vendor>
-            <name>Терка Fiskars Norden (1065244)</name>
-            <description><![CDATA[<p><strong><span style="font-size:20px;">Терка Fiskars Norden</span></strong></p>
+            <name>Тертка Fiskars Norden (1065244)</name>
+            <description><![CDATA[<p><strong><span style="font-size:20px;">Тертка Fiskars Norden</span></strong></p>
 
 <p>Приладдя для кухні від фінського бренду Fiskars.</p>
 
@@ -16425,7 +16547,7 @@
 
 <p><strong>Особливості:</strong>&nbsp;norden &mdash; скандинавська кухонна колекція Fiskars з дерев&#39;яними деталями з берези.</p>
 
-<p><strong>Комплектація:</strong>&nbsp;Терка Fiskars Norden &mdash; 1 шт.</p>]]></description>
+<p><strong>Комплектація:</strong>&nbsp;Тертка Fiskars Norden &mdash; 1 шт.</p>]]></description>
             <url>https://fiskars-gratis.com.ua/terka-fiskars-norden-1065244/</url>
             <image>https://fiskars-gratis.com.ua/content/images/21/terka-fiskars-norden-1065244-18357593292868_+c8b47cd8e3.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/21/terka-fiskars-norden-1065244-79032268411863_+95de3a91a7.jpg</image>
@@ -16438,7 +16560,7 @@
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002015345</param>
             <param name="Код УКТ ЗЕД">8205 51 00 00</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16473,7 +16595,7 @@
             <param name="Гарантійний строк, міс.">60</param>
             <param name="Штрихкод">6424002000907</param>
             <param name="Код УКТ ЗЕД">8205510000</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16515,7 +16637,7 @@
             <param name="Оригінальність">Оригінал</param>
             <param name="Стан товару">Новий</param>
             <param name="Штрихкод">6424002000914</param>
-            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Терки</param>
+            <param name="Категорія Хорошоп">Кухня та посуд / Кухонне приладдя / Тертки</param>
             <condition>0</condition>
         </item>
         <item>
@@ -16924,7 +17046,7 @@
             <code>1065627</code>
             <barcode>6424002015895</barcode>
             <vendor>Fiskars</vendor>
-            <name>Сковорода All Steel Pure 28 см матова (1065628)</name>
+            <name>Сковорода All Steel Pure 24 см матова (1065627)</name>
             <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>
@@ -16960,7 +17082,7 @@
             <code>1065628</code>
             <barcode>6424002015895</barcode>
             <vendor>Fiskars</vendor>
-            <name>Сковорода All Steel Pure 28 см матова (1065627)</name>
+            <name>Сковорода All Steel Pure 28 см матова (1065628)</name>
             <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>
@@ -23157,8 +23279,8 @@
             <code>1024273</code>
             <barcode>6424002007401</barcode>
             <vendor>Fiskars</vendor>
-            <name>Ніж для чистки Fiskars Sensei 7 см (1024723)</name>
-            <description><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024723)]]></description>
+            <name>Ніж для чистки Fiskars Sensei 7 см (1024273)</name>
+            <description><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024273)]]></description>
             <url>https://fiskars-gratis.com.ua/nizh-dlia-chystky-fiskars-sensei-7-sm-1024723/</url>
             <image>https://fiskars-gratis.com.ua/content/images/18/nizh-dlia-chystky-fiskars-sensei-7-sm-1024723-91048992160198_+95794f4f00.jpg</image>
             <image>https://fiskars-gratis.com.ua/content/images/18/nizh-dlia-chystky-fiskars-sensei-7-sm-1024723-36101004678154_+e98ee5b188.jpg</image>

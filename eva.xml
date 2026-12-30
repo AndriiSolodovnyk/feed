@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 22:36">
+<yml_catalog date="2026-12-30 03:18">
   <shop>
     <name>Fiskars Gratis</name>
     <company>Fiskars Gratis</company>
@@ -107,7 +107,7 @@
       <offer id="1024458" available="true">
         <url>https://fiskars-gratis.com.ua/skovoroda-fiskars-handy-28-sm-1024458/</url>
         <price>1900</price>
-        <stock_quantity>99</stock_quantity>
+        <stock_quantity>98</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/12/skovoroda-fiskars-handy-28-sm-1024458-35260909044832_+5273e73a6e.jpg</picture>
@@ -457,8 +457,8 @@
         <picture>https://fiskars-gratis.com.ua/content/images/16/23790494971183_+c2b1534d9c.png</picture>
         <vendor>Fiskars</vendor>
         <article>1065627</article>
-        <name>Сковорода All Steel Pure 28 см матова (1065628)</name>
-        <name_ua>Сковорода All Steel Pure 28 см матова (1065628)</name_ua>
+        <name>Сковорода All Steel Pure 24 см матова (1065627)</name>
+        <name_ua>Сковорода All Steel Pure 24 см матова (1065627)</name_ua>
         <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>
@@ -505,8 +505,8 @@
         <picture>https://fiskars-gratis.com.ua/content/images/17/skovoroda-all-steel-pure-28-sm-matova-60216132398356_+8f3d0a3a8a.png</picture>
         <vendor>Fiskars</vendor>
         <article>1065628</article>
-        <name>Сковорода All Steel Pure 28 см матова (1065627)</name>
-        <name_ua>Сковорода All Steel Pure 28 см матова (1065627)</name_ua>
+        <name>Сковорода All Steel Pure 28 см матова (1065628)</name>
+        <name_ua>Сковорода All Steel Pure 28 см матова (1065628)</name_ua>
         <description><![CDATA[<p><strong><span style="font-size:18px;">Сковорода All Steel Pure 28 см матова 1065627</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002015895)</span> &mdash; міцна та довговічна кухонна сковорода з нержавіючої сталі для смаження, обсмажування та тушкування різноманітних продуктів. Матова поверхня надає сковороді сучасного вигляду, а міцна конструкція забезпечує надійність під час щоденного використання.</p>
 
 <p><strong>Призначення:</strong>&nbsp;підходить для смаження м&#39;яса, риби, овочів, картоплі, яєць та інших продуктів. Діаметр 28 см зручний для приготування великих порцій та страв для всієї родини.</p>
@@ -957,7 +957,7 @@
         <url>https://fiskars-gratis.com.ua/skovoroda-dlia-mlyntsiv-hard-face-22-sm/</url>
         <price>2925</price>
         <price_old>3199</price_old>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1011</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/30/skovoroda-dlia-mlyntsiv-hard-face-22-sm-25476939268314_+7c17d0d7d1.png</picture>
@@ -3055,10 +3055,10 @@
         <picture>https://fiskars-gratis.com.ua/content/images/18/nizh-dlia-chystky-fiskars-sensei-7-sm-1024723-17124267340759_+3d6ab22681.jpg</picture>
         <vendor>Fiskars</vendor>
         <article>1024273</article>
-        <name>Ніж для чистки Fiskars Sensei 7 см (1024723)</name>
-        <name_ua>Ніж для чистки Fiskars Sensei 7 см (1024723)</name_ua>
-        <description><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024723)]]></description>
-        <description_ua><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024723)]]></description_ua>
+        <name>Ніж для чистки Fiskars Sensei 7 см (1024273)</name>
+        <name_ua>Ніж для чистки Fiskars Sensei 7 см (1024273)</name_ua>
+        <description><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024273)]]></description>
+        <description_ua><![CDATA[Ніж для чистки Fiskars Sensei 7 см (1024273)]]></description_ua>
         <param name="Артикул">1024273</param>
         <param name="Штрихкод">6424002007401</param>
         <param name="Бренд">Fiskars</param>
@@ -5482,7 +5482,7 @@
       <offer id="1059836" available="true">
         <url>https://fiskars-gratis.com.ua/multytul-gerber-lockdown-slim16lbox-1059836/</url>
         <price>2389</price>
-        <stock_quantity>90</stock_quantity>
+        <stock_quantity>89</stock_quantity>
         <currencyId>UAH</currencyId>
         <categoryId>1006</categoryId>
         <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
