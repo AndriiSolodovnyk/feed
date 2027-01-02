@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-02 01:50">
+<yml_catalog date="2027-01-02 08:52">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -539,7 +539,7 @@
     <price>2399</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>32</quantity_in_stock>
+    <quantity_in_stock>33</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/30/21300699254584_+4582d99142.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/30/40772403128965_+3581c7c662.jpg</picture>
     <dimensions>
@@ -991,7 +991,7 @@
     <price>1099</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>600</quantity_in_stock>
+    <quantity_in_stock>599</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376-92624600895717_+6167d795ea.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376-61461375134180_+cfbbcc995c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/pylka-sadova-ruchna-fiskars-solid-sw-16-1028376-74300102728108_+23315283d1.jpg</picture>
@@ -1770,7 +1770,7 @@
     <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>98</quantity_in_stock>
+    <quantity_in_stock>99</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/12/skovoroda-fiskars-handy-28-sm-1024458-35260909044832_+5273e73a6e.jpg</picture>
     <dimensions>
      <weight unit="kg">1.65</weight>
@@ -2101,7 +2101,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-45918477240956_+9c023ee19f.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-64637580659607_+c9d384b787.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/26/machete-gerber-compact-clearpath-podarunok-nizh-topirets-gerber-downwind-ulu-98107994949241_+59af1d2273.jpeg</picture>
@@ -2129,7 +2129,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>22</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-48902833332643_+7c9ca353de.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-71214196768880_+3a4d4a7cc9.jpeg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/28/vyla-sadovi-fiskars-white-podarunok-sokyra-tesliarskafiskars-solid-a10-58483850974172_+ef36107030.jpeg</picture>
@@ -2401,7 +2401,7 @@
     <price>4949</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>138</quantity_in_stock>
+    <quantity_in_stock>137</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-96933841307303_+2ea2f4228a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-41276274993577_+8061d7a49a.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/46/podarunkovyi-nabir-fiskars-norden-chopping-axe-n10-sharpener-1052276-56718764907761_+23de5f1a66.png</picture>
@@ -4064,7 +4064,7 @@
     <price>9625</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/36/skovoroda-chavunna-norden-26-sm-48924106261479_+266e5b066f.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/36/skovoroda-chavunna-norden-26-sm-17755938226208_+dd0b4327d3.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/36/skovoroda-chavunna-norden-26-sm-16448625976943_+6ffde9173a.png</picture>
@@ -4419,7 +4419,7 @@
     <price>1299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-66822550593995_+6a92c49465.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-67903323560117_+97b42a89cf.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/3/pylka-sadova-ruchna-solid-sw-16-tm-fiskarsnizh-ceviche-9eboxgrnblk-94299321922368_+72f76e14e0.png</picture>
@@ -4606,7 +4606,7 @@
     <price>1399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>39</quantity_in_stock>
+    <quantity_in_stock>38</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-54600437581112_+6989279292.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-36793640419421_+e06a9430ef.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/6/sekator-fiskars-softgrip-mmultytul-lockdown-slim16lbox-98767789810734_+02ea94fc3a.png</picture>
@@ -4796,7 +4796,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>74</quantity_in_stock>
+    <quantity_in_stock>73</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-70860386536432_+d153e7aa15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-96260386852426_+8bc07edb90.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/15/suchkoriz-ploshchynnyi-teleskopichnyi-solid-l13hrabli-velyki-dlia-lystia-m-pomaranchevi-79179470127551_+08e280bb6b.png</picture>
@@ -4914,7 +4914,7 @@
     <price>2499</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-46781554818401_+3fce89da6e.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-89944480502013_+fd933258a5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/21/pidstavka-dlia-zberihannia-nozhiv-wooden-fiskar-nizh-santoku-fiskars-cleaver-all-steel-16-sm-62320372408770_+ad3012c005.png</picture>
@@ -5103,7 +5103,7 @@
     <price>699</price>
     <currencyId>UAH</currencyId>
     <categoryId>1090</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>37</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/45/36532443309159_+1bb8d27311.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/59565979969441_+19028c68ee.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/45/60579112802108_+233ec4af84.jpg</picture>
@@ -5634,7 +5634,7 @@
     <price>2399</price>
     <currencyId>UAH</currencyId>
     <categoryId>1089</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/38/sapa-fiskars-xact-1027042-62267250286006_+ff0b30cbd7.jpg</picture>
     <vendorCode>1027042</vendorCode>
     <vendor>Fiskars</vendor>
@@ -7326,7 +7326,7 @@
     <price>1315</price>
     <currencyId>UAH</currencyId>
     <categoryId>1218</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-78857202946470_+26a3b11446.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-73475770293295_+0c0bea9098.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/20/terka-fiskars-ff-z-konteynerom-bla-1019530-61524218531851_+601f47c235.jpg</picture>
@@ -7678,7 +7678,7 @@
     <price>1999</price>
     <currencyId>UAH</currencyId>
     <categoryId>1192</categoryId>
-    <quantity_in_stock>54</quantity_in_stock>
+    <quantity_in_stock>53</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/16/43486539543327_+ee3060134d.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/44431144415286_+30b7e1e7bd.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/16/30974332225551_+2e4fe313a3.jpg</picture>
@@ -9283,7 +9283,7 @@
     <price>2389</price>
     <currencyId>UAH</currencyId>
     <categoryId>1116</categoryId>
-    <quantity_in_stock>88</quantity_in_stock>
+    <quantity_in_stock>87</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-59251443973745_+9a8ef0fa11.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-48043308013193_+b58132b0b8.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/42/multytul-gerber-lockdown-slim16lbox-1059836-62045655688555_+9744fbc528.jpg</picture>
@@ -11405,7 +11405,7 @@
     <price>2189</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/7/nozhytsi-form-dlia-ptytsi-z-ruchkamy-softouch-45527116533676_+c69d1af98b.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/60099665377462_+8e7424da52.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/7/20501150148320_+2d46dff7cd.png</picture>
@@ -11847,13 +11847,13 @@
     <name_ua><![CDATA[Набір кухоних ножів 6 шт сафрон (1050713)]]></name_ua>
     <description_ua><![CDATA[<p><strong><span style="font-size:18px;">Набір кухоних ножів 6 шт сафрон 1050713</span></strong> <span style="font-size:12px;font-weight:normal;">(штрихкод - 6424002010784)</span></p>    <p data-end="391" data-start="116"><strong data-end="172" data-start="116">Набір кухонних ножів Fiskars Saffron 6 шт. (1050713)</strong>&nbsp;&mdash; практичний комплект із шести однакових кухонних ножів для щоденного використання. Ножі мають гострі леза з нержавіючої сталі та зручні ергономічні ручки. Підходять для нарізання та підготовки різноманітних продуктів.</p>    <p data-end="479" data-start="393"><strong data-end="409" data-start="393">Призначення:</strong>&nbsp;для нарізання овочів, фруктів, м&#39;яса, сиру, хліба та інших продуктів.</p>    <p data-end="609" data-start="481"><strong data-end="497" data-start="481">Конструкція:</strong>&nbsp;ножі мають компактну форму та ергономічні ручки, що забезпечують комфортне утримання і контроль під час роботи.</p>    <p data-end="691" data-start="611"><strong data-end="625" data-start="611">Матеріали:</strong>&nbsp;леза виготовлені з нержавіючої сталі, ручки &mdash; з міцного пластику.</p>    <p data-end="819" data-start="693"><strong data-end="709" data-start="693">Особливості:</strong>&nbsp;у комплекті 6 однакових ножів, які зручно використовувати як основні кухонні ножі або для сервірування столу.</p>  ]]></description_ua>
    </offer>
-<offer id="1054778" group_id="31505" available="true">
+<offer id="1054778" group_id="31505" available="">
     <url>https://fiskars-gratis.com.ua/nabir-stolovykh-pryladiv-fiskars-all-steel-16-sht-1054778/</url>
     <oldprice>6300</oldprice>
     <price>5900</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/32/87362344781163_+979218106c.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/32/nabir-stolovykh-pryladiv-fiskars-all-steel-16-sht-1054778-38973554321915_+837934340c.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/32/nabir-stolovykh-pryladiv-fiskars-all-steel-16-sht-1054778-37139804646708_+efc8a89d53.png</picture>
@@ -11879,7 +11879,7 @@
     <price>1499</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>389</quantity_in_stock>
+    <quantity_in_stock>390</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-95297631944767_+5cfef48f15.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-54996011176490_+c6ee6f1754.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/nizh-skladanyi-gerber-asada-folder-83959021540328_+2ae795337d.png</picture>
@@ -11904,7 +11904,7 @@
     <price>399</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/34/vypariuvach-shviv-fiskars-1059563-73022141238411_+d1f61c40ee.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/34/vypariuvach-shviv-fiskars-1059563-40401135166491_+08f48de2c5.png</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/34/vypariuvach-shviv-fiskars-1059563-99063905534827_+de901f0031.png</picture>
@@ -12422,13 +12422,13 @@
     <name_ua><![CDATA[Ножиці дитячі Fiskars Morph Kids 13 см, ніндзя (1064075)]]></name_ua>
     <description_ua><![CDATA[<p><strong>Ножиці дитячі Fiskars Morph Kids 13 см, ніндзя</strong>   дитячі ножиці з дизайном ніндзя.</p><h3>Для чого</h3><p>Перші вправи з вирізання, аплікації, творчі заняття.</p><h3>Конструкція</h3><ul><li>Заокруглені кінці лез.</li><li>Ручки під дитячу руку з декоративним елементом.</li></ul><h3>Матеріали</h3><p>Леза   з нержавіючої сталі, ручки   пластикові.</p><h3>Переваги</h3><p>Яскравий дизайн і безпечна конструкція.</p><p><strong>Комплектація:</strong> ножиці Fiskars Morph Kids   1 шт.</p>]]></description_ua>
    </offer>
-<offer id="1064076" group_id="45487" available="">
+<offer id="1064076" group_id="45487" available="true">
     <url>https://fiskars-gratis.com.ua/nozhytsi-dytiachi-fiskars-morph-kids-13-sm-tsutsenia-1064076/</url>
     <oldprice>258</oldprice>
     <price>149</price>
     <currencyId>UAH</currencyId>
     <categoryId>156333769</categoryId>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/33/96659884142135_+e839fa1bd3.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/33/62296058468941_+71eae6047f.jpg</picture>
     <vendorCode>1064076</vendorCode>
@@ -13645,7 +13645,7 @@
     <price>2845</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/35/nzh-fiskars-hard-edge-santoku-1051761-83314471186670_+a7400d387c.jpg</picture>
     <vendorCode>1051761</vendorCode>
     <vendor>Fiskars</vendor>
@@ -14008,7 +14008,7 @@
     <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/10/nzh-fiskars-edge-deba-1003096-48846981307512_+cd0083a64c.jpg</picture>
     <picture>https://fiskars-gratis.com.ua/content/images/10/nzh-fiskars-edge-deba-1003096-78085815307233_+a7e49594c2.jpg</picture>
     <vendorCode>1003096</vendorCode>
@@ -14682,7 +14682,7 @@
     <price>1310</price>
     <currencyId>UAH</currencyId>
     <categoryId>1093</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://fiskars-gratis.com.ua/content/images/26/pres-dlja-chasnika-fiskars-form-1028361-96590961058075_+13021f0b98.jpg</picture>
     <vendorCode>1028361</vendorCode>
     <vendor>Fiskars</vendor>
